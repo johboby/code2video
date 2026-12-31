@@ -1,5 +1,9 @@
 # code2video v1.9.8 · Video as Code 编排引擎
 
+**在线阅读**：[GitHub](https://github.com/johboby/code2video) ｜ [Gitee](https://gitee.com/deepcy/code2video) ｜ [GitCode](https://gitcode.com/a313136031/code2video)
+**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/code2video/wiki)
+
+
 写清楚**想要什么视频**，它替你安排镜头、旁白、字幕、配乐并出片。
 纯本地、纯离线、帧级确定性：不需要浏览器、不需要云 API、不需要大模型密钥。
 
@@ -1162,3 +1166,17 @@ brief / Composition / spec.json
 ## License
 
 MIT
+
+## 相关项目
+
+- [anime-avatar-studio](https://github.com/johboby/anime-avatar-studio) — 分层部件拼装 + 参数化表情姿态的动漫角色生成原型
+- [publisher-skeleton](https://github.com/johboby/publisher-skeleton) — 本地、有审批、可恢复的半自动多平台发布工作台
+- [llm-unit-economics-mvp](https://github.com/johboby/llm-unit-economics-mvp) — 把 token 单价、缓存与边际成本拆开算清楚
+
+## 联系与交流
+
+- **公众号**：揽月界（企业介绍与产品动态）
+- **邮箱**：samhoclub@163.com
+- **微信**：cy321one
+- **博客**：https://johboby.github.io/lanyuejie-blog/
+- **问题反馈**：提交 [Issues](https://github.com/johboby/code2video/issues)，或通过邮箱/微信联系
