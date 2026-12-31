@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 768
+PlayResY: 432
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,WenQuanYi Micro Hei,19,&H00FFFFFF,&H0000A0FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,41,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:02.04,Default,,0,0,0,,{\k55}双人{\k37}对话{\k98}演示
+Dialogue: 0,0:00:04.24,0:00:07.66,Default,,0,0,0,,{\k58}今天{\k35}我们{\k76}聊聊{\k51}缓存{\k121}命中
+Dialogue: 0,0:00:08.34,0:00:11.54,Default,,0,0,0,,{\k66}没错{\k42}命中{\k29}的帧{\k38}根本{\k33}不用{\k111}重新画
+Dialogue: 0,0:00:12.44,0:00:17.33,Default,,0,0,0,,{\k45}实测{\k70}下来{\k61}命中率{\k61}百分之{\k69}九十{\k39}加速{\k39}二十{\k106}三倍
+Dialogue: 0,0:00:17.54,0:00:21.23,Default,,0,0,0,,{\k45}出片{\k61}时间{\k39}从一{\k40}百三{\k35}十五{\k41}秒降{\k108}到六秒
+Dialogue: 0,0:00:22.04,0:00:23.49,Default,,0,0,0,,{\k50}要点{\k96}回顾

@@ -1,0 +1,255 @@
+{
+  "format": "code2video.word-timings/1",
+  "fps": 30,
+  "resolution": "720x1280",
+  "source": "prosody-plan (deterministic, no ASR)",
+  "stats": {
+    "segments": 5,
+    "syllables": 64,
+    "words": 29,
+    "exact_sample_match": 5,
+    "monotonic": true,
+    "word_sec": 15.97
+  },
+  "segments": [
+    {
+      "scene_id": "s00",
+      "speaker": "",
+      "text": "竖屏短视频。",
+      "spoken_text": "竖屏短视频。",
+      "start_sec": 0.14,
+      "end_sec": 1.81,
+      "syllables": 5,
+      "planned_samples": 73665,
+      "actual_samples": 73665,
+      "words": [
+        {
+          "text": "竖屏",
+          "start_sec": 0.14,
+          "end_sec": 0.623,
+          "syl_count": 2
+        },
+        {
+          "text": "短视频",
+          "start_sec": 0.623,
+          "end_sec": 1.81,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s01",
+      "speaker": "主讲",
+      "text": "竖屏里，字幕要避开底部的按钮，长句子也能自动折行。",
+      "spoken_text": "竖屏里，字幕要避开底部的按钮，长句子也能自动折行。",
+      "start_sec": 4.173,
+      "end_sec": 8.987,
+      "syllables": 22,
+      "planned_samples": 212293,
+      "actual_samples": 212293,
+      "words": [
+        {
+          "text": "竖屏里",
+          "start_sec": 4.173,
+          "end_sec": 5.016,
+          "syl_count": 3
+        },
+        {
+          "text": "字幕",
+          "start_sec": 5.016,
+          "end_sec": 5.326,
+          "syl_count": 2
+        },
+        {
+          "text": "要避",
+          "start_sec": 5.326,
+          "end_sec": 5.643,
+          "syl_count": 2
+        },
+        {
+          "text": "开底",
+          "start_sec": 5.643,
+          "end_sec": 6.009,
+          "syl_count": 2
+        },
+        {
+          "text": "部的",
+          "start_sec": 6.009,
+          "end_sec": 6.245,
+          "syl_count": 2
+        },
+        {
+          "text": "按钮",
+          "start_sec": 6.245,
+          "end_sec": 6.808,
+          "syl_count": 2
+        },
+        {
+          "text": "长句",
+          "start_sec": 6.808,
+          "end_sec": 7.19,
+          "syl_count": 2
+        },
+        {
+          "text": "子也",
+          "start_sec": 7.19,
+          "end_sec": 7.47,
+          "syl_count": 2
+        },
+        {
+          "text": "能自",
+          "start_sec": 7.47,
+          "end_sec": 7.853,
+          "syl_count": 2
+        },
+        {
+          "text": "动折行",
+          "start_sec": 7.853,
+          "end_sec": 8.987,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s02",
+      "speaker": "主讲",
+      "text": "实测下来，命中率 90%，加速 23 倍。",
+      "spoken_text": "实测下来，命中率百分之九十，加速二十三倍。",
+      "start_sec": 9.773,
+      "end_sec": 14.12,
+      "syllables": 18,
+      "planned_samples": 191688,
+      "actual_samples": 191688,
+      "words": [
+        {
+          "text": "实测",
+          "start_sec": 9.773,
+          "end_sec": 10.191,
+          "syl_count": 2
+        },
+        {
+          "text": "下来",
+          "start_sec": 10.191,
+          "end_sec": 10.787,
+          "syl_count": 2
+        },
+        {
+          "text": "命中率",
+          "start_sec": 10.787,
+          "end_sec": 11.35,
+          "syl_count": 3
+        },
+        {
+          "text": "百分之",
+          "start_sec": 11.35,
+          "end_sec": 11.913,
+          "syl_count": 3
+        },
+        {
+          "text": "九十",
+          "start_sec": 11.913,
+          "end_sec": 12.5,
+          "syl_count": 2
+        },
+        {
+          "text": "加速",
+          "start_sec": 12.5,
+          "end_sec": 12.861,
+          "syl_count": 2
+        },
+        {
+          "text": "二十",
+          "start_sec": 12.861,
+          "end_sec": 13.222,
+          "syl_count": 2
+        },
+        {
+          "text": "三倍",
+          "start_sec": 13.222,
+          "end_sec": 14.12,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s03",
+      "speaker": "主讲",
+      "text": "出片时间，从 135 秒降到 6 秒。",
+      "spoken_text": "出片时间，从一百三十五秒降到六秒。",
+      "start_sec": 14.873,
+      "end_sec": 18.563,
+      "syllables": 15,
+      "planned_samples": 162736,
+      "actual_samples": 162736,
+      "words": [
+        {
+          "text": "出片",
+          "start_sec": 14.873,
+          "end_sec": 15.319,
+          "syl_count": 2
+        },
+        {
+          "text": "时间",
+          "start_sec": 15.319,
+          "end_sec": 15.933,
+          "syl_count": 2
+        },
+        {
+          "text": "从一",
+          "start_sec": 15.933,
+          "end_sec": 16.327,
+          "syl_count": 2
+        },
+        {
+          "text": "百三",
+          "start_sec": 16.327,
+          "end_sec": 16.725,
+          "syl_count": 2
+        },
+        {
+          "text": "十五",
+          "start_sec": 16.725,
+          "end_sec": 17.077,
+          "syl_count": 2
+        },
+        {
+          "text": "秒降",
+          "start_sec": 17.077,
+          "end_sec": 17.483,
+          "syl_count": 2
+        },
+        {
+          "text": "到六秒",
+          "start_sec": 17.483,
+          "end_sec": 18.563,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s04",
+      "speaker": "",
+      "text": "要点回顾。",
+      "spoken_text": "要点回顾。",
+      "start_sec": 19.307,
+      "end_sec": 20.761,
+      "syllables": 4,
+      "planned_samples": 64116,
+      "actual_samples": 64116,
+      "words": [
+        {
+          "text": "要点",
+          "start_sec": 19.307,
+          "end_sec": 19.803,
+          "syl_count": 2
+        },
+        {
+          "text": "回顾",
+          "start_sec": 19.803,
+          "end_sec": 20.761,
+          "syl_count": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "斐波那契实现解读",
+  "subtitle": "逐行代码 + 真实运行",
+  "recipe": "code_walkthrough",
+  "code": "../demo.py",
+  "duration": 34,
+  "tone": "专业",
+  "points": [
+    "循环只保留最近两个数",
+    "输出在本地真实执行过"
+  ]
+}

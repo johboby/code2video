@@ -1,0 +1,44 @@
+{
+  "title": "双人对话演示",
+  "subtitle": "同一条片子里的两种音色",
+  "recipe": "custom",
+  "duration": 26,
+  "tone": "轻快",
+  "voice_roles": {
+    "主持": {"f0": 128.0, "style": "calm", "label": "沉稳男声"},
+    "嘉宾": {"f0": 208.0, "style": "bright", "label": "明快女声"}
+  },
+  "cover": true,
+  "recap": true,
+  "scenes": [
+    {
+      "type": "text", "weight": 1.0, "speaker": "主持",
+      "caption": "今天我们聊聊缓存命中",
+      "narration": "今天我们聊聊，缓存命中。",
+      "props": {"headline": "今天我们聊聊缓存命中", "typing": true}
+    },
+    {
+      "type": "text", "weight": 1.0, "speaker": "嘉宾",
+      "caption": "命中的帧根本不用重新画",
+      "narration": "没错，命中的帧根本不用重新画。",
+      "props": {"headline": "命中的帧不用重新画", "typing": true}
+    },
+    {
+      "type": "metric", "weight": 1.1, "speaker": "主持",
+      "caption": "命中率 90%，加速 23 倍",
+      "narration": "实测下来，命中率 90%，加速 23 倍。",
+      "props": {"heading": "实测", "note": "同一输入逐像素一致",
+                "metrics": [
+                  {"label": "命中率", "value": 90, "suffix": " %"},
+                  {"label": "加速", "value": 23, "suffix": " 倍"}
+                ]}
+    },
+    {
+      "type": "chart", "weight": 1.1, "speaker": "嘉宾",
+      "caption": "出片时间从 135 秒降到 6 秒",
+      "narration": "出片时间，从 135 秒降到 6 秒。",
+      "props": {"kind": "bar", "labels": ["首次", "二次"],
+                "values": [135, 6], "unit": "秒"}
+    }
+  ]
+}

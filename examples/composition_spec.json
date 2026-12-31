@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "编程式编排演示",
+    "subtitle": "",
+    "theme": "paper",
+    "fps": 30,
+    "width": 1280,
+    "height": 720,
+    "bpm": 112,
+    "audio_style": "lofi",
+    "voice": true,
+    "audio": true,
+    "voice_backend": "auto",
+    "voice_id": "zh-CN-YunxiNeural",
+    "voice_f0": 132.0,
+    "voice_rate": 1.0,
+    "voice_style": "narration",
+    "duck_db": -9.0,
+    "target_lufs": -16.0,
+    "burn_captions": true,
+    "transition": "fade",
+    "transition_sec": 0.45,
+    "safe_margin": 0.075
+  },
+  "sources": {},
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "title",
+      "duration": 1.8,
+      "transition_in": "fade",
+      "caption": "片段复用",
+      "narration": "片段复用。",
+      "props": {
+        "title": "片段复用",
+        "subtitle": "同一段开头，多处使用",
+        "kicker": "REUSABLE",
+        "badge": ""
+      }
+    },
+    {
+      "id": "s02",
+      "type": "text",
+      "duration": 2.554906376366143,
+      "transition_in": "fade",
+      "caption": "画面是时间的函数",
+      "narration": "画面是时间的函数。",
+      "props": {
+        "headline": "画面是时间的函数",
+        "sub": "",
+        "typing": true
+      }
+    },
+    {
+      "id": "s03",
+      "type": "text",
+      "duration": 1.8,
+      "transition_in": "fade",
+      "caption": "要点一",
+      "narration": "要点一。",
+      "props": {
+        "headline": "要点一"
+      }
+    },
+    {
+      "id": "s04",
+      "type": "text",
+      "duration": 1.8,
+      "transition_in": "fade",
+      "caption": "要点二",
+      "narration": "要点二。",
+      "props": {
+        "headline": "要点二"
+      }
+    },
+    {
+      "id": "s05",
+      "type": "text",
+      "duration": 1.8,
+      "transition_in": "fade",
+      "caption": "要点三",
+      "narration": "要点三。",
+      "props": {
+        "headline": "要点三"
+      }
+    },
+    {
+      "id": "s06",
+      "type": "chart",
+      "duration": 2.17827182878,
+      "transition_in": "fade",
+      "caption": "出片快了很多",
+      "narration": "出片快了很多。",
+      "props": {
+        "kind": "bar",
+        "labels": [
+          "改前",
+          "改后"
+        ],
+        "values": [
+          135,
+          6
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "type": "recap",
+      "duration": 1.8339223365911335,
+      "transition_in": "fade",
+      "caption": "要点回顾",
+      "narration": "要点回顾。",
+      "props": {
+        "heading": "TAKEAWAYS",
+        "title": "编程式编排演示",
+        "points": [
+          "可复用",
+          "可编排",
+          "可验收"
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "format": "code2video.word-timings/1",
+  "fps": 30,
+  "resolution": "768x432",
+  "source": "prosody-plan (deterministic, no ASR)",
+  "stats": {
+    "segments": 6,
+    "syllables": 48,
+    "words": 24,
+    "exact_sample_match": 6,
+    "monotonic": true,
+    "word_sec": 13.81
+  },
+  "segments": [
+    {
+      "scene_id": "s00",
+      "speaker": "",
+      "text": "斐波那契实现解读。",
+      "spoken_text": "斐波那契实现解读。",
+      "start_sec": 0.14,
+      "end_sec": 2.402,
+      "syllables": 8,
+      "planned_samples": 99750,
+      "actual_samples": 99750,
+      "words": [
+        {
+          "text": "斐波",
+          "start_sec": 0.14,
+          "end_sec": 0.634,
+          "syl_count": 2
+        },
+        {
+          "text": "那契",
+          "start_sec": 0.634,
+          "end_sec": 0.989,
+          "syl_count": 2
+        },
+        {
+          "text": "实现",
+          "start_sec": 0.989,
+          "end_sec": 1.403,
+          "syl_count": 2
+        },
+        {
+          "text": "解读",
+          "start_sec": 1.403,
+          "end_sec": 2.402,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s01",
+      "speaker": "",
+      "text": "逐行解读核心实现。",
+      "spoken_text": "逐行解读核心实现。",
+      "start_sec": 2.773,
+      "end_sec": 5.136,
+      "syllables": 8,
+      "planned_samples": 104176,
+      "actual_samples": 104176,
+      "words": [
+        {
+          "text": "逐行",
+          "start_sec": 2.773,
+          "end_sec": 3.298,
+          "syl_count": 2
+        },
+        {
+          "text": "解读",
+          "start_sec": 3.298,
+          "end_sec": 3.706,
+          "syl_count": 2
+        },
+        {
+          "text": "核心",
+          "start_sec": 3.706,
+          "end_sec": 4.122,
+          "syl_count": 2
+        },
+        {
+          "text": "实现",
+          "start_sec": 4.122,
+          "end_sec": 5.135,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s02",
+      "speaker": "",
+      "text": "本地真实执行结果。",
+      "spoken_text": "本地真实执行结果。",
+      "start_sec": 10.44,
+      "end_sec": 12.788,
+      "syllables": 8,
+      "planned_samples": 103541,
+      "actual_samples": 103541,
+      "words": [
+        {
+          "text": "本地",
+          "start_sec": 10.44,
+          "end_sec": 10.896,
+          "syl_count": 2
+        },
+        {
+          "text": "真实",
+          "start_sec": 10.896,
+          "end_sec": 11.31,
+          "syl_count": 2
+        },
+        {
+          "text": "执行",
+          "start_sec": 11.31,
+          "end_sec": 11.751,
+          "syl_count": 2
+        },
+        {
+          "text": "结果",
+          "start_sec": 11.751,
+          "end_sec": 12.788,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s03",
+      "speaker": "",
+      "text": "循环只保留最近两个数。",
+      "spoken_text": "循环只保留最近两个数。",
+      "start_sec": 13.34,
+      "end_sec": 16.057,
+      "syllables": 10,
+      "planned_samples": 119806,
+      "actual_samples": 119806,
+      "words": [
+        {
+          "text": "循环",
+          "start_sec": 13.34,
+          "end_sec": 13.879,
+          "syl_count": 2
+        },
+        {
+          "text": "只保",
+          "start_sec": 13.879,
+          "end_sec": 14.3,
+          "syl_count": 2
+        },
+        {
+          "text": "留最",
+          "start_sec": 14.3,
+          "end_sec": 14.699,
+          "syl_count": 2
+        },
+        {
+          "text": "近两",
+          "start_sec": 14.699,
+          "end_sec": 15.142,
+          "syl_count": 2
+        },
+        {
+          "text": "个数",
+          "start_sec": 15.142,
+          "end_sec": 16.057,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s04",
+      "speaker": "",
+      "text": "输出在本地真实执行过。",
+      "spoken_text": "输出在本地真实执行过。",
+      "start_sec": 16.373,
+      "end_sec": 19.042,
+      "syllables": 10,
+      "planned_samples": 117673,
+      "actual_samples": 117673,
+      "words": [
+        {
+          "text": "输出",
+          "start_sec": 16.373,
+          "end_sec": 16.84,
+          "syl_count": 2
+        },
+        {
+          "text": "在本",
+          "start_sec": 16.84,
+          "end_sec": 17.255,
+          "syl_count": 2
+        },
+        {
+          "text": "地真",
+          "start_sec": 17.255,
+          "end_sec": 17.621,
+          "syl_count": 2
+        },
+        {
+          "text": "实执",
+          "start_sec": 17.621,
+          "end_sec": 18.014,
+          "syl_count": 2
+        },
+        {
+          "text": "行过",
+          "start_sec": 18.014,
+          "end_sec": 19.041,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s05",
+      "speaker": "",
+      "text": "要点回顾。",
+      "spoken_text": "要点回顾。",
+      "start_sec": 19.373,
+      "end_sec": 20.827,
+      "syllables": 4,
+      "planned_samples": 64116,
+      "actual_samples": 64116,
+      "words": [
+        {
+          "text": "要点",
+          "start_sec": 19.373,
+          "end_sec": 19.869,
+          "syl_count": 2
+        },
+        {
+          "text": "回顾",
+          "start_sec": 19.869,
+          "end_sec": 20.827,
+          "syl_count": 2
+        }
+      ]
+    }
+  ]
+}

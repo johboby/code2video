@@ -1,0 +1,72 @@
+{
+  "format": "code2video.baseline/1",
+  "version": "1.9.7",
+  "cases": 8,
+  "rows": [
+    {
+      "name": "capabilities",
+      "exit": 0,
+      "stdout_sha256": "9c5bc365e2b719687b8ef92051f2cbd65c28d9d4e216091d0676162d91aa3f76",
+      "stdout_bytes": 8608,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "presets",
+      "exit": 0,
+      "stdout_sha256": "abcbc66e9e3d50f16910e358e643e1c29e8c2ba07da2b8fac0ffbbcb8e4bb75c",
+      "stdout_bytes": 719,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "paradigms",
+      "exit": 0,
+      "stdout_sha256": "55f983034591db2442d23a947d64eebcce4c3d6f0d527a50394385a9b60678fe",
+      "stdout_bytes": 2138,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "timeline-check",
+      "exit": 0,
+      "stdout_sha256": "5fab62df7b2bee3dbae693aa219934ebfac5f73c284361c802da44219aaaf061",
+      "stdout_bytes": 1273,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "voice-features",
+      "exit": 0,
+      "stdout_sha256": "eeb7853b98a69f62c038ae23e89192ba3cbf2326bce281a1497af348f080934b",
+      "stdout_bytes": 2103,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "alignment-check",
+      "exit": 0,
+      "stdout_sha256": "76a1d20b4cfad1dc21b088df5b9bb7fbbf2c9a18e3638bcb97d393a97fa4e6ee",
+      "stdout_bytes": 103,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "architecture",
+      "exit": 0,
+      "stdout_sha256": "3969ec252f8b460e81f805001e6fad4dc2a5fe93f5d760022622200dd8633c92",
+      "stdout_bytes": 33317,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "contracts-quick",
+      "exit": 0,
+      "stdout_sha256": "a2eba3f8065f5640e0f80c6f2bc5f5375b8b1cb398888d7e7ffa0ec2eb0d0a3a",
+      "stdout_bytes": 139,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    }
+  ],
+  "baseline_sha256": "b8828e1136c2d3def4d4033c56bb7ec9790beac5e11da8ef8e1e6ca91b897d88"
+}

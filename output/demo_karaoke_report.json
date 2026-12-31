@@ -1,0 +1,261 @@
+{
+  "output": "/data/workspace/code2video/output/demo_karaoke.mp4",
+  "size_bytes": 337801,
+  "resolution": "768x432",
+  "aspect_label": "",
+  "caption_reserve": 0.095,
+  "typo_unit": 432,
+  "fps": 30,
+  "total_frames": 316,
+  "duration_sec": 10.53,
+  "theme": "paper",
+  "scenes": [
+    {
+      "id": "s00",
+      "type": "text",
+      "start_frame": 0,
+      "end_frame": 158,
+      "start_sec": 0.0,
+      "end_sec": 5.27,
+      "transition_in": "fade",
+      "transition_frames": 0,
+      "caption": "命中率 90%，加速 23 倍",
+      "speaker": ""
+    },
+    {
+      "id": "s01",
+      "type": "text",
+      "start_frame": 158,
+      "end_frame": 316,
+      "start_sec": 5.27,
+      "end_sec": 10.53,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "v0.5 支持 8 类配方",
+      "speaker": ""
+    }
+  ],
+  "scene_type_count": {
+    "text": 2
+  },
+  "transitions_used": [
+    "fade"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/demo_karaoke.wav",
+    "duration_sec": 10.88,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.83,
+    "md5_pcm16": "264ec9c79f92790e63957d23314b4e56",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 190.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "s00",
+        "text": "命中率 90%，加速 23 倍。",
+        "start_sec": 0.14,
+        "end_sec": 3.895,
+        "duration": 3.755,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "s01",
+        "text": "版本 v0.5，一共支持 8 类配方。",
+        "start_sec": 5.407,
+        "end_sec": 9.028,
+        "duration": 3.621,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      }
+    ],
+    "voice_roles": {},
+    "speakers_used": [],
+    "speech_sec": 7.38,
+    "speech_coverage_pct": 70.0,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.83,
+    "music_lufs_before_duck": -19.74,
+    "voice_lufs": -13.24,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -5.57,
+    "prosody": {
+      "syllables": 27,
+      "segments": 2,
+      "f0_scale_std": 0.0625,
+      "f0_scale_range": 0.2802,
+      "duration_cv": 0.133,
+      "pause_count": 4,
+      "pauses_per_segment": 2.0
+    },
+    "word_timings": [
+      {
+        "scene_id": "s00",
+        "speaker": "",
+        "text": "命中率 90%，加速 23 倍。",
+        "spoken_text": "命中率百分之九十，加速二十三倍。",
+        "start_sec": 0.14,
+        "end_sec": 3.895,
+        "syllables": 14,
+        "planned_samples": 165608,
+        "actual_samples": 165608,
+        "words": [
+          {
+            "text": "命中率",
+            "start_sec": 0.14,
+            "end_sec": 0.839,
+            "syl_count": 3
+          },
+          {
+            "text": "百分之",
+            "start_sec": 0.839,
+            "end_sec": 1.469,
+            "syl_count": 3
+          },
+          {
+            "text": "九十",
+            "start_sec": 1.469,
+            "end_sec": 2.119,
+            "syl_count": 2
+          },
+          {
+            "text": "加速",
+            "start_sec": 2.119,
+            "end_sec": 2.506,
+            "syl_count": 2
+          },
+          {
+            "text": "二十",
+            "start_sec": 2.506,
+            "end_sec": 2.894,
+            "syl_count": 2
+          },
+          {
+            "text": "三倍",
+            "start_sec": 2.894,
+            "end_sec": 3.895,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s01",
+        "speaker": "",
+        "text": "版本 v0.5，一共支持 8 类配方。",
+        "spoken_text": "版本零点五，一共支持八类配方。",
+        "start_sec": 5.407,
+        "end_sec": 9.028,
+        "syllables": 13,
+        "planned_samples": 159692,
+        "actual_samples": 159692,
+        "words": [
+          {
+            "text": "版本",
+            "start_sec": 5.407,
+            "end_sec": 5.929,
+            "syl_count": 2
+          },
+          {
+            "text": "零点五",
+            "start_sec": 5.929,
+            "end_sec": 6.843,
+            "syl_count": 3
+          },
+          {
+            "text": "一共",
+            "start_sec": 6.843,
+            "end_sec": 7.213,
+            "syl_count": 2
+          },
+          {
+            "text": "支持",
+            "start_sec": 7.213,
+            "end_sec": 7.592,
+            "syl_count": 2
+          },
+          {
+            "text": "八类",
+            "start_sec": 7.592,
+            "end_sec": 7.996,
+            "syl_count": 2
+          },
+          {
+            "text": "配方",
+            "start_sec": 7.996,
+            "end_sec": 9.028,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 2,
+      "syllables": 27,
+      "words": 12,
+      "exact_sample_match": 2,
+      "monotonic": true,
+      "word_sec": 7.38
+    },
+    "sample_rate": 44100,
+    "duration_sec": 10.88,
+    "warning": []
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/demo_karaoke.srt",
+    "cues": 2
+  },
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/demo_karaoke_words.json",
+      "words": 12
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/demo_karaoke.ass",
+      "cues": 2,
+      "words": 12,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 2,
+      "syllables": 27,
+      "words": 12,
+      "exact_sample_match": 2,
+      "monotonic": true,
+      "word_sec": 7.38
+    },
+    "karaoke_burned": true
+  },
+  "bpm": 112.0,
+  "render_sec": 47.94,
+  "render_fps": 6.6,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": null,
+  "cache_hits": 0,
+  "static_frame_reuse": 99,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "264ec9c79f92790e63957d23314b4e56",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {}
+}

@@ -1,0 +1,1112 @@
+{
+  "schema_version": "code2video.ir/1",
+  "meta": {
+    "title": "Video as Code 引擎升级",
+    "subtitle": "声明式分镜 · 程序化配乐 · 确定性渲染",
+    "theme": "midnight",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "bpm": 104,
+    "audio": true,
+    "audio_style": "lofi",
+    "burn_captions": true,
+    "transition": "fade",
+    "transition_sec": 0.45,
+    "voice": true,
+    "voice_backend": "auto",
+    "voice_id": "zh-CN-YunxiNeural",
+    "voice_f0": 132.0,
+    "voice_rate": 1.0,
+    "voice_style": "narration",
+    "duck_db": -9.0,
+    "target_lufs": -16.0,
+    "safe_margin": 0.075,
+    "voice_role": "",
+    "voice_volume": 1.0,
+    "auto_voice_roles": true,
+    "require_neural": false,
+    "voice_roles": {},
+    "karaoke": false,
+    "caption_reserve": 0.095
+  },
+  "sources": {
+    "main": {
+      "path": "demo.py",
+      "language": "python",
+      "execute": true,
+      "snapshot_basename": "demo.py",
+      "snapshot_relative": true,
+      "inline_raw": [
+        "\"\"\"示例：一段用于生成讲解视频的小代码（会被真实执行并展示输出）。\"\"\"",
+        "",
+        "def fib(n: int) -> list[int]:",
+        "    seq = [0, 1]",
+        "    while len(seq) < n:",
+        "        seq.append(seq[-1] + seq[-2])",
+        "    return seq[:n]",
+        "",
+        "",
+        "def main():",
+        "    values = fib(10)",
+        "    total = sum(values)",
+        "    print(\"fib(10) =\", values)",
+        "    print(\"sum     =\", total)",
+        "    for i, v in enumerate(values):",
+        "        print(f\"  f({i:02d}) = {v:3d}\")",
+        "",
+        "",
+        "if __name__ == \"__main__\":",
+        "    main()"
+      ],
+      "inline_output": [
+        "fib(10) = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]",
+        "sum     = 88",
+        "  f(00) =   0",
+        "  f(01) =   1",
+        "  f(02) =   1",
+        "  f(03) =   2",
+        "  f(04) =   3",
+        "  f(05) =   5",
+        "  f(06) =   8",
+        "  f(07) =  13",
+        "  f(08) =  21",
+        "  f(09) =  34"
+      ],
+      "filename": "demo.py",
+      "snapshot_inlined": true
+    }
+  },
+  "timeline": {
+    "algebra": "seq/par/delay/trim/overlay/repeat",
+    "unit": "frame",
+    "fps": 30,
+    "total_frames": 1034,
+    "intervals": [
+      [
+        0,
+        78,
+        0,
+        "cover"
+      ],
+      [
+        78,
+        72,
+        0,
+        "thesis"
+      ],
+      [
+        150,
+        230,
+        0,
+        "walk"
+      ],
+      [
+        380,
+        90,
+        0,
+        "run"
+      ],
+      [
+        470,
+        102,
+        0,
+        "diff"
+      ],
+      [
+        572,
+        102,
+        0,
+        "chart"
+      ],
+      [
+        674,
+        102,
+        0,
+        "flow"
+      ],
+      [
+        776,
+        90,
+        0,
+        "metrics"
+      ],
+      [
+        866,
+        78,
+        0,
+        "poster"
+      ],
+      [
+        944,
+        90,
+        0,
+        "outro"
+      ]
+    ]
+  },
+  "tracks": [
+    {
+      "lane": 0,
+      "kind": "visual",
+      "elements": [
+        "cover",
+        "thesis",
+        "walk",
+        "run",
+        "diff",
+        "chart",
+        "flow",
+        "metrics",
+        "poster",
+        "outro"
+      ]
+    },
+    {
+      "lane": 1,
+      "kind": "captions",
+      "elements": [
+        "cover",
+        "thesis",
+        "walk",
+        "run",
+        "diff",
+        "chart",
+        "flow",
+        "metrics",
+        "poster",
+        "outro"
+      ]
+    },
+    {
+      "lane": 2,
+      "kind": "audio",
+      "elements": [
+        "cover",
+        "thesis",
+        "walk",
+        "run",
+        "diff",
+        "chart",
+        "flow",
+        "metrics",
+        "poster",
+        "outro"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cover",
+      "type": "title",
+      "start_frame": 0,
+      "frames": 78,
+      "caption": "Video as Code：把视频写成可执行程序",
+      "narration": "代码，也能拍出视频。",
+      "speaker": "",
+      "transition_in": "none",
+      "props": {
+        "title": "Video as Code",
+        "subtitle": "声明式分镜 · 程序化配乐 · 确定性渲染",
+        "kicker": "ENGINE v0.3  /  CODE -> MP4",
+        "badge": "10 SCENES  ·  7 TRANSITIONS  ·  BPM-SYNCED AUDIO"
+      }
+    },
+    {
+      "id": "thesis",
+      "type": "text",
+      "start_frame": 78,
+      "frames": 72,
+      "caption": "画面是时间的确定性函数，而不是录屏",
+      "narration": "每一帧，都是函数。",
+      "speaker": "",
+      "transition_in": "zoom",
+      "props": {
+        "headline": "每一帧都是纯函数的输出",
+        "typing": true,
+        "sub": "frame = f(index, storyboard)"
+      }
+    },
+    {
+      "id": "walk",
+      "type": "code",
+      "start_frame": 150,
+      "frames": 230,
+      "caption": "逐行聚焦、语法高亮与行级标注",
+      "narration": "先看这段实现。逐行聚焦，重点的地方会高亮出来。",
+      "speaker": "",
+      "transition_in": "dissolve",
+      "props": {
+        "source": "main",
+        "mode": "typing",
+        "auto_frames": true,
+        "frames_per_line": 10,
+        "highlight_lines": [
+          3,
+          4
+        ],
+        "callouts": [
+          {
+            "line": 3,
+            "text": "循环生成下一项"
+          },
+          {
+            "line": 10,
+            "text": "把结果打印到终端"
+          }
+        ]
+      }
+    },
+    {
+      "id": "run",
+      "type": "terminal",
+      "start_frame": 380,
+      "frames": 90,
+      "caption": "代码被真实执行，输出逐行打字机呈现",
+      "narration": "代码真的跑过，输出就在这里。",
+      "speaker": "",
+      "transition_in": "wipe",
+      "props": {
+        "source": "main",
+        "heading": "运行结果 · subprocess 捕获"
+      }
+    },
+    {
+      "id": "diff",
+      "type": "compare",
+      "start_frame": 470,
+      "frames": 102,
+      "caption": "前后对比镜头：把变更一眼讲清楚",
+      "narration": "重构前后，变化一眼看清。",
+      "speaker": "",
+      "transition_in": "slide_left",
+      "props": {
+        "heading": "重构前后对比",
+        "note": "红=移除  绿=新增",
+        "left": {
+          "title": "BEFORE",
+          "badge": "手写循环",
+          "lines": [
+            "result = []",
+            "a, b = 0, 1",
+            "for i in range(n):",
+            "    result.append(a)",
+            "    a, b = b, a+b",
+            "-return result"
+          ]
+        },
+        "right": {
+          "title": "AFTER",
+          "badge": "声明式生成",
+          "lines": [
+            "+def fib(n):",
+            "+    seq = [0, 1]",
+            "+    while len(seq) < n:",
+            "+        seq.append(sum(seq[-2:]))",
+            "+    return seq[:n]",
+            "+print(fib(10))"
+          ]
+        }
+      }
+    },
+    {
+      "id": "chart",
+      "type": "chart",
+      "start_frame": 572,
+      "frames": 102,
+      "caption": "并行更快：四进程约六十四帧每秒",
+      "narration": "并行更快，四进程约六十四帧。",
+      "speaker": "",
+      "transition_in": "fade",
+      "props": {
+        "heading": "渲染吞吐对比",
+        "kind": "bar",
+        "labels": [
+          "串行",
+          "2进程",
+          "4进程",
+          "6进程"
+        ],
+        "values": [
+          50.5,
+          58.0,
+          63.6,
+          67.2
+        ],
+        "unit": "frames / second",
+        "note": "多进程并行渲染 + 有序重排 + 静态帧复用"
+      }
+    },
+    {
+      "id": "flow",
+      "type": "flow",
+      "start_frame": 674,
+      "frames": 102,
+      "caption": "流水线：从源码到 MP4 的六个阶段",
+      "narration": "从分镜到成片，一共六个阶段。",
+      "speaker": "",
+      "transition_in": "slide_up",
+      "props": {
+        "heading": "渲染流水线",
+        "cols": 3,
+        "note": "节点按节拍依次入场",
+        "nodes": [
+          {
+            "label": "Spec",
+            "tag": "DSL"
+          },
+          {
+            "label": "Planner",
+            "tag": "分镜"
+          },
+          {
+            "label": "Highlight",
+            "tag": "Pygments"
+          },
+          {
+            "label": "Renderer",
+            "tag": "Pillow"
+          },
+          {
+            "label": "Encoder",
+            "tag": "FFmpeg"
+          },
+          {
+            "label": "MP4 + SRT",
+            "tag": "交付"
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metrics",
+      "type": "metric",
+      "start_frame": 776,
+      "frames": 90,
+      "caption": "十种场景、七种转场，全部来自本地实测",
+      "narration": "十种场景，七种转场。",
+      "speaker": "",
+      "transition_in": "dissolve",
+      "props": {
+        "heading": "本地实测",
+        "note": "同一输入，逐像素一致",
+        "metrics": [
+          {
+            "label": "场景类型",
+            "value": 10,
+            "suffix": " 种"
+          },
+          {
+            "label": "转场",
+            "value": 7,
+            "suffix": " 种"
+          },
+          {
+            "label": "确定性",
+            "value": 100,
+            "suffix": " %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "poster",
+      "type": "image",
+      "start_frame": 866,
+      "frames": 78,
+      "caption": "本地素材也能做 Ken Burns 镜头运动",
+      "narration": "素材也能动起来。",
+      "speaker": "",
+      "transition_in": "zoom",
+      "props": {
+        "path": "assets/cover.png",
+        "label": "本地图片 · 缩放平移 · 无需浏览器",
+        "kenburns": true
+      }
+    },
+    {
+      "id": "outro",
+      "type": "recap",
+      "start_frame": 944,
+      "frames": 90,
+      "caption": "工程可版本控制、可批量、可复现",
+      "narration": "可版本控制，可批量，可复现。",
+      "speaker": "",
+      "transition_in": "fade",
+      "props": {
+        "heading": "本次升级",
+        "title": "Video as Code v0.3",
+        "points": [
+          "声明式分镜 DSL，10 种场景自由编排",
+          "7 种确定性转场，含溶解与缩放",
+          "BPM 对齐的程序化配乐与节拍动画",
+          "SRT 字幕、场景级缓存与可审计报告"
+        ]
+      }
+    }
+  ],
+  "elements": [
+    {
+      "id": "cover",
+      "type": "title",
+      "start_frame": 0,
+      "frames": 78,
+      "caption": "Video as Code：把视频写成可执行程序",
+      "narration": "代码，也能拍出视频。",
+      "speaker": "",
+      "transition_in": "none",
+      "props": {
+        "title": "Video as Code",
+        "subtitle": "声明式分镜 · 程序化配乐 · 确定性渲染",
+        "kicker": "ENGINE v0.3  /  CODE -> MP4",
+        "badge": "10 SCENES  ·  7 TRANSITIONS  ·  BPM-SYNCED AUDIO"
+      }
+    },
+    {
+      "id": "thesis",
+      "type": "text",
+      "start_frame": 78,
+      "frames": 72,
+      "caption": "画面是时间的确定性函数，而不是录屏",
+      "narration": "每一帧，都是函数。",
+      "speaker": "",
+      "transition_in": "zoom",
+      "props": {
+        "headline": "每一帧都是纯函数的输出",
+        "typing": true,
+        "sub": "frame = f(index, storyboard)"
+      }
+    },
+    {
+      "id": "walk",
+      "type": "code",
+      "start_frame": 150,
+      "frames": 230,
+      "caption": "逐行聚焦、语法高亮与行级标注",
+      "narration": "先看这段实现。逐行聚焦，重点的地方会高亮出来。",
+      "speaker": "",
+      "transition_in": "dissolve",
+      "props": {
+        "source": "main",
+        "mode": "typing",
+        "auto_frames": true,
+        "frames_per_line": 10,
+        "highlight_lines": [
+          3,
+          4
+        ],
+        "callouts": [
+          {
+            "line": 3,
+            "text": "循环生成下一项"
+          },
+          {
+            "line": 10,
+            "text": "把结果打印到终端"
+          }
+        ]
+      }
+    },
+    {
+      "id": "run",
+      "type": "terminal",
+      "start_frame": 380,
+      "frames": 90,
+      "caption": "代码被真实执行，输出逐行打字机呈现",
+      "narration": "代码真的跑过，输出就在这里。",
+      "speaker": "",
+      "transition_in": "wipe",
+      "props": {
+        "source": "main",
+        "heading": "运行结果 · subprocess 捕获"
+      }
+    },
+    {
+      "id": "diff",
+      "type": "compare",
+      "start_frame": 470,
+      "frames": 102,
+      "caption": "前后对比镜头：把变更一眼讲清楚",
+      "narration": "重构前后，变化一眼看清。",
+      "speaker": "",
+      "transition_in": "slide_left",
+      "props": {
+        "heading": "重构前后对比",
+        "note": "红=移除  绿=新增",
+        "left": {
+          "title": "BEFORE",
+          "badge": "手写循环",
+          "lines": [
+            "result = []",
+            "a, b = 0, 1",
+            "for i in range(n):",
+            "    result.append(a)",
+            "    a, b = b, a+b",
+            "-return result"
+          ]
+        },
+        "right": {
+          "title": "AFTER",
+          "badge": "声明式生成",
+          "lines": [
+            "+def fib(n):",
+            "+    seq = [0, 1]",
+            "+    while len(seq) < n:",
+            "+        seq.append(sum(seq[-2:]))",
+            "+    return seq[:n]",
+            "+print(fib(10))"
+          ]
+        }
+      }
+    },
+    {
+      "id": "chart",
+      "type": "chart",
+      "start_frame": 572,
+      "frames": 102,
+      "caption": "并行更快：四进程约六十四帧每秒",
+      "narration": "并行更快，四进程约六十四帧。",
+      "speaker": "",
+      "transition_in": "fade",
+      "props": {
+        "heading": "渲染吞吐对比",
+        "kind": "bar",
+        "labels": [
+          "串行",
+          "2进程",
+          "4进程",
+          "6进程"
+        ],
+        "values": [
+          50.5,
+          58.0,
+          63.6,
+          67.2
+        ],
+        "unit": "frames / second",
+        "note": "多进程并行渲染 + 有序重排 + 静态帧复用"
+      }
+    },
+    {
+      "id": "flow",
+      "type": "flow",
+      "start_frame": 674,
+      "frames": 102,
+      "caption": "流水线：从源码到 MP4 的六个阶段",
+      "narration": "从分镜到成片，一共六个阶段。",
+      "speaker": "",
+      "transition_in": "slide_up",
+      "props": {
+        "heading": "渲染流水线",
+        "cols": 3,
+        "note": "节点按节拍依次入场",
+        "nodes": [
+          {
+            "label": "Spec",
+            "tag": "DSL"
+          },
+          {
+            "label": "Planner",
+            "tag": "分镜"
+          },
+          {
+            "label": "Highlight",
+            "tag": "Pygments"
+          },
+          {
+            "label": "Renderer",
+            "tag": "Pillow"
+          },
+          {
+            "label": "Encoder",
+            "tag": "FFmpeg"
+          },
+          {
+            "label": "MP4 + SRT",
+            "tag": "交付"
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metrics",
+      "type": "metric",
+      "start_frame": 776,
+      "frames": 90,
+      "caption": "十种场景、七种转场，全部来自本地实测",
+      "narration": "十种场景，七种转场。",
+      "speaker": "",
+      "transition_in": "dissolve",
+      "props": {
+        "heading": "本地实测",
+        "note": "同一输入，逐像素一致",
+        "metrics": [
+          {
+            "label": "场景类型",
+            "value": 10,
+            "suffix": " 种"
+          },
+          {
+            "label": "转场",
+            "value": 7,
+            "suffix": " 种"
+          },
+          {
+            "label": "确定性",
+            "value": 100,
+            "suffix": " %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "poster",
+      "type": "image",
+      "start_frame": 866,
+      "frames": 78,
+      "caption": "本地素材也能做 Ken Burns 镜头运动",
+      "narration": "素材也能动起来。",
+      "speaker": "",
+      "transition_in": "zoom",
+      "props": {
+        "path": "assets/cover.png",
+        "label": "本地图片 · 缩放平移 · 无需浏览器",
+        "kenburns": true
+      }
+    },
+    {
+      "id": "outro",
+      "type": "recap",
+      "start_frame": 944,
+      "frames": 90,
+      "caption": "工程可版本控制、可批量、可复现",
+      "narration": "可版本控制，可批量，可复现。",
+      "speaker": "",
+      "transition_in": "fade",
+      "props": {
+        "heading": "本次升级",
+        "title": "Video as Code v0.3",
+        "points": [
+          "声明式分镜 DSL，10 种场景自由编排",
+          "7 种确定性转场，含溶解与缩放",
+          "BPM 对齐的程序化配乐与节拍动画",
+          "SRT 字幕、场景级缓存与可审计报告"
+        ]
+      }
+    }
+  ],
+  "audio": {
+    "backend": "auto",
+    "voice_id": "zh-CN-YunxiNeural",
+    "style": "narration",
+    "rate": 1.0,
+    "target_lufs": -16.0,
+    "music_style": "lofi",
+    "alignment_contract": "word-boundary or forced-alignment readback"
+  },
+  "constraints": {
+    "safe_margin": 0.075,
+    "caption_reserve": 0.095,
+    "theme": "midnight",
+    "theme_tokens_norm": null,
+    "hard": [
+      "no-overflow",
+      "no-overlap",
+      "min-font-size",
+      "contrast",
+      "caption-cps"
+    ],
+    "soft": [
+      "visual-balance",
+      "whitespace",
+      "tempo"
+    ]
+  },
+  "provenance": null,
+  "spec_projection": {
+    "meta": {
+      "title": "Video as Code 引擎升级",
+      "subtitle": "声明式分镜 · 程序化配乐 · 确定性渲染",
+      "theme": "midnight",
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "bpm": 104,
+      "audio": true,
+      "audio_style": "lofi",
+      "burn_captions": true,
+      "transition": "fade",
+      "transition_sec": 0.45,
+      "voice": true,
+      "voice_backend": "auto",
+      "voice_id": "zh-CN-YunxiNeural",
+      "voice_f0": 132.0,
+      "voice_rate": 1.0,
+      "voice_style": "narration",
+      "duck_db": -9.0,
+      "target_lufs": -16.0,
+      "safe_margin": 0.075,
+      "voice_role": "",
+      "voice_volume": 1.0,
+      "auto_voice_roles": true,
+      "require_neural": false,
+      "voice_roles": {},
+      "karaoke": false,
+      "caption_reserve": 0.095
+    },
+    "sources": {
+      "main": {
+        "path": "demo.py",
+        "language": "python",
+        "execute": true,
+        "snapshot_basename": "demo.py",
+        "snapshot_relative": true,
+        "inline_raw": [
+          "\"\"\"示例：一段用于生成讲解视频的小代码（会被真实执行并展示输出）。\"\"\"",
+          "",
+          "def fib(n: int) -> list[int]:",
+          "    seq = [0, 1]",
+          "    while len(seq) < n:",
+          "        seq.append(seq[-1] + seq[-2])",
+          "    return seq[:n]",
+          "",
+          "",
+          "def main():",
+          "    values = fib(10)",
+          "    total = sum(values)",
+          "    print(\"fib(10) =\", values)",
+          "    print(\"sum     =\", total)",
+          "    for i, v in enumerate(values):",
+          "        print(f\"  f({i:02d}) = {v:3d}\")",
+          "",
+          "",
+          "if __name__ == \"__main__\":",
+          "    main()"
+        ],
+        "inline_output": [
+          "fib(10) = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]",
+          "sum     = 88",
+          "  f(00) =   0",
+          "  f(01) =   1",
+          "  f(02) =   1",
+          "  f(03) =   2",
+          "  f(04) =   3",
+          "  f(05) =   5",
+          "  f(06) =   8",
+          "  f(07) =  13",
+          "  f(08) =  21",
+          "  f(09) =  34"
+        ],
+        "filename": "demo.py",
+        "snapshot_inlined": true
+      }
+    },
+    "scenes": [
+      {
+        "id": "cover",
+        "type": "title",
+        "duration": 2.6,
+        "transition_in": "none",
+        "caption": "Video as Code：把视频写成可执行程序",
+        "props": {
+          "title": "Video as Code",
+          "subtitle": "声明式分镜 · 程序化配乐 · 确定性渲染",
+          "kicker": "ENGINE v0.3  /  CODE -> MP4",
+          "badge": "10 SCENES  ·  7 TRANSITIONS  ·  BPM-SYNCED AUDIO"
+        },
+        "narration": "代码，也能拍出视频。",
+        "speaker": ""
+      },
+      {
+        "id": "thesis",
+        "type": "text",
+        "duration": 2.4,
+        "transition_in": "zoom",
+        "caption": "画面是时间的确定性函数，而不是录屏",
+        "props": {
+          "headline": "每一帧都是纯函数的输出",
+          "typing": true,
+          "sub": "frame = f(index, storyboard)"
+        },
+        "narration": "每一帧，都是函数。",
+        "speaker": ""
+      },
+      {
+        "id": "walk",
+        "type": "code",
+        "transition_in": "dissolve",
+        "caption": "逐行聚焦、语法高亮与行级标注",
+        "props": {
+          "source": "main",
+          "mode": "typing",
+          "auto_frames": true,
+          "frames_per_line": 10,
+          "highlight_lines": [
+            3,
+            4
+          ],
+          "callouts": [
+            {
+              "line": 3,
+              "text": "循环生成下一项"
+            },
+            {
+              "line": 10,
+              "text": "把结果打印到终端"
+            }
+          ]
+        },
+        "narration": "先看这段实现。逐行聚焦，重点的地方会高亮出来。",
+        "duration": 3.0,
+        "speaker": ""
+      },
+      {
+        "id": "run",
+        "type": "terminal",
+        "duration": 3.0,
+        "transition_in": "wipe",
+        "caption": "代码被真实执行，输出逐行打字机呈现",
+        "props": {
+          "source": "main",
+          "heading": "运行结果 · subprocess 捕获"
+        },
+        "narration": "代码真的跑过，输出就在这里。",
+        "speaker": ""
+      },
+      {
+        "id": "diff",
+        "type": "compare",
+        "duration": 3.4,
+        "transition_in": "slide_left",
+        "caption": "前后对比镜头：把变更一眼讲清楚",
+        "props": {
+          "heading": "重构前后对比",
+          "note": "红=移除  绿=新增",
+          "left": {
+            "title": "BEFORE",
+            "badge": "手写循环",
+            "lines": [
+              "result = []",
+              "a, b = 0, 1",
+              "for i in range(n):",
+              "    result.append(a)",
+              "    a, b = b, a+b",
+              "-return result"
+            ]
+          },
+          "right": {
+            "title": "AFTER",
+            "badge": "声明式生成",
+            "lines": [
+              "+def fib(n):",
+              "+    seq = [0, 1]",
+              "+    while len(seq) < n:",
+              "+        seq.append(sum(seq[-2:]))",
+              "+    return seq[:n]",
+              "+print(fib(10))"
+            ]
+          }
+        },
+        "narration": "重构前后，变化一眼看清。",
+        "speaker": ""
+      },
+      {
+        "id": "chart",
+        "type": "chart",
+        "duration": 3.4,
+        "transition_in": "fade",
+        "caption": "并行更快：四进程约六十四帧每秒",
+        "props": {
+          "heading": "渲染吞吐对比",
+          "kind": "bar",
+          "labels": [
+            "串行",
+            "2进程",
+            "4进程",
+            "6进程"
+          ],
+          "values": [
+            50.5,
+            58.0,
+            63.6,
+            67.2
+          ],
+          "unit": "frames / second",
+          "note": "多进程并行渲染 + 有序重排 + 静态帧复用"
+        },
+        "narration": "并行更快，四进程约六十四帧。",
+        "speaker": ""
+      },
+      {
+        "id": "flow",
+        "type": "flow",
+        "duration": 3.4,
+        "transition_in": "slide_up",
+        "caption": "流水线：从源码到 MP4 的六个阶段",
+        "props": {
+          "heading": "渲染流水线",
+          "cols": 3,
+          "note": "节点按节拍依次入场",
+          "nodes": [
+            {
+              "label": "Spec",
+              "tag": "DSL"
+            },
+            {
+              "label": "Planner",
+              "tag": "分镜"
+            },
+            {
+              "label": "Highlight",
+              "tag": "Pygments"
+            },
+            {
+              "label": "Renderer",
+              "tag": "Pillow"
+            },
+            {
+              "label": "Encoder",
+              "tag": "FFmpeg"
+            },
+            {
+              "label": "MP4 + SRT",
+              "tag": "交付"
+            }
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        "narration": "从分镜到成片，一共六个阶段。",
+        "speaker": ""
+      },
+      {
+        "id": "metrics",
+        "type": "metric",
+        "duration": 3.0,
+        "transition_in": "dissolve",
+        "caption": "十种场景、七种转场，全部来自本地实测",
+        "props": {
+          "heading": "本地实测",
+          "note": "同一输入，逐像素一致",
+          "metrics": [
+            {
+              "label": "场景类型",
+              "value": 10,
+              "suffix": " 种"
+            },
+            {
+              "label": "转场",
+              "value": 7,
+              "suffix": " 种"
+            },
+            {
+              "label": "确定性",
+              "value": 100,
+              "suffix": " %"
+            }
+          ]
+        },
+        "narration": "十种场景，七种转场。",
+        "speaker": ""
+      },
+      {
+        "id": "poster",
+        "type": "image",
+        "duration": 2.6,
+        "transition_in": "zoom",
+        "caption": "本地素材也能做 Ken Burns 镜头运动",
+        "props": {
+          "path": "assets/cover.png",
+          "label": "本地图片 · 缩放平移 · 无需浏览器",
+          "kenburns": true
+        },
+        "narration": "素材也能动起来。",
+        "speaker": ""
+      },
+      {
+        "id": "outro",
+        "type": "recap",
+        "duration": 3.0,
+        "transition_in": "fade",
+        "caption": "工程可版本控制、可批量、可复现",
+        "props": {
+          "heading": "本次升级",
+          "title": "Video as Code v0.3",
+          "points": [
+            "声明式分镜 DSL，10 种场景自由编排",
+            "7 种确定性转场，含溶解与缩放",
+            "BPM 对齐的程序化配乐与节拍动画",
+            "SRT 字幕、场景级缓存与可审计报告"
+          ]
+        },
+        "narration": "可版本控制，可批量，可复现。",
+        "speaker": ""
+      }
+    ]
+  },
+  "content_sha256": "7a8440058026ba0009423cb3bb90f520a074693ba52fc9b982f5b0cf66afc58a"
+}

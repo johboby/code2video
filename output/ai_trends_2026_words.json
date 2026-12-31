@@ -1,0 +1,652 @@
+{
+  "format": "code2video.word-timings/1",
+  "fps": 30,
+  "resolution": "1280x720",
+  "source": "prosody-plan (deterministic, no ASR)",
+  "stats": {
+    "segments": 12,
+    "syllables": 173,
+    "words": 80,
+    "exact_sample_match": 12,
+    "monotonic": true,
+    "word_sec": 44.62
+  },
+  "segments": [
+    {
+      "scene_id": "cover",
+      "speaker": "",
+      "text": "人工智能趋势，重心变了。",
+      "spoken_text": "人工智能趋势，重心变了。",
+      "start_sec": 0.14,
+      "end_sec": 2.991,
+      "syllables": 10,
+      "planned_samples": 125744,
+      "actual_samples": 125744,
+      "words": [
+        {
+          "text": "人工",
+          "start_sec": 0.14,
+          "end_sec": 0.673,
+          "syl_count": 2
+        },
+        {
+          "text": "智能",
+          "start_sec": 0.673,
+          "end_sec": 1.08,
+          "syl_count": 2
+        },
+        {
+          "text": "趋势",
+          "start_sec": 1.08,
+          "end_sec": 1.667,
+          "syl_count": 2
+        },
+        {
+          "text": "重心",
+          "start_sec": 1.667,
+          "end_sec": 2.109,
+          "syl_count": 2
+        },
+        {
+          "text": "变了",
+          "start_sec": 2.109,
+          "end_sec": 2.991,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "thesis",
+      "speaker": "",
+      "text": "模型竞赛过去了，重心是能把活干完。",
+      "spoken_text": "模型竞赛过去了，重心是能把活干完。",
+      "start_sec": 3.14,
+      "end_sec": 6.441,
+      "syllables": 15,
+      "planned_samples": 145569,
+      "actual_samples": 145569,
+      "words": [
+        {
+          "text": "模型",
+          "start_sec": 3.14,
+          "end_sec": 3.586,
+          "syl_count": 2
+        },
+        {
+          "text": "竞赛",
+          "start_sec": 3.586,
+          "end_sec": 3.939,
+          "syl_count": 2
+        },
+        {
+          "text": "过去了",
+          "start_sec": 3.939,
+          "end_sec": 4.513,
+          "syl_count": 3
+        },
+        {
+          "text": "重心",
+          "start_sec": 4.513,
+          "end_sec": 4.867,
+          "syl_count": 2
+        },
+        {
+          "text": "是能",
+          "start_sec": 4.867,
+          "end_sec": 5.211,
+          "syl_count": 2
+        },
+        {
+          "text": "把活",
+          "start_sec": 5.211,
+          "end_sec": 5.593,
+          "syl_count": 2
+        },
+        {
+          "text": "干完",
+          "start_sec": 5.593,
+          "end_sec": 6.441,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "cost",
+      "speaker": "",
+      "text": "看成本。十八个月，降了二百八十倍。",
+      "spoken_text": "看成本。十八个月，降了二百八十倍。",
+      "start_sec": 6.541,
+      "end_sec": 10.566,
+      "syllables": 14,
+      "planned_samples": 177494,
+      "actual_samples": 177494,
+      "words": [
+        {
+          "text": "看成本",
+          "start_sec": 6.541,
+          "end_sec": 7.726,
+          "syl_count": 3
+        },
+        {
+          "text": "十八",
+          "start_sec": 7.726,
+          "end_sec": 8.13,
+          "syl_count": 2
+        },
+        {
+          "text": "个月",
+          "start_sec": 8.13,
+          "end_sec": 8.69,
+          "syl_count": 2
+        },
+        {
+          "text": "降了",
+          "start_sec": 8.69,
+          "end_sec": 8.998,
+          "syl_count": 2
+        },
+        {
+          "text": "二百",
+          "start_sec": 8.998,
+          "end_sec": 9.395,
+          "syl_count": 2
+        },
+        {
+          "text": "八十倍",
+          "start_sec": 9.395,
+          "end_sec": 10.566,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "agent_adoption",
+      "speaker": "",
+      "text": "智能体快速铺开，采纳率两年翻了一倍多。",
+      "spoken_text": "智能体快速铺开，采纳率两年翻了一倍多。",
+      "start_sec": 10.74,
+      "end_sec": 14.96,
+      "syllables": 17,
+      "planned_samples": 186110,
+      "actual_samples": 186110,
+      "words": [
+        {
+          "text": "智能",
+          "start_sec": 10.74,
+          "end_sec": 11.228,
+          "syl_count": 2
+        },
+        {
+          "text": "体快",
+          "start_sec": 11.228,
+          "end_sec": 11.62,
+          "syl_count": 2
+        },
+        {
+          "text": "速铺开",
+          "start_sec": 11.62,
+          "end_sec": 12.4,
+          "syl_count": 3
+        },
+        {
+          "text": "采纳",
+          "start_sec": 12.4,
+          "end_sec": 12.811,
+          "syl_count": 2
+        },
+        {
+          "text": "率两",
+          "start_sec": 12.811,
+          "end_sec": 13.213,
+          "syl_count": 2
+        },
+        {
+          "text": "年翻",
+          "start_sec": 13.213,
+          "end_sec": 13.678,
+          "syl_count": 2
+        },
+        {
+          "text": "了一",
+          "start_sec": 13.678,
+          "end_sec": 13.975,
+          "syl_count": 2
+        },
+        {
+          "text": "倍多",
+          "start_sec": 13.975,
+          "end_sec": 14.96,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "agent_scale",
+      "speaker": "",
+      "text": "IDC 预计，活跃智能体从两百万到五百万。",
+      "spoken_text": "IDC预计，活跃智能体从两百万到五百万。",
+      "start_sec": 15.34,
+      "end_sec": 19.251,
+      "syllables": 15,
+      "planned_samples": 172456,
+      "actual_samples": 172456,
+      "words": [
+        {
+          "text": "预计",
+          "start_sec": 15.34,
+          "end_sec": 15.974,
+          "syl_count": 2
+        },
+        {
+          "text": "活跃",
+          "start_sec": 15.974,
+          "end_sec": 16.396,
+          "syl_count": 2
+        },
+        {
+          "text": "智能",
+          "start_sec": 16.396,
+          "end_sec": 16.8,
+          "syl_count": 2
+        },
+        {
+          "text": "体从",
+          "start_sec": 16.8,
+          "end_sec": 17.228,
+          "syl_count": 2
+        },
+        {
+          "text": "两百",
+          "start_sec": 17.228,
+          "end_sec": 17.687,
+          "syl_count": 2
+        },
+        {
+          "text": "万到",
+          "start_sec": 17.687,
+          "end_sec": 18.059,
+          "syl_count": 2
+        },
+        {
+          "text": "五百万",
+          "start_sec": 18.059,
+          "end_sec": 19.251,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "agent_image",
+      "speaker": "",
+      "text": "从会聊天到能干事，这是最实质的变化。",
+      "spoken_text": "从会聊天到能干事，这是最实质的变化。",
+      "start_sec": 19.54,
+      "end_sec": 23.023,
+      "syllables": 16,
+      "planned_samples": 153610,
+      "actual_samples": 153610,
+      "words": [
+        {
+          "text": "从会",
+          "start_sec": 19.54,
+          "end_sec": 20.008,
+          "syl_count": 2
+        },
+        {
+          "text": "聊天",
+          "start_sec": 20.008,
+          "end_sec": 20.408,
+          "syl_count": 2
+        },
+        {
+          "text": "到能",
+          "start_sec": 20.408,
+          "end_sec": 20.775,
+          "syl_count": 2
+        },
+        {
+          "text": "干事",
+          "start_sec": 20.775,
+          "end_sec": 21.279,
+          "syl_count": 2
+        },
+        {
+          "text": "这是",
+          "start_sec": 21.279,
+          "end_sec": 21.566,
+          "syl_count": 2
+        },
+        {
+          "text": "最实",
+          "start_sec": 21.566,
+          "end_sec": 21.906,
+          "syl_count": 2
+        },
+        {
+          "text": "质的",
+          "start_sec": 21.906,
+          "end_sec": 22.148,
+          "syl_count": 2
+        },
+        {
+          "text": "变化",
+          "start_sec": 22.148,
+          "end_sec": 23.023,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "protocols",
+      "speaker": "",
+      "text": "协议定型：MCP 管工具，上下文工程成了标准。",
+      "spoken_text": "协议定型：MCP管工具，上下文工程成了标准。",
+      "start_sec": 23.14,
+      "end_sec": 27.375,
+      "syllables": 16,
+      "planned_samples": 186763,
+      "actual_samples": 186763,
+      "words": [
+        {
+          "text": "协议",
+          "start_sec": 23.14,
+          "end_sec": 23.556,
+          "syl_count": 2
+        },
+        {
+          "text": "定型",
+          "start_sec": 23.556,
+          "end_sec": 24.453,
+          "syl_count": 2
+        },
+        {
+          "text": "管工具",
+          "start_sec": 24.453,
+          "end_sec": 25.185,
+          "syl_count": 3
+        },
+        {
+          "text": "上下",
+          "start_sec": 25.185,
+          "end_sec": 25.539,
+          "syl_count": 2
+        },
+        {
+          "text": "文工",
+          "start_sec": 25.539,
+          "end_sec": 25.918,
+          "syl_count": 2
+        },
+        {
+          "text": "程成",
+          "start_sec": 25.918,
+          "end_sec": 26.36,
+          "syl_count": 2
+        },
+        {
+          "text": "了标准",
+          "start_sec": 26.36,
+          "end_sec": 27.375,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "compute_image",
+      "speaker": "",
+      "text": "竞争焦点，从堆卡转向系统效率。",
+      "spoken_text": "竞争焦点，从堆卡转向系统效率。",
+      "start_sec": 27.54,
+      "end_sec": 31.191,
+      "syllables": 13,
+      "planned_samples": 161007,
+      "actual_samples": 161007,
+      "words": [
+        {
+          "text": "竞争",
+          "start_sec": 27.54,
+          "end_sec": 28.066,
+          "syl_count": 2
+        },
+        {
+          "text": "焦点",
+          "start_sec": 28.066,
+          "end_sec": 28.757,
+          "syl_count": 2
+        },
+        {
+          "text": "从堆",
+          "start_sec": 28.757,
+          "end_sec": 29.198,
+          "syl_count": 2
+        },
+        {
+          "text": "卡转",
+          "start_sec": 29.198,
+          "end_sec": 29.631,
+          "syl_count": 2
+        },
+        {
+          "text": "向系",
+          "start_sec": 29.631,
+          "end_sec": 30.015,
+          "syl_count": 2
+        },
+        {
+          "text": "统效率",
+          "start_sec": 30.015,
+          "end_sec": 31.191,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "industry",
+      "speaker": "",
+      "text": "产业侧，核心规模超过一点二万亿元。",
+      "spoken_text": "产业侧，核心规模超过一点二万亿元。",
+      "start_sec": 31.34,
+      "end_sec": 35.192,
+      "syllables": 15,
+      "planned_samples": 169863,
+      "actual_samples": 169863,
+      "words": [
+        {
+          "text": "产业侧",
+          "start_sec": 31.34,
+          "end_sec": 32.225,
+          "syl_count": 3
+        },
+        {
+          "text": "核心",
+          "start_sec": 32.225,
+          "end_sec": 32.65,
+          "syl_count": 2
+        },
+        {
+          "text": "规模",
+          "start_sec": 32.65,
+          "end_sec": 33.038,
+          "syl_count": 2
+        },
+        {
+          "text": "超过",
+          "start_sec": 33.038,
+          "end_sec": 33.433,
+          "syl_count": 2
+        },
+        {
+          "text": "一点",
+          "start_sec": 33.433,
+          "end_sec": 33.853,
+          "syl_count": 2
+        },
+        {
+          "text": "二万",
+          "start_sec": 33.853,
+          "end_sec": 34.228,
+          "syl_count": 2
+        },
+        {
+          "text": "亿元",
+          "start_sec": 34.228,
+          "end_sec": 35.192,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "paradigm",
+      "speaker": "",
+      "text": "但部署率上去了，交付深度还没跟上。",
+      "spoken_text": "但部署率上去了，交付深度还没跟上。",
+      "start_sec": 35.54,
+      "end_sec": 39.302,
+      "syllables": 15,
+      "planned_samples": 165915,
+      "actual_samples": 165915,
+      "words": [
+        {
+          "text": "但部",
+          "start_sec": 35.54,
+          "end_sec": 35.96,
+          "syl_count": 2
+        },
+        {
+          "text": "署率",
+          "start_sec": 35.96,
+          "end_sec": 36.339,
+          "syl_count": 2
+        },
+        {
+          "text": "上去了",
+          "start_sec": 36.339,
+          "end_sec": 37.063,
+          "syl_count": 3
+        },
+        {
+          "text": "交付",
+          "start_sec": 37.063,
+          "end_sec": 37.437,
+          "syl_count": 2
+        },
+        {
+          "text": "深度",
+          "start_sec": 37.437,
+          "end_sec": 37.82,
+          "syl_count": 2
+        },
+        {
+          "text": "还没",
+          "start_sec": 37.82,
+          "end_sec": 38.275,
+          "syl_count": 2
+        },
+        {
+          "text": "跟上",
+          "start_sec": 38.275,
+          "end_sec": 39.302,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "maturity",
+      "speaker": "",
+      "text": "只有百分之三点一，到了优化阶段。",
+      "spoken_text": "只有百分之三点一，到了优化阶段。",
+      "start_sec": 39.94,
+      "end_sec": 43.641,
+      "syllables": 14,
+      "planned_samples": 163205,
+      "actual_samples": 163205,
+      "words": [
+        {
+          "text": "只有",
+          "start_sec": 39.94,
+          "end_sec": 40.442,
+          "syl_count": 2
+        },
+        {
+          "text": "百分之",
+          "start_sec": 40.442,
+          "end_sec": 41.081,
+          "syl_count": 3
+        },
+        {
+          "text": "三点一",
+          "start_sec": 41.081,
+          "end_sec": 41.946,
+          "syl_count": 3
+        },
+        {
+          "text": "到了",
+          "start_sec": 41.946,
+          "end_sec": 42.236,
+          "syl_count": 2
+        },
+        {
+          "text": "优化",
+          "start_sec": 42.236,
+          "end_sec": 42.65,
+          "syl_count": 2
+        },
+        {
+          "text": "阶段",
+          "start_sec": 42.65,
+          "end_sec": 43.641,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "recap",
+      "speaker": "",
+      "text": "五条趋势，一个关键词，就是兑现。",
+      "spoken_text": "五条趋势，一个关键词，就是兑现。",
+      "start_sec": 44.34,
+      "end_sec": 47.971,
+      "syllables": 13,
+      "planned_samples": 160143,
+      "actual_samples": 160143,
+      "words": [
+        {
+          "text": "五条",
+          "start_sec": 44.34,
+          "end_sec": 44.827,
+          "syl_count": 2
+        },
+        {
+          "text": "趋势",
+          "start_sec": 44.827,
+          "end_sec": 45.432,
+          "syl_count": 2
+        },
+        {
+          "text": "一个",
+          "start_sec": 45.432,
+          "end_sec": 45.765,
+          "syl_count": 2
+        },
+        {
+          "text": "关键词",
+          "start_sec": 45.765,
+          "end_sec": 46.6,
+          "syl_count": 3
+        },
+        {
+          "text": "就是",
+          "start_sec": 46.6,
+          "end_sec": 46.972,
+          "syl_count": 2
+        },
+        {
+          "text": "兑现",
+          "start_sec": 46.972,
+          "end_sec": 47.971,
+          "syl_count": 2
+        }
+      ]
+    }
+  ]
+}

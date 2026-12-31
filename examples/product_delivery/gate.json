@@ -1,0 +1,134 @@
+{
+  "format": "code2video.gate-report/1",
+  "standard": "streaming",
+  "standard_detail": {
+    "name": "流媒体中文（产品默认）",
+    "lufs_target": -16.0,
+    "lufs_tol": 1.0,
+    "true_peak_max": -1.0,
+    "short_term_max": null,
+    "basis": "引擎 target_lufs / 现有成片口径",
+    "subtitle_profile": "cjk"
+  },
+  "verdict": "PASS",
+  "L0": {
+    "passed": 12,
+    "total": 12,
+    "checks": [
+      {
+        "name": "节目响度",
+        "pass": true,
+        "detail": "-16.0 LUFS / 目标 -16.0 ±1.0 LU",
+        "standard": "引擎 target_lufs / 现有成片口径"
+      },
+      {
+        "name": "最大真峰值",
+        "pass": true,
+        "detail": "-1.81 dBTP / 上限 -1.0 dBTP",
+        "standard": "EBU R128 [25]"
+      },
+      {
+        "name": "字幕阅读速度 CPS",
+        "pass": true,
+        "detail": "10 条 / 上限 18.0 CPS（中文按全角折算）",
+        "standard": "Ofcom / FCC §79.1 [11]"
+      },
+      {
+        "name": "字幕行宽与行数",
+        "pass": true,
+        "detail": "上限 36 宽 × 2 行",
+        "standard": "CTA-608 / EBU-TT-D [11]"
+      },
+      {
+        "name": "相邻字幕重叠",
+        "pass": true,
+        "detail": "上限 50 ms",
+        "standard": "解码器冲刷窗口 [11]"
+      },
+      {
+        "name": "异常静默",
+        "pass": true,
+        "detail": "上限 2000 ms",
+        "standard": "本报告建议"
+      },
+      {
+        "name": "词时间码单调",
+        "pass": true,
+        "detail": "monotonic=True",
+        "standard": "MFA / 对齐研究 [17][18]"
+      },
+      {
+        "name": "词级对齐逐样本精确",
+        "pass": true,
+        "detail": "10/10 段",
+        "standard": "对齐回读契约"
+      },
+      {
+        "name": "画面确定性",
+        "pass": true,
+        "detail": "deterministic=True",
+        "standard": "Reproducible Builds [12]"
+      },
+      {
+        "name": "音频确定性",
+        "pass": true,
+        "detail": "audio_deterministic=True",
+        "standard": "Reproducible Builds [12]"
+      },
+      {
+        "name": "无旁白裁切/渲染告警",
+        "pass": true,
+        "detail": "零告警",
+        "standard": "L0 硬门禁"
+      },
+      {
+        "name": "布局硬约束（越界/重叠/数据）",
+        "pass": true,
+        "detail": "布局自检通过：分镜、数据与字幕均无越界风险",
+        "standard": "Draco 硬约束 [8]"
+      }
+    ],
+    "failed": [],
+    "policy": "失败即阻断发布；可自动修复项交 autofix"
+  },
+  "L1": {
+    "scores": [
+      {
+        "name": "语音覆盖与节奏",
+        "score": 89,
+        "detail": "语音覆盖 88.6%（目标 70~95%）",
+        "weight": 0.4
+      },
+      {
+        "name": "布局软约束",
+        "score": 88,
+        "detail": "1 条布局提示（视觉平衡/留白代理指标）",
+        "weight": 0.3
+      },
+      {
+        "name": "词级对齐密度",
+        "score": 41,
+        "detail": "51 词 / 10 镜头",
+        "weight": 0.3
+      }
+    ],
+    "total": 74.3,
+    "note": "L1 为启发式评分，仅触发候选重排，不阻断发布",
+    "policy": "只给评分与候选重排建议，不阻断"
+  },
+  "L2": {
+    "policy": "事实正确 / 逻辑连贯 / 视觉相关性需人工或 VLM 抽检",
+    "auto_judgement": false,
+    "note": "论文显示自动指标在部分语义维度与人类评分相关性偏弱 [2]"
+  },
+  "subtitle_profile": "cjk",
+  "subtitle_rules": {
+    "max_cps": 18.0,
+    "max_chars_per_line": 36,
+    "max_lines": 2,
+    "max_overlap_ms": 50,
+    "max_silence_ms": 2000,
+    "cjk_weight": 2.0,
+    "basis": "中文校准：≈9 全角字/秒、≈18 全角字/行（Ofcom 口径折半换算）"
+  }
+}

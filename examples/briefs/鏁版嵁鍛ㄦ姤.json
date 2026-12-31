@@ -1,0 +1,14 @@
+{
+  "title": "第 42 周数据周报",
+  "subtitle": "渲染耗时与缓存命中",
+  "recipe": "data_report",
+  "duration": 26,
+  "tone": "专业",
+  "chart": {"kind": "bar", "labels": ["首次", "二次", "改一处"], "values": [135, 5.8, 24.9]},
+  "metrics": [
+    {"label": "缓存命中", "value": 89.6, "suffix": " %"},
+    {"label": "确定性", "value": 100, "suffix": " %"},
+    {"label": "验收通过", "value": 21, "suffix": " 项"}
+  ],
+  "points": ["画面缓存让二次出片快一个数量级", "改一个分镜只重渲一个镜头"]
+}

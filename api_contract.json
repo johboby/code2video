@@ -1,0 +1,1668 @@
+{
+  "format": "code2video.api-contract/1",
+  "version": "1.9.8",
+  "names": 102,
+  "callables": 98,
+  "classes": 2,
+  "entries": {
+    "Composition": {
+      "kind": "callable",
+      "signature": "(title: 'str' = '', subtitle: 'str' = '', *, theme: 'str' = 'midnight', fps: 'int' = 30, width: 'int' = 1280, height: 'int' = 720, bpm: 'float' = 104, music: 'str' = 'lofi', voice: 'bool' = True, **meta)",
+      "params": {
+        "title": {
+          "required": false,
+          "default": "''",
+          "kind": "pos_or_kw"
+        },
+        "subtitle": {
+          "required": false,
+          "default": "''",
+          "kind": "pos_or_kw"
+        },
+        "theme": {
+          "required": false,
+          "default": "'midnight'",
+          "kind": "kwonly"
+        },
+        "fps": {
+          "required": false,
+          "default": "30",
+          "kind": "kwonly"
+        },
+        "width": {
+          "required": false,
+          "default": "1280",
+          "kind": "kwonly"
+        },
+        "height": {
+          "required": false,
+          "default": "720",
+          "kind": "kwonly"
+        },
+        "bpm": {
+          "required": false,
+          "default": "104",
+          "kind": "kwonly"
+        },
+        "music": {
+          "required": false,
+          "default": "'lofi'",
+          "kind": "kwonly"
+        },
+        "voice": {
+          "required": false,
+          "default": "True",
+          "kind": "kwonly"
+        },
+        "meta": {
+          "required": false,
+          "default": null,
+          "kind": "var"
+        }
+      },
+      "type": "class"
+    },
+    "define_scene": {
+      "kind": "callable",
+      "signature": "(name: 'str', **meta)",
+      "params": {
+        "name": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "meta": {
+          "required": false,
+          "default": null,
+          "kind": "var"
+        }
+      },
+      "type": "function"
+    },
+    "load_plugins": {
+      "kind": "callable",
+      "signature": "(paths) -> 'list[str]'",
+      "params": {
+        "paths": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "expand_brief": {
+      "kind": "callable",
+      "signature": "(b: 'dict', *, base_dir: 'str | None' = None) -> 'tuple[dict, dict]'",
+      "params": {
+        "b": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "base_dir": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "load_brief": {
+      "kind": "callable",
+      "signature": "(path: 'str', _seen: 'tuple' = ()) -> 'dict'",
+      "params": {
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "_seen": {
+          "required": false,
+          "default": "()",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "normalize_for_speech": {
+      "kind": "callable",
+      "signature": "(text: 'str') -> 'str'",
+      "params": {
+        "text": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "alignment_score": {
+      "kind": "callable",
+      "signature": "(caption: 'str', narration: 'str') -> 'float'",
+      "params": {
+        "caption": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "narration": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "init_project": {
+      "kind": "callable",
+      "signature": "(path: 'str', *, recipe: 'str' = 'tutorial', force: 'bool' = False) -> 'dict'",
+      "params": {
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "recipe": {
+          "required": false,
+          "default": "'tutorial'",
+          "kind": "kwonly"
+        },
+        "force": {
+          "required": false,
+          "default": "False",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "plan_from_brief": {
+      "kind": "callable",
+      "signature": "(path: 'str', *, out: 'str | None' = None) -> 'tuple[dict, dict]'",
+      "params": {
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "out": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "run_batch": {
+      "kind": "callable",
+      "signature": "(manifest_path: 'str', *, dry_run: 'bool' = False, only_changed: 'bool' = False) -> 'dict'",
+      "params": {
+        "manifest_path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "dry_run": {
+          "required": false,
+          "default": "False",
+          "kind": "kwonly"
+        },
+        "only_changed": {
+          "required": false,
+          "default": "False",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "prosody_metrics": {
+      "kind": "callable",
+      "signature": "(segments, cfg: 'VoiceConfig') -> 'dict'",
+      "params": {
+        "segments": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "cfg": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "render_contact_sheet": {
+      "kind": "callable",
+      "signature": "(mp4: 'str', report: 'str | None' = None, out_png: 'str | None' = None, *, cols: 'int' = 3, cell_w: 'int' = 420) -> 'str'",
+      "params": {
+        "mp4": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "report": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        },
+        "out_png": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        },
+        "cols": {
+          "required": false,
+          "default": "3",
+          "kind": "kwonly"
+        },
+        "cell_w": {
+          "required": false,
+          "default": "420",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "run_selftest": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "segment_timing": {
+      "kind": "callable",
+      "signature": "(text: 'str', cfg, wav_len: 'int', start_sec: 'float', scene_id: 'str' = '', speaker: 'str' = '') -> 'dict'",
+      "params": {
+        "text": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "cfg": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "wav_len": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "start_sec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "scene_id": {
+          "required": false,
+          "default": "''",
+          "kind": "pos_or_kw"
+        },
+        "speaker": {
+          "required": false,
+          "default": "''",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "highlight_at": {
+      "kind": "callable",
+      "signature": "(timings: 'list[dict]', sec: 'float') -> 'str'",
+      "params": {
+        "timings": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "sec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "export_word_timings": {
+      "kind": "callable",
+      "signature": "(mp4: 'str', report_path: 'str | None' = None) -> 'dict'",
+      "params": {
+        "mp4": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "report_path": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "export_remotion": {
+      "kind": "callable",
+      "signature": "(sb, out_dir: 'str', *, audio_path: 'str | None' = None, word_timings: 'list | None' = None, force: 'bool' = False) -> 'dict'",
+      "params": {
+        "sb": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "out_dir": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "audio_path": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "word_timings": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "force": {
+          "required": false,
+          "default": "False",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "validate_project": {
+      "kind": "callable",
+      "signature": "(path: 'str') -> 'dict'",
+      "params": {
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "timeline_data": {
+      "kind": "callable",
+      "signature": "(sb, *, audio_file: 'str | None' = None, word_timings: 'list | None' = None) -> 'dict'",
+      "params": {
+        "sb": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "audio_file": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "word_timings": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "reverse_video": {
+      "kind": "callable",
+      "signature": "(mp4: 'str', out_dir: 'str', *, report: 'str | None' = None, grab_frames: 'bool' = True, force: 'bool' = False) -> 'dict'",
+      "params": {
+        "mp4": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "out_dir": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "report": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "grab_frames": {
+          "required": false,
+          "default": "True",
+          "kind": "kwonly"
+        },
+        "force": {
+          "required": false,
+          "default": "False",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "inspect_video": {
+      "kind": "callable",
+      "signature": "(mp4: 'str', report: 'str | None' = None) -> 'dict'",
+      "params": {
+        "mp4": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "report": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "spec_from_report": {
+      "kind": "callable",
+      "signature": "(rep: 'dict', *, stem: 'str' = 'video', known_types=None) -> 'dict'",
+      "params": {
+        "rep": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "stem": {
+          "required": false,
+          "default": "'video'",
+          "kind": "kwonly"
+        },
+        "known_types": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "brief_from_report": {
+      "kind": "callable",
+      "signature": "(rep: 'dict', *, stem: 'str' = 'video', known_types=None) -> 'dict'",
+      "params": {
+        "rep": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "stem": {
+          "required": false,
+          "default": "'video'",
+          "kind": "kwonly"
+        },
+        "known_types": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "parse_tokens": {
+      "kind": "callable",
+      "signature": "(data: 'dict') -> 'tuple[Theme, dict]'",
+      "params": {
+        "data": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "inspect_tokens": {
+      "kind": "callable",
+      "signature": "(norm: 'dict') -> 'dict'",
+      "params": {
+        "norm": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "theme_to_tokens": {
+      "kind": "callable",
+      "signature": "(theme: 'Theme') -> 'dict'",
+      "params": {
+        "theme": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "diff_specs": {
+      "kind": "callable",
+      "signature": "(old: 'dict', new: 'dict') -> 'dict'",
+      "params": {
+        "old": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "new": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "diff_chart": {
+      "kind": "callable",
+      "signature": "(diff: 'dict', path: 'str') -> 'str'",
+      "params": {
+        "diff": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "NEURAL_BACKENDS": {
+      "kind": "constant",
+      "type": "frozenset",
+      "value": "frozenset({'sherpa-onnx', 'piper-onnx', 'segments-dir', 'edge-tts', 'external-track'})"
+    },
+    "NeuralVoiceUnavailable": {
+      "kind": "callable",
+      "signature": "<opaque>",
+      "params": {},
+      "type": "class"
+    },
+    "voice_backends_ready": {
+      "kind": "callable",
+      "signature": "(cfg: 'VoiceConfig | None' = None) -> 'dict'",
+      "params": {
+        "cfg": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "edge_ssml": {
+      "kind": "callable",
+      "signature": "(base: 'str', style: 'str | None', role: 'str' = '') -> 'tuple[str, str | None]'",
+      "params": {
+        "base": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "style": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "role": {
+          "required": false,
+          "default": "''",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "EDGE_STYLE_MAP": {
+      "kind": "constant",
+      "type": "dict",
+      "value": "{'narration': None, 'calm': 'calm', 'bright': 'cheerful', 'narration-relaxed': 'narration-relaxed', 'newscast': 'newscas"
+    },
+    "auto_assign_edge_voices": {
+      "kind": "callable",
+      "signature": "(roles: 'dict', base_voice: 'str') -> 'tuple[dict, dict]'",
+      "params": {
+        "roles": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "base_voice": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "EDGE_ZH_VOICES": {
+      "kind": "constant",
+      "type": "dict",
+      "value": "{'zh-CN-XiaoxiaoNeural': {'gender': '女', 'label': '晓晓', 'styles': '最全（含 narration-relaxed / newscast / cheerful 等）'}, 'z"
+    },
+    "voice_forensics": {
+      "kind": "callable",
+      "signature": "(pcm: 'np.ndarray', segs: 'list[dict]', quality: 'dict', *, sr: 'int' = 44100, max_segments: 'int' = 5) -> 'dict'",
+      "params": {
+        "pcm": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "segs": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "quality": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "sr": {
+          "required": false,
+          "default": "44100",
+          "kind": "kwonly"
+        },
+        "max_segments": {
+          "required": false,
+          "default": "5",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "speaker_timbre": {
+      "kind": "callable",
+      "signature": "(pcm: 'np.ndarray', segs: 'list[dict]', *, sr: 'int' = 44100) -> 'dict'",
+      "params": {
+        "pcm": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "segs": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "sr": {
+          "required": false,
+          "default": "44100",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "spectral_envelope": {
+      "kind": "callable",
+      "signature": "(pcm: 'np.ndarray', sr: 'int' = 44100) -> 'np.ndarray'",
+      "params": {
+        "pcm": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "sr": {
+          "required": false,
+          "default": "44100",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "voice_plan": {
+      "kind": "callable",
+      "signature": "(spec: 'dict') -> 'dict'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "write_voice_plan": {
+      "kind": "callable",
+      "signature": "(plan: 'dict', path: 'str', fmt: 'str' = 'json') -> 'str'",
+      "params": {
+        "plan": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "fmt": {
+          "required": false,
+          "default": "'json'",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "doctor_track": {
+      "kind": "callable",
+      "signature": "(d: 'str', spec: 'dict') -> 'dict'",
+      "params": {
+        "d": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "preflight": {
+      "kind": "callable",
+      "signature": "(spec: 'dict', *, probe_cfg: 'VoiceConfig | None' = None) -> 'dict'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "probe_cfg": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "write_preflight": {
+      "kind": "callable",
+      "signature": "(result: 'dict', path: 'str') -> 'str'",
+      "params": {
+        "result": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "autofix": {
+      "kind": "callable",
+      "signature": "(spec: 'dict', *, probe_cfg: 'VoiceConfig | None' = None, max_rounds: 'int' = 3) -> 'dict'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "probe_cfg": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "max_rounds": {
+          "required": false,
+          "default": "3",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "write_autofix": {
+      "kind": "callable",
+      "signature": "(result: 'dict', spec_path: 'str', report_path: 'str | None' = None) -> 'dict'",
+      "params": {
+        "result": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "spec_path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "report_path": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "make_snapshot": {
+      "kind": "callable",
+      "signature": "(spec: 'dict') -> 'dict'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "read_snapshot": {
+      "kind": "callable",
+      "signature": "(rep: 'dict') -> 'dict | None'",
+      "params": {
+        "rep": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "sha_of": {
+      "kind": "callable",
+      "signature": "(spec: 'dict') -> 'str'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "enrich_snapshot": {
+      "kind": "callable",
+      "signature": "(snap: 'dict', sources: 'dict') -> 'dict'",
+      "params": {
+        "snap": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "sources": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "remix": {
+      "kind": "callable",
+      "signature": "(manifest: 'dict', *, base_dir: 'str' = '.') -> 'dict'",
+      "params": {
+        "manifest": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "base_dir": {
+          "required": false,
+          "default": "'.'",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "load_manifest": {
+      "kind": "callable",
+      "signature": "(path: 'str') -> 'tuple[dict, str]'",
+      "params": {
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "lineage_tree": {
+      "kind": "callable",
+      "signature": "(rep: 'dict', *, max_depth: 'int' = 12) -> 'dict'",
+      "params": {
+        "rep": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "max_depth": {
+          "required": false,
+          "default": "12",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "verify_provenance": {
+      "kind": "callable",
+      "signature": "(p: 'dict | None') -> 'tuple[bool, str]'",
+      "params": {
+        "p": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "build_provenance": {
+      "kind": "callable",
+      "signature": "(clips: 'list[dict]', remix_state: 'dict', *, spec_sha256: 'str' = '') -> 'dict'",
+      "params": {
+        "clips": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "remix_state": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "spec_sha256": {
+          "required": false,
+          "default": "''",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "paradigm_map": {
+      "kind": "callable",
+      "signature": "(root: 'str | None' = None) -> 'dict'",
+      "params": {
+        "root": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "markdown_table": {
+      "kind": "callable",
+      "signature": "(root: 'str | None' = None) -> 'str'",
+      "params": {
+        "root": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "gate_report": {
+      "kind": "callable",
+      "signature": "(rep: 'dict', *, standard: 'str' = 'streaming', srt: 'str | None' = None) -> 'dict'",
+      "params": {
+        "rep": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "standard": {
+          "required": false,
+          "default": "'streaming'",
+          "kind": "kwonly"
+        },
+        "srt": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "STANDARDS": {
+      "kind": "constant",
+      "type": "dict",
+      "value": "{'streaming': {'name': '流媒体中文（产品默认）', 'lufs_target': -16.0, 'lufs_tol': 1.0, 'true_peak_max': -1.0, 'short_term_max': No"
+    },
+    "build_key": {
+      "kind": "callable",
+      "signature": "(spec: 'dict', *, engine_version: 'str', encode_params: 'dict | None' = None, rng_seed: 'int' = 0, fonts: 'dict | None' = None, assets: 'dict | None' = None) -> 'dict'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "engine_version": {
+          "required": true,
+          "default": null,
+          "kind": "kwonly"
+        },
+        "encode_params": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "rng_seed": {
+          "required": false,
+          "default": "0",
+          "kind": "kwonly"
+        },
+        "fonts": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "assets": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "build_manifest": {
+      "kind": "callable",
+      "signature": "(spec: 'dict', *, out: 'str', report: 'dict | None' = None, encode_params: 'dict | None' = None, rng_seed: 'int' = 0) -> 'dict'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "out": {
+          "required": true,
+          "default": null,
+          "kind": "kwonly"
+        },
+        "report": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "encode_params": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "rng_seed": {
+          "required": false,
+          "default": "0",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "verify_manifest": {
+      "kind": "callable",
+      "signature": "(m: 'dict', spec: 'dict | None' = None) -> 'tuple[bool, str]'",
+      "params": {
+        "m": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "spec": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "feature_table": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "evaluate_alignment": {
+      "kind": "callable",
+      "signature": "(r: 'dict', *, min_confidence: 'float' = 0.6, max_gap: 'float' = 0.5) -> 'dict'",
+      "params": {
+        "r": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "min_confidence": {
+          "required": false,
+          "default": "0.6",
+          "kind": "kwonly"
+        },
+        "max_gap": {
+          "required": false,
+          "default": "0.5",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "ir_from_spec": {
+      "kind": "callable",
+      "signature": "(spec: 'dict') -> 'dict'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "ir_to_spec": {
+      "kind": "callable",
+      "signature": "(ir: 'dict') -> 'dict'",
+      "params": {
+        "ir": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "verify_ir": {
+      "kind": "callable",
+      "signature": "(ir: 'dict', spec: 'dict | None' = None) -> 'tuple[bool, str]'",
+      "params": {
+        "ir": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "spec": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "check_laws": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "seq": {
+      "kind": "callable",
+      "signature": "(a: 'Timeline', b: 'Timeline') -> 'Timeline'",
+      "params": {
+        "a": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "b": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "par": {
+      "kind": "callable",
+      "signature": "(a: 'Timeline', b: 'Timeline') -> 'Timeline'",
+      "params": {
+        "a": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "b": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "repeat": {
+      "kind": "callable",
+      "signature": "(t: 'Timeline', n: 'int') -> 'Timeline'",
+      "params": {
+        "t": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "n": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "solve_constraints": {
+      "kind": "callable",
+      "signature": "(sb, theme: 'Theme') -> 'dict'",
+      "params": {
+        "sb": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "theme": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "product_deliver": {
+      "kind": "callable",
+      "signature": "(spec: 'dict', out_dir: 'str', *, standard: 'str' = 'streaming', workers: 'int' = 4, crf: 'int' = 20, preset: 'str' = 'veryfast', title: 'str' = '', engine_root: 'str | None' = None, voice_overrides: 'dict | None' = None) -> 'dict'",
+      "params": {
+        "spec": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "out_dir": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "standard": {
+          "required": false,
+          "default": "'streaming'",
+          "kind": "kwonly"
+        },
+        "workers": {
+          "required": false,
+          "default": "4",
+          "kind": "kwonly"
+        },
+        "crf": {
+          "required": false,
+          "default": "20",
+          "kind": "kwonly"
+        },
+        "preset": {
+          "required": false,
+          "default": "'veryfast'",
+          "kind": "kwonly"
+        },
+        "title": {
+          "required": false,
+          "default": "''",
+          "kind": "kwonly"
+        },
+        "engine_root": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        },
+        "voice_overrides": {
+          "required": false,
+          "default": "None",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "pack_delivery": {
+      "kind": "callable",
+      "signature": "(d: 'str', package: 'str | None' = None) -> 'dict'",
+      "params": {
+        "d": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "package": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "run_product_batch": {
+      "kind": "callable",
+      "signature": "(manifest: 'str', out_dir: 'str', *, dry_run: 'bool' = False, only_changed: 'bool' = False) -> 'dict'",
+      "params": {
+        "manifest": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "out_dir": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "dry_run": {
+          "required": false,
+          "default": "False",
+          "kind": "kwonly"
+        },
+        "only_changed": {
+          "required": false,
+          "default": "False",
+          "kind": "kwonly"
+        }
+      },
+      "type": "function"
+    },
+    "plan_product_batch": {
+      "kind": "callable",
+      "signature": "(manifest: 'str') -> 'dict'",
+      "params": {
+        "manifest": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "render_review": {
+      "kind": "callable",
+      "signature": "(d: 'str') -> 'dict'",
+      "params": {
+        "d": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "verify_review": {
+      "kind": "callable",
+      "signature": "(d: 'str') -> 'tuple[bool, str]'",
+      "params": {
+        "d": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "srt_to_vtt": {
+      "kind": "callable",
+      "signature": "(d: 'str', srt_name: 'str' = 'video.srt', vtt_name: 'str' = 'video.vtt') -> 'dict'",
+      "params": {
+        "d": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "srt_name": {
+          "required": false,
+          "default": "'video.srt'",
+          "kind": "pos_or_kw"
+        },
+        "vtt_name": {
+          "required": false,
+          "default": "'video.vtt'",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "truth": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "check_names": {
+      "kind": "callable",
+      "signature": "() -> 'list[str]'",
+      "params": {},
+      "type": "function"
+    },
+    "selftest_names": {
+      "kind": "callable",
+      "signature": "() -> 'list[str]'",
+      "params": {},
+      "type": "function"
+    },
+    "commands": {
+      "kind": "callable",
+      "signature": "() -> 'list[str]'",
+      "params": {},
+      "type": "function"
+    },
+    "export_capabilities": {
+      "kind": "callable",
+      "signature": "(plugin_scenes: 'list[str] | None' = None) -> 'dict'",
+      "params": {
+        "plugin_scenes": {
+          "required": false,
+          "default": "None",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "audit": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "verify_audit": {
+      "kind": "callable",
+      "signature": "(a: 'dict') -> 'tuple[bool, str]'",
+      "params": {
+        "a": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "write_audit": {
+      "kind": "callable",
+      "signature": "(a: 'dict', path: 'str') -> 'str'",
+      "params": {
+        "a": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "path": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "graph": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "health": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "verify_health": {
+      "kind": "callable",
+      "signature": "(h: 'dict') -> 'tuple[bool, str]'",
+      "params": {
+        "h": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "levels": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "run_contracts": {
+      "kind": "callable",
+      "signature": "(quick: 'bool' = False) -> 'dict'",
+      "params": {
+        "quick": {
+          "required": false,
+          "default": "False",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "verify_contracts": {
+      "kind": "callable",
+      "signature": "(c: 'dict') -> 'tuple[bool, str]'",
+      "params": {
+        "c": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "capture": {
+      "kind": "callable",
+      "signature": "(quick: 'bool' = False) -> 'dict'",
+      "params": {
+        "quick": {
+          "required": false,
+          "default": "False",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "compare": {
+      "kind": "callable",
+      "signature": "(current: 'dict', base: 'dict', subset_ok: 'bool' = False) -> 'dict'",
+      "params": {
+        "current": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "base": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        },
+        "subset_ok": {
+          "required": false,
+          "default": "False",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "verify_baseline": {
+      "kind": "callable",
+      "signature": "(b: 'dict') -> 'tuple[bool, str]'",
+      "params": {
+        "b": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "analyze": {
+      "kind": "callable",
+      "signature": "(changed: 'list[str]') -> 'dict'",
+      "params": {
+        "changed": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "verify_impact": {
+      "kind": "callable",
+      "signature": "(a: 'dict') -> 'tuple[bool, str]'",
+      "params": {
+        "a": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "api_snapshot": {
+      "kind": "callable",
+      "signature": "() -> 'dict'",
+      "params": {},
+      "type": "function"
+    },
+    "verify_snapshot": {
+      "kind": "callable",
+      "signature": "(s: 'dict') -> 'tuple[bool, str]'",
+      "params": {
+        "s": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "run_health": {
+      "kind": "callable",
+      "signature": "(quick: 'bool' = True, use_cache: 'bool' = True) -> 'dict'",
+      "params": {
+        "quick": {
+          "required": false,
+          "default": "True",
+          "kind": "pos_or_kw"
+        },
+        "use_cache": {
+          "required": false,
+          "default": "True",
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "verify_health_check": {
+      "kind": "callable",
+      "signature": "(h: 'dict') -> 'tuple[bool, str]'",
+      "params": {
+        "h": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    },
+    "markdown_health": {
+      "kind": "callable",
+      "signature": "(h: 'dict') -> 'str'",
+      "params": {
+        "h": {
+          "required": true,
+          "default": null,
+          "kind": "pos_or_kw"
+        }
+      },
+      "type": "function"
+    }
+  },
+  "api_sha256": "78366c9f18301ead4dcb9fc04287460bbb876996d6289f967612a5e5196ce0df"
+}

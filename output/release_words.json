@@ -1,0 +1,452 @@
+{
+  "format": "code2video.word-timings/1",
+  "fps": 30,
+  "resolution": "1280x720",
+  "source": "prosody-plan (deterministic, no ASR)",
+  "stats": {
+    "segments": 10,
+    "syllables": 107,
+    "words": 51,
+    "exact_sample_match": 10,
+    "monotonic": true,
+    "word_sec": 30.55
+  },
+  "segments": [
+    {
+      "scene_id": "cover",
+      "speaker": "",
+      "text": "代码，也能拍出视频。",
+      "spoken_text": "代码，也能拍出视频。",
+      "start_sec": 0.14,
+      "end_sec": 2.669,
+      "syllables": 8,
+      "planned_samples": 111530,
+      "actual_samples": 111530,
+      "words": [
+        {
+          "text": "代码",
+          "start_sec": 0.14,
+          "end_sec": 0.865,
+          "syl_count": 2
+        },
+        {
+          "text": "也能",
+          "start_sec": 0.865,
+          "end_sec": 1.29,
+          "syl_count": 2
+        },
+        {
+          "text": "拍出",
+          "start_sec": 1.29,
+          "end_sec": 1.689,
+          "syl_count": 2
+        },
+        {
+          "text": "视频",
+          "start_sec": 1.689,
+          "end_sec": 2.669,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "thesis",
+      "speaker": "",
+      "text": "每一帧，都是函数。",
+      "spoken_text": "每一帧，都是函数。",
+      "start_sec": 2.769,
+      "end_sec": 5.061,
+      "syllables": 7,
+      "planned_samples": 101098,
+      "actual_samples": 101098,
+      "words": [
+        {
+          "text": "每一帧",
+          "start_sec": 2.769,
+          "end_sec": 3.707,
+          "syl_count": 3
+        },
+        {
+          "text": "都是",
+          "start_sec": 3.707,
+          "end_sec": 4.078,
+          "syl_count": 2
+        },
+        {
+          "text": "函数",
+          "start_sec": 4.078,
+          "end_sec": 5.061,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "walk",
+      "speaker": "",
+      "text": "先看这段实现。逐行聚焦，重点的地方会高亮出来。",
+      "spoken_text": "先看这段实现。逐行聚焦，重点的地方会高亮出来。",
+      "start_sec": 5.161,
+      "end_sec": 10.558,
+      "syllables": 20,
+      "planned_samples": 237994,
+      "actual_samples": 237994,
+      "words": [
+        {
+          "text": "先看",
+          "start_sec": 5.161,
+          "end_sec": 5.682,
+          "syl_count": 2
+        },
+        {
+          "text": "这段",
+          "start_sec": 5.682,
+          "end_sec": 6.044,
+          "syl_count": 2
+        },
+        {
+          "text": "实现",
+          "start_sec": 6.044,
+          "end_sec": 6.921,
+          "syl_count": 2
+        },
+        {
+          "text": "逐行",
+          "start_sec": 6.921,
+          "end_sec": 7.362,
+          "syl_count": 2
+        },
+        {
+          "text": "聚焦",
+          "start_sec": 7.362,
+          "end_sec": 7.97,
+          "syl_count": 2
+        },
+        {
+          "text": "重点",
+          "start_sec": 7.97,
+          "end_sec": 8.411,
+          "syl_count": 2
+        },
+        {
+          "text": "的地",
+          "start_sec": 8.411,
+          "end_sec": 8.674,
+          "syl_count": 2
+        },
+        {
+          "text": "方会",
+          "start_sec": 8.674,
+          "end_sec": 9.121,
+          "syl_count": 2
+        },
+        {
+          "text": "高亮",
+          "start_sec": 9.121,
+          "end_sec": 9.551,
+          "syl_count": 2
+        },
+        {
+          "text": "出来",
+          "start_sec": 9.551,
+          "end_sec": 10.558,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "run",
+      "speaker": "",
+      "text": "代码真的跑过，输出就在这里。",
+      "spoken_text": "代码真的跑过，输出就在这里。",
+      "start_sec": 12.807,
+      "end_sec": 15.718,
+      "syllables": 12,
+      "planned_samples": 128375,
+      "actual_samples": 128375,
+      "words": [
+        {
+          "text": "代码",
+          "start_sec": 12.807,
+          "end_sec": 13.259,
+          "syl_count": 2
+        },
+        {
+          "text": "真的",
+          "start_sec": 13.259,
+          "end_sec": 13.561,
+          "syl_count": 2
+        },
+        {
+          "text": "跑过",
+          "start_sec": 13.561,
+          "end_sec": 14.139,
+          "syl_count": 2
+        },
+        {
+          "text": "输出",
+          "start_sec": 14.139,
+          "end_sec": 14.485,
+          "syl_count": 2
+        },
+        {
+          "text": "就在",
+          "start_sec": 14.485,
+          "end_sec": 14.842,
+          "syl_count": 2
+        },
+        {
+          "text": "这里",
+          "start_sec": 14.842,
+          "end_sec": 15.718,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "diff",
+      "speaker": "",
+      "text": "重构前后，变化一眼看清。",
+      "spoken_text": "重构前后，变化一眼看清。",
+      "start_sec": 15.818,
+      "end_sec": 18.842,
+      "syllables": 10,
+      "planned_samples": 133363,
+      "actual_samples": 133363,
+      "words": [
+        {
+          "text": "重构",
+          "start_sec": 15.818,
+          "end_sec": 16.336,
+          "syl_count": 2
+        },
+        {
+          "text": "前后",
+          "start_sec": 16.336,
+          "end_sec": 17.02,
+          "syl_count": 2
+        },
+        {
+          "text": "变化",
+          "start_sec": 17.02,
+          "end_sec": 17.407,
+          "syl_count": 2
+        },
+        {
+          "text": "一眼",
+          "start_sec": 17.407,
+          "end_sec": 17.809,
+          "syl_count": 2
+        },
+        {
+          "text": "看清",
+          "start_sec": 17.809,
+          "end_sec": 18.842,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "chart",
+      "speaker": "",
+      "text": "并行更快，四进程约六十四帧。",
+      "spoken_text": "并行更快，四进程约六十四帧。",
+      "start_sec": 19.207,
+      "end_sec": 22.482,
+      "syllables": 12,
+      "planned_samples": 144462,
+      "actual_samples": 144462,
+      "words": [
+        {
+          "text": "并行",
+          "start_sec": 19.207,
+          "end_sec": 19.733,
+          "syl_count": 2
+        },
+        {
+          "text": "更快",
+          "start_sec": 19.733,
+          "end_sec": 20.348,
+          "syl_count": 2
+        },
+        {
+          "text": "四进",
+          "start_sec": 20.348,
+          "end_sec": 20.696,
+          "syl_count": 2
+        },
+        {
+          "text": "程约",
+          "start_sec": 20.696,
+          "end_sec": 21.134,
+          "syl_count": 2
+        },
+        {
+          "text": "六十",
+          "start_sec": 21.134,
+          "end_sec": 21.518,
+          "syl_count": 2
+        },
+        {
+          "text": "四帧",
+          "start_sec": 21.518,
+          "end_sec": 22.482,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "flow",
+      "speaker": "",
+      "text": "从分镜到成片，一共六个阶段。",
+      "spoken_text": "从分镜到成片，一共六个阶段。",
+      "start_sec": 22.607,
+      "end_sec": 25.882,
+      "syllables": 12,
+      "planned_samples": 144462,
+      "actual_samples": 144462,
+      "words": [
+        {
+          "text": "从分",
+          "start_sec": 22.607,
+          "end_sec": 23.15,
+          "syl_count": 2
+        },
+        {
+          "text": "镜到",
+          "start_sec": 23.15,
+          "end_sec": 23.542,
+          "syl_count": 2
+        },
+        {
+          "text": "成片",
+          "start_sec": 23.542,
+          "end_sec": 24.207,
+          "syl_count": 2
+        },
+        {
+          "text": "一共",
+          "start_sec": 24.207,
+          "end_sec": 24.572,
+          "syl_count": 2
+        },
+        {
+          "text": "六个",
+          "start_sec": 24.572,
+          "end_sec": 24.915,
+          "syl_count": 2
+        },
+        {
+          "text": "阶段",
+          "start_sec": 24.915,
+          "end_sec": 25.882,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "metrics",
+      "speaker": "",
+      "text": "十种场景，七种转场。",
+      "spoken_text": "十种场景，七种转场。",
+      "start_sec": 26.007,
+      "end_sec": 28.826,
+      "syllables": 8,
+      "planned_samples": 124333,
+      "actual_samples": 124333,
+      "words": [
+        {
+          "text": "十种",
+          "start_sec": 26.007,
+          "end_sec": 26.541,
+          "syl_count": 2
+        },
+        {
+          "text": "场景",
+          "start_sec": 26.541,
+          "end_sec": 27.288,
+          "syl_count": 2
+        },
+        {
+          "text": "七种",
+          "start_sec": 27.288,
+          "end_sec": 27.73,
+          "syl_count": 2
+        },
+        {
+          "text": "转场",
+          "start_sec": 27.73,
+          "end_sec": 28.826,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "poster",
+      "speaker": "",
+      "text": "素材也能动起来。",
+      "spoken_text": "素材也能动起来。",
+      "start_sec": 29.007,
+      "end_sec": 31.115,
+      "syllables": 7,
+      "planned_samples": 92964,
+      "actual_samples": 92964,
+      "words": [
+        {
+          "text": "素材",
+          "start_sec": 29.007,
+          "end_sec": 29.483,
+          "syl_count": 2
+        },
+        {
+          "text": "也能",
+          "start_sec": 29.483,
+          "end_sec": 29.902,
+          "syl_count": 2
+        },
+        {
+          "text": "动起来",
+          "start_sec": 29.902,
+          "end_sec": 31.115,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "outro",
+      "speaker": "",
+      "text": "可版本控制，可批量，可复现。",
+      "spoken_text": "可版本控制，可批量，可复现。",
+      "start_sec": 31.607,
+      "end_sec": 34.524,
+      "syllables": 11,
+      "planned_samples": 128669,
+      "actual_samples": 128669,
+      "words": [
+        {
+          "text": "可版",
+          "start_sec": 31.607,
+          "end_sec": 32.046,
+          "syl_count": 2
+        },
+        {
+          "text": "本控制",
+          "start_sec": 32.046,
+          "end_sec": 32.77,
+          "syl_count": 3
+        },
+        {
+          "text": "可批量",
+          "start_sec": 32.77,
+          "end_sec": 33.477,
+          "syl_count": 3
+        },
+        {
+          "text": "可复现",
+          "start_sec": 33.477,
+          "end_sec": 34.524,
+          "syl_count": 3
+        }
+      ]
+    }
+  ]
+}

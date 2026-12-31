@@ -1,0 +1,443 @@
+{
+  "output": "/data/workspace/code2video/output/demo_report.mp4",
+  "size_bytes": 832035,
+  "resolution": "768x432",
+  "fps": 30,
+  "total_frames": 596,
+  "duration_sec": 19.87,
+  "theme": "midnight",
+  "scenes": [
+    {
+      "id": "s00",
+      "type": "title",
+      "start_frame": 0,
+      "end_frame": 83,
+      "start_sec": 0.0,
+      "end_sec": 2.77,
+      "transition_in": "none",
+      "transition_frames": 0,
+      "caption": "第 42 周数据周报"
+    },
+    {
+      "id": "s01",
+      "type": "chart",
+      "start_frame": 83,
+      "end_frame": 191,
+      "start_sec": 2.77,
+      "end_sec": 6.37,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "数据对比"
+    },
+    {
+      "id": "s02",
+      "type": "metric",
+      "start_frame": 191,
+      "end_frame": 282,
+      "start_sec": 6.37,
+      "end_sec": 9.4,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "关键指标"
+    },
+    {
+      "id": "s03",
+      "type": "text",
+      "start_frame": 282,
+      "end_frame": 399,
+      "start_sec": 9.4,
+      "end_sec": 13.3,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "画面缓存让二次出片快一个数量级"
+    },
+    {
+      "id": "s04",
+      "type": "text",
+      "start_frame": 399,
+      "end_frame": 500,
+      "start_sec": 13.3,
+      "end_sec": 16.67,
+      "transition_in": "zoom",
+      "transition_frames": 13,
+      "caption": "改一个分镜只重渲一个镜头"
+    },
+    {
+      "id": "s05",
+      "type": "recap",
+      "start_frame": 500,
+      "end_frame": 596,
+      "start_sec": 16.67,
+      "end_sec": 19.87,
+      "transition_in": "slide_left",
+      "transition_frames": 13,
+      "caption": "要点回顾"
+    }
+  ],
+  "scene_type_count": {
+    "chart": 1,
+    "metric": 1,
+    "recap": 1,
+    "text": 2,
+    "title": 1
+  },
+  "transitions_used": [
+    "dissolve",
+    "fade",
+    "slide_left",
+    "zoom"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/demo_report.wav",
+    "duration_sec": 20.22,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.79,
+    "md5_pcm16": "20a1b06f637fdbdc8982d5597e6cd2c6",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 132.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "s00",
+        "text": "第42周数据周报。",
+        "start_sec": 0.14,
+        "end_sec": 1.91,
+        "duration": 1.77,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s01",
+        "text": "数据对比。",
+        "start_sec": 2.907,
+        "end_sec": 4.267,
+        "duration": 1.36,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s02",
+        "text": "关键指标。",
+        "start_sec": 6.507,
+        "end_sec": 7.988,
+        "duration": 1.482,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s03",
+        "text": "画面缓存让二次出片快一个数量级。",
+        "start_sec": 9.54,
+        "end_sec": 13.134,
+        "duration": 3.594,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s04",
+        "text": "改一个分镜只重渲一个镜头。",
+        "start_sec": 13.44,
+        "end_sec": 16.478,
+        "duration": 3.038,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s05",
+        "text": "要点回顾。",
+        "start_sec": 16.807,
+        "end_sec": 18.261,
+        "duration": 1.454,
+        "rate_used": 1.0,
+        "truncated": false
+      }
+    ],
+    "speech_sec": 12.7,
+    "speech_coverage_pct": 63.9,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.79,
+    "music_lufs_before_duck": -19.12,
+    "voice_lufs": -14.31,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -5.49,
+    "sample_rate": 44100,
+    "duration_sec": 20.22,
+    "warning": [],
+    "word_timings": [
+      {
+        "scene_id": "s00",
+        "speaker": "",
+        "text": "第42周数据周报。",
+        "spoken_text": "第42周数据周报。",
+        "start_sec": 0.14,
+        "end_sec": 1.91,
+        "syllables": 6,
+        "planned_samples": 78047,
+        "actual_samples": 78047,
+        "words": [
+          {
+            "text": "第周",
+            "start_sec": 0.14,
+            "end_sec": 0.591,
+            "syl_count": 2
+          },
+          {
+            "text": "数据",
+            "start_sec": 0.591,
+            "end_sec": 0.923,
+            "syl_count": 2
+          },
+          {
+            "text": "周报",
+            "start_sec": 0.923,
+            "end_sec": 1.91,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s01",
+        "speaker": "",
+        "text": "数据对比。",
+        "spoken_text": "数据对比。",
+        "start_sec": 2.907,
+        "end_sec": 4.267,
+        "syllables": 4,
+        "planned_samples": 59988,
+        "actual_samples": 59988,
+        "words": [
+          {
+            "text": "数据",
+            "start_sec": 2.907,
+            "end_sec": 3.315,
+            "syl_count": 2
+          },
+          {
+            "text": "对比",
+            "start_sec": 3.315,
+            "end_sec": 4.267,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s02",
+        "speaker": "",
+        "text": "关键指标。",
+        "spoken_text": "关键指标。",
+        "start_sec": 6.507,
+        "end_sec": 7.988,
+        "syllables": 4,
+        "planned_samples": 65347,
+        "actual_samples": 65347,
+        "words": [
+          {
+            "text": "关键",
+            "start_sec": 6.507,
+            "end_sec": 6.998,
+            "syl_count": 2
+          },
+          {
+            "text": "指标",
+            "start_sec": 6.998,
+            "end_sec": 7.988,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s03",
+        "speaker": "",
+        "text": "画面缓存让二次出片快一个数量级。",
+        "spoken_text": "画面缓存让二次出片快一个数量级。",
+        "start_sec": 9.54,
+        "end_sec": 13.134,
+        "syllables": 15,
+        "planned_samples": 158494,
+        "actual_samples": 158494,
+        "words": [
+          {
+            "text": "画面",
+            "start_sec": 9.54,
+            "end_sec": 10.026,
+            "syl_count": 2
+          },
+          {
+            "text": "缓存",
+            "start_sec": 10.026,
+            "end_sec": 10.499,
+            "syl_count": 2
+          },
+          {
+            "text": "让二",
+            "start_sec": 10.499,
+            "end_sec": 10.889,
+            "syl_count": 2
+          },
+          {
+            "text": "次出",
+            "start_sec": 10.889,
+            "end_sec": 11.239,
+            "syl_count": 2
+          },
+          {
+            "text": "片快",
+            "start_sec": 11.239,
+            "end_sec": 11.626,
+            "syl_count": 2
+          },
+          {
+            "text": "一个",
+            "start_sec": 11.626,
+            "end_sec": 11.967,
+            "syl_count": 2
+          },
+          {
+            "text": "数量级",
+            "start_sec": 11.967,
+            "end_sec": 13.134,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s04",
+        "speaker": "",
+        "text": "改一个分镜只重渲一个镜头。",
+        "spoken_text": "改一个分镜只重渲一个镜头。",
+        "start_sec": 13.44,
+        "end_sec": 16.478,
+        "syllables": 12,
+        "planned_samples": 133989,
+        "actual_samples": 133989,
+        "words": [
+          {
+            "text": "改一",
+            "start_sec": 13.44,
+            "end_sec": 13.921,
+            "syl_count": 2
+          },
+          {
+            "text": "个分",
+            "start_sec": 13.921,
+            "end_sec": 14.307,
+            "syl_count": 2
+          },
+          {
+            "text": "镜只",
+            "start_sec": 14.307,
+            "end_sec": 14.709,
+            "syl_count": 2
+          },
+          {
+            "text": "重渲",
+            "start_sec": 14.709,
+            "end_sec": 15.113,
+            "syl_count": 2
+          },
+          {
+            "text": "一个",
+            "start_sec": 15.113,
+            "end_sec": 15.455,
+            "syl_count": 2
+          },
+          {
+            "text": "镜头",
+            "start_sec": 15.455,
+            "end_sec": 16.478,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s05",
+        "speaker": "",
+        "text": "要点回顾。",
+        "spoken_text": "要点回顾。",
+        "start_sec": 16.807,
+        "end_sec": 18.261,
+        "syllables": 4,
+        "planned_samples": 64116,
+        "actual_samples": 64116,
+        "words": [
+          {
+            "text": "要点",
+            "start_sec": 16.807,
+            "end_sec": 17.303,
+            "syl_count": 2
+          },
+          {
+            "text": "回顾",
+            "start_sec": 17.303,
+            "end_sec": 18.261,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 6,
+      "syllables": 45,
+      "words": 22,
+      "exact_sample_match": 6,
+      "monotonic": true,
+      "word_sec": 12.7
+    }
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/demo_report.srt",
+    "cues": 6
+  },
+  "bpm": 100.0,
+  "render_sec": 180.58,
+  "render_fps": 3.3,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": null,
+  "cache_hits": 0,
+  "static_frame_reuse": 257,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "20a1b06f637fdbdc8982d5597e6cd2c6",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {},
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/demo_report_words.json",
+      "words": 22
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/demo_report.ass",
+      "cues": 6,
+      "words": 22,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 6,
+      "syllables": 45,
+      "words": 22,
+      "exact_sample_match": 6,
+      "monotonic": true,
+      "word_sec": 12.7
+    },
+    "karaoke_burned": false,
+    "rebuilt": true
+  }
+}

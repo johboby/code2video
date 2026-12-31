@@ -1,0 +1,10 @@
+{
+  "out": "../output/remix_demo.mp4",
+  "meta": {"title": "跨片合集 · 剪辑清单示例"},
+  "clips": [
+    {"video": "../output/ai_trends_2026.mp4",
+     "scenes": ["cover", "agent_adoption", {"id": "recap", "caption": "新结论：兑现之年"}]},
+    {"video": "../output/release.mp4",
+     "scenes": ["cover", "chart"], "repeat": 1}
+  ]
+}

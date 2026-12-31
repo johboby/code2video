@@ -1,0 +1,471 @@
+{
+  "output": "/data/workspace/code2video/output/demo_code.mp4",
+  "size_bytes": 1432172,
+  "resolution": "768x432",
+  "fps": 30,
+  "total_frames": 668,
+  "duration_sec": 22.27,
+  "theme": "midnight",
+  "scenes": [
+    {
+      "id": "s00",
+      "type": "title",
+      "start_frame": 0,
+      "end_frame": 79,
+      "start_sec": 0.0,
+      "end_sec": 2.63,
+      "transition_in": "none",
+      "transition_frames": 0,
+      "caption": "斐波那契实现解读"
+    },
+    {
+      "id": "s01",
+      "type": "code",
+      "start_frame": 79,
+      "end_frame": 309,
+      "start_sec": 2.63,
+      "end_sec": 10.3,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "逐行解读核心实现"
+    },
+    {
+      "id": "s02",
+      "type": "terminal",
+      "start_frame": 309,
+      "end_frame": 396,
+      "start_sec": 10.3,
+      "end_sec": 13.2,
+      "transition_in": "wipe",
+      "transition_frames": 13,
+      "caption": "本地真实执行结果"
+    },
+    {
+      "id": "s03",
+      "type": "text",
+      "start_frame": 396,
+      "end_frame": 487,
+      "start_sec": 13.2,
+      "end_sec": 16.23,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "循环只保留最近两个数"
+    },
+    {
+      "id": "s04",
+      "type": "text",
+      "start_frame": 487,
+      "end_frame": 577,
+      "start_sec": 16.23,
+      "end_sec": 19.23,
+      "transition_in": "zoom",
+      "transition_frames": 13,
+      "caption": "输出在本地真实执行过"
+    },
+    {
+      "id": "s05",
+      "type": "recap",
+      "start_frame": 577,
+      "end_frame": 668,
+      "start_sec": 19.23,
+      "end_sec": 22.27,
+      "transition_in": "slide_left",
+      "transition_frames": 13,
+      "caption": "要点回顾"
+    }
+  ],
+  "scene_type_count": {
+    "code": 1,
+    "recap": 1,
+    "terminal": 1,
+    "text": 2,
+    "title": 1
+  },
+  "transitions_used": [
+    "dissolve",
+    "fade",
+    "slide_left",
+    "wipe",
+    "zoom"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/demo_code.wav",
+    "duration_sec": 22.62,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.81,
+    "md5_pcm16": "cb47dd03d543be05909244b8857f63b3",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 132.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "s00",
+        "text": "斐波那契实现解读。",
+        "start_sec": 0.14,
+        "end_sec": 2.402,
+        "duration": 2.262,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s01",
+        "text": "逐行解读核心实现。",
+        "start_sec": 2.773,
+        "end_sec": 5.136,
+        "duration": 2.362,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s02",
+        "text": "本地真实执行结果。",
+        "start_sec": 10.44,
+        "end_sec": 12.788,
+        "duration": 2.348,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s03",
+        "text": "循环只保留最近两个数。",
+        "start_sec": 13.34,
+        "end_sec": 16.057,
+        "duration": 2.717,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s04",
+        "text": "输出在本地真实执行过。",
+        "start_sec": 16.373,
+        "end_sec": 19.042,
+        "duration": 2.668,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s05",
+        "text": "要点回顾。",
+        "start_sec": 19.373,
+        "end_sec": 20.827,
+        "duration": 1.454,
+        "rate_used": 1.0,
+        "truncated": false
+      }
+    ],
+    "speech_sec": 13.81,
+    "speech_coverage_pct": 62.0,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.81,
+    "music_lufs_before_duck": -19.07,
+    "voice_lufs": -14.17,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -5.86,
+    "sample_rate": 44100,
+    "duration_sec": 22.62,
+    "warning": [],
+    "word_timings": [
+      {
+        "scene_id": "s00",
+        "speaker": "",
+        "text": "斐波那契实现解读。",
+        "spoken_text": "斐波那契实现解读。",
+        "start_sec": 0.14,
+        "end_sec": 2.402,
+        "syllables": 8,
+        "planned_samples": 99750,
+        "actual_samples": 99750,
+        "words": [
+          {
+            "text": "斐波",
+            "start_sec": 0.14,
+            "end_sec": 0.634,
+            "syl_count": 2
+          },
+          {
+            "text": "那契",
+            "start_sec": 0.634,
+            "end_sec": 0.989,
+            "syl_count": 2
+          },
+          {
+            "text": "实现",
+            "start_sec": 0.989,
+            "end_sec": 1.403,
+            "syl_count": 2
+          },
+          {
+            "text": "解读",
+            "start_sec": 1.403,
+            "end_sec": 2.402,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s01",
+        "speaker": "",
+        "text": "逐行解读核心实现。",
+        "spoken_text": "逐行解读核心实现。",
+        "start_sec": 2.773,
+        "end_sec": 5.136,
+        "syllables": 8,
+        "planned_samples": 104176,
+        "actual_samples": 104176,
+        "words": [
+          {
+            "text": "逐行",
+            "start_sec": 2.773,
+            "end_sec": 3.298,
+            "syl_count": 2
+          },
+          {
+            "text": "解读",
+            "start_sec": 3.298,
+            "end_sec": 3.706,
+            "syl_count": 2
+          },
+          {
+            "text": "核心",
+            "start_sec": 3.706,
+            "end_sec": 4.122,
+            "syl_count": 2
+          },
+          {
+            "text": "实现",
+            "start_sec": 4.122,
+            "end_sec": 5.135,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s02",
+        "speaker": "",
+        "text": "本地真实执行结果。",
+        "spoken_text": "本地真实执行结果。",
+        "start_sec": 10.44,
+        "end_sec": 12.788,
+        "syllables": 8,
+        "planned_samples": 103541,
+        "actual_samples": 103541,
+        "words": [
+          {
+            "text": "本地",
+            "start_sec": 10.44,
+            "end_sec": 10.896,
+            "syl_count": 2
+          },
+          {
+            "text": "真实",
+            "start_sec": 10.896,
+            "end_sec": 11.31,
+            "syl_count": 2
+          },
+          {
+            "text": "执行",
+            "start_sec": 11.31,
+            "end_sec": 11.751,
+            "syl_count": 2
+          },
+          {
+            "text": "结果",
+            "start_sec": 11.751,
+            "end_sec": 12.788,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s03",
+        "speaker": "",
+        "text": "循环只保留最近两个数。",
+        "spoken_text": "循环只保留最近两个数。",
+        "start_sec": 13.34,
+        "end_sec": 16.057,
+        "syllables": 10,
+        "planned_samples": 119806,
+        "actual_samples": 119806,
+        "words": [
+          {
+            "text": "循环",
+            "start_sec": 13.34,
+            "end_sec": 13.879,
+            "syl_count": 2
+          },
+          {
+            "text": "只保",
+            "start_sec": 13.879,
+            "end_sec": 14.3,
+            "syl_count": 2
+          },
+          {
+            "text": "留最",
+            "start_sec": 14.3,
+            "end_sec": 14.699,
+            "syl_count": 2
+          },
+          {
+            "text": "近两",
+            "start_sec": 14.699,
+            "end_sec": 15.142,
+            "syl_count": 2
+          },
+          {
+            "text": "个数",
+            "start_sec": 15.142,
+            "end_sec": 16.057,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s04",
+        "speaker": "",
+        "text": "输出在本地真实执行过。",
+        "spoken_text": "输出在本地真实执行过。",
+        "start_sec": 16.373,
+        "end_sec": 19.042,
+        "syllables": 10,
+        "planned_samples": 117673,
+        "actual_samples": 117673,
+        "words": [
+          {
+            "text": "输出",
+            "start_sec": 16.373,
+            "end_sec": 16.84,
+            "syl_count": 2
+          },
+          {
+            "text": "在本",
+            "start_sec": 16.84,
+            "end_sec": 17.255,
+            "syl_count": 2
+          },
+          {
+            "text": "地真",
+            "start_sec": 17.255,
+            "end_sec": 17.621,
+            "syl_count": 2
+          },
+          {
+            "text": "实执",
+            "start_sec": 17.621,
+            "end_sec": 18.014,
+            "syl_count": 2
+          },
+          {
+            "text": "行过",
+            "start_sec": 18.014,
+            "end_sec": 19.041,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s05",
+        "speaker": "",
+        "text": "要点回顾。",
+        "spoken_text": "要点回顾。",
+        "start_sec": 19.373,
+        "end_sec": 20.827,
+        "syllables": 4,
+        "planned_samples": 64116,
+        "actual_samples": 64116,
+        "words": [
+          {
+            "text": "要点",
+            "start_sec": 19.373,
+            "end_sec": 19.869,
+            "syl_count": 2
+          },
+          {
+            "text": "回顾",
+            "start_sec": 19.869,
+            "end_sec": 20.827,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 6,
+      "syllables": 48,
+      "words": 24,
+      "exact_sample_match": 6,
+      "monotonic": true,
+      "word_sec": 13.81
+    }
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/demo_code.srt",
+    "cues": 6
+  },
+  "bpm": 100.0,
+  "render_sec": 203.55,
+  "render_fps": 3.3,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": null,
+  "cache_hits": 0,
+  "static_frame_reuse": 148,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "cb47dd03d543be05909244b8857f63b3",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {
+    "main": [
+      "fib(10) = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]",
+      "sum     = 88",
+      "  f(00) =   0",
+      "  f(01) =   1",
+      "  f(02) =   1",
+      "  f(03) =   2",
+      "  f(04) =   3",
+      "  f(05) =   5",
+      "  f(06) =   8",
+      "  f(07) =  13",
+      "  f(08) =  21",
+      "  f(09) =  34"
+    ]
+  },
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/demo_code_words.json",
+      "words": 24
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/demo_code.ass",
+      "cues": 6,
+      "words": 24,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 6,
+      "syllables": 48,
+      "words": 24,
+      "exact_sample_match": 6,
+      "monotonic": true,
+      "word_sec": 13.81
+    },
+    "karaoke_burned": false,
+    "rebuilt": true
+  }
+}

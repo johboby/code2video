@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 768
+PlayResY: 432
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,WenQuanYi Micro Hei,19,&H00FFFFFF,&H0000A0FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,41,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:02.79,Default,,0,0,0,,{\k52}版本{\k85}零编{\k128}排引擎
+Dialogue: 0,0:00:03.01,0:00:04.92,Default,,0,0,0,,{\k51}重构{\k44}前后{\k96}对比
+Dialogue: 0,0:00:07.01,0:00:08.80,Default,,0,0,0,,{\k47}本次{\k40}改进{\k92}数据
+Dialogue: 0,0:00:10.17,0:00:12.54,Default,,0,0,0,,{\k45}用户{\k38}可以{\k36}自定{\k118}义需求
+Dialogue: 0,0:00:13.04,0:00:15.64,Default,,0,0,0,,{\k47}片段{\k41}能复{\k38}用进{\k35}任意{\k98}视频
+Dialogue: 0,0:00:15.97,0:00:19.15,Default,,0,0,0,,{\k55}整条{\k38}链路{\k46}仍然{\k39}确定{\k42}性可{\k98}复现
+Dialogue: 0,0:00:19.47,0:00:20.93,Default,,0,0,0,,{\k50}要点{\k96}回顾

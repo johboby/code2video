@@ -1,0 +1,424 @@
+{
+  "output": "/data/workspace/code2video/output/demo_composition.mp4",
+  "size_bytes": 501189,
+  "resolution": "1280x720",
+  "fps": 30,
+  "total_frames": 413,
+  "duration_sec": 13.77,
+  "theme": "paper",
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "title",
+      "start_frame": 0,
+      "end_frame": 54,
+      "start_sec": 0.0,
+      "end_sec": 1.8,
+      "transition_in": "fade",
+      "transition_frames": 0,
+      "caption": "片段复用"
+    },
+    {
+      "id": "s02",
+      "type": "text",
+      "start_frame": 54,
+      "end_frame": 131,
+      "start_sec": 1.8,
+      "end_sec": 4.37,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "画面是时间的函数"
+    },
+    {
+      "id": "s03",
+      "type": "text",
+      "start_frame": 131,
+      "end_frame": 185,
+      "start_sec": 4.37,
+      "end_sec": 6.17,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "要点一"
+    },
+    {
+      "id": "s04",
+      "type": "text",
+      "start_frame": 185,
+      "end_frame": 239,
+      "start_sec": 6.17,
+      "end_sec": 7.97,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "要点二"
+    },
+    {
+      "id": "s05",
+      "type": "text",
+      "start_frame": 239,
+      "end_frame": 293,
+      "start_sec": 7.97,
+      "end_sec": 9.77,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "要点三"
+    },
+    {
+      "id": "s06",
+      "type": "chart",
+      "start_frame": 293,
+      "end_frame": 358,
+      "start_sec": 9.77,
+      "end_sec": 11.93,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "出片快了很多"
+    },
+    {
+      "id": "s07",
+      "type": "recap",
+      "start_frame": 358,
+      "end_frame": 413,
+      "start_sec": 11.93,
+      "end_sec": 13.77,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "要点回顾"
+    }
+  ],
+  "scene_type_count": {
+    "chart": 1,
+    "recap": 1,
+    "text": 4,
+    "title": 1
+  },
+  "transitions_used": [
+    "fade"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/demo_composition.wav",
+    "duration_sec": 14.12,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.8,
+    "md5_pcm16": "6aeaff7f4da6d6f669468e832fb1cb7d",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 132.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "s01",
+        "text": "片段复用。",
+        "start_sec": 0.14,
+        "end_sec": 1.555,
+        "duration": 1.415,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s02",
+        "text": "画面是时间的函数。",
+        "start_sec": 1.94,
+        "end_sec": 4.115,
+        "duration": 2.175,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s03",
+        "text": "要点一。",
+        "start_sec": 4.507,
+        "end_sec": 5.752,
+        "duration": 1.246,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s04",
+        "text": "要点二。",
+        "start_sec": 6.307,
+        "end_sec": 7.554,
+        "duration": 1.247,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s05",
+        "text": "要点三。",
+        "start_sec": 8.107,
+        "end_sec": 9.411,
+        "duration": 1.304,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s06",
+        "text": "出片快了很多。",
+        "start_sec": 9.907,
+        "end_sec": 11.705,
+        "duration": 1.798,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s07",
+        "text": "要点回顾。",
+        "start_sec": 12.073,
+        "end_sec": 13.527,
+        "duration": 1.454,
+        "rate_used": 1.0,
+        "truncated": false
+      }
+    ],
+    "speech_sec": 10.64,
+    "speech_coverage_pct": 77.3,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.8,
+    "music_lufs_before_duck": -19.89,
+    "voice_lufs": -15.11,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -4.57,
+    "sample_rate": 44100,
+    "duration_sec": 14.12,
+    "warning": [],
+    "word_timings": [
+      {
+        "scene_id": "s01",
+        "speaker": "",
+        "text": "片段复用。",
+        "spoken_text": "片段复用。",
+        "start_sec": 0.14,
+        "end_sec": 1.555,
+        "syllables": 4,
+        "planned_samples": 62417,
+        "actual_samples": 62417,
+        "words": [
+          {
+            "text": "片段",
+            "start_sec": 0.14,
+            "end_sec": 0.601,
+            "syl_count": 2
+          },
+          {
+            "text": "复用",
+            "start_sec": 0.601,
+            "end_sec": 1.555,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s02",
+        "speaker": "",
+        "text": "画面是时间的函数。",
+        "spoken_text": "画面是时间的函数。",
+        "start_sec": 1.94,
+        "end_sec": 4.115,
+        "syllables": 8,
+        "planned_samples": 95910,
+        "actual_samples": 95910,
+        "words": [
+          {
+            "text": "画面",
+            "start_sec": 1.94,
+            "end_sec": 2.423,
+            "syl_count": 2
+          },
+          {
+            "text": "是时",
+            "start_sec": 2.423,
+            "end_sec": 2.791,
+            "syl_count": 2
+          },
+          {
+            "text": "间的",
+            "start_sec": 2.791,
+            "end_sec": 3.131,
+            "syl_count": 2
+          },
+          {
+            "text": "函数",
+            "start_sec": 3.131,
+            "end_sec": 4.115,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s03",
+        "speaker": "",
+        "text": "要点一。",
+        "spoken_text": "要点一。",
+        "start_sec": 4.507,
+        "end_sec": 5.752,
+        "syllables": 3,
+        "planned_samples": 54938,
+        "actual_samples": 54938,
+        "words": [
+          {
+            "text": "要点一",
+            "start_sec": 4.507,
+            "end_sec": 5.752,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s04",
+        "speaker": "",
+        "text": "要点二。",
+        "spoken_text": "要点二。",
+        "start_sec": 6.307,
+        "end_sec": 7.554,
+        "syllables": 3,
+        "planned_samples": 54988,
+        "actual_samples": 54988,
+        "words": [
+          {
+            "text": "要点二",
+            "start_sec": 6.307,
+            "end_sec": 7.554,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s05",
+        "speaker": "",
+        "text": "要点三。",
+        "spoken_text": "要点三。",
+        "start_sec": 8.107,
+        "end_sec": 9.411,
+        "syllables": 3,
+        "planned_samples": 57523,
+        "actual_samples": 57523,
+        "words": [
+          {
+            "text": "要点三",
+            "start_sec": 8.107,
+            "end_sec": 9.411,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s06",
+        "speaker": "",
+        "text": "出片快了很多。",
+        "spoken_text": "出片快了很多。",
+        "start_sec": 9.907,
+        "end_sec": 11.705,
+        "syllables": 6,
+        "planned_samples": 79301,
+        "actual_samples": 79301,
+        "words": [
+          {
+            "text": "出片",
+            "start_sec": 9.907,
+            "end_sec": 10.381,
+            "syl_count": 2
+          },
+          {
+            "text": "快了",
+            "start_sec": 10.381,
+            "end_sec": 10.673,
+            "syl_count": 2
+          },
+          {
+            "text": "很多",
+            "start_sec": 10.673,
+            "end_sec": 11.705,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s07",
+        "speaker": "",
+        "text": "要点回顾。",
+        "spoken_text": "要点回顾。",
+        "start_sec": 12.073,
+        "end_sec": 13.527,
+        "syllables": 4,
+        "planned_samples": 64116,
+        "actual_samples": 64116,
+        "words": [
+          {
+            "text": "要点",
+            "start_sec": 12.073,
+            "end_sec": 12.569,
+            "syl_count": 2
+          },
+          {
+            "text": "回顾",
+            "start_sec": 12.569,
+            "end_sec": 13.527,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 7,
+      "syllables": 31,
+      "words": 14,
+      "exact_sample_match": 7,
+      "monotonic": true,
+      "word_sec": 10.64
+    }
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/demo_composition.srt",
+    "cues": 7
+  },
+  "bpm": 112.0,
+  "render_sec": 114.87,
+  "render_fps": 3.6,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": "/data/workspace/code2video/.cache_demo",
+  "cache_hits": 0,
+  "static_frame_reuse": 106,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "6aeaff7f4da6d6f669468e832fb1cb7d",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {},
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/demo_composition_words.json",
+      "words": 14
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/demo_composition.ass",
+      "cues": 7,
+      "words": 14,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 7,
+      "syllables": 31,
+      "words": 14,
+      "exact_sample_match": 7,
+      "monotonic": true,
+      "word_sec": 10.64
+    },
+    "karaoke_burned": false,
+    "rebuilt": true
+  }
+}

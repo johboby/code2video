@@ -1,0 +1,154 @@
+{
+  "file": "/data/workspace/code2video/output/ai_trends_2026.mp4",
+  "verdict": "PASS",
+  "passed": 29,
+  "total": 29,
+  "duration_sec": 49.02,
+  "checks": [
+    {
+      "check": "视频编码 H.264",
+      "pass": true,
+      "detail": "h264"
+    },
+    {
+      "check": "分辨率一致",
+      "pass": true,
+      "detail": "1280x720 vs 1280x720"
+    },
+    {
+      "check": "帧数一致",
+      "pass": true,
+      "detail": "1470 vs 1470"
+    },
+    {
+      "check": "帧率一致",
+      "pass": true,
+      "detail": "30/1 vs 30/1"
+    },
+    {
+      "check": "时长一致",
+      "pass": true,
+      "detail": "49.018s vs 49.0s"
+    },
+    {
+      "check": "音轨存在",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "check": "音频编码 AAC",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "check": "采样率 44100",
+      "pass": true,
+      "detail": "44100"
+    },
+    {
+      "check": "整合响度达标",
+      "pass": true,
+      "detail": "-16.00 LUFS (目标 -16.0)"
+    },
+    {
+      "check": "真峰值不削波",
+      "pass": true,
+      "detail": "-1.82 dBTP"
+    },
+    {
+      "check": "旁白段数覆盖全片",
+      "pass": true,
+      "detail": "12 段 / 12 镜头"
+    },
+    {
+      "check": "语音覆盖率 >= 60%",
+      "pass": true,
+      "detail": "91.1%"
+    },
+    {
+      "check": "无旁白裁切",
+      "pass": true,
+      "detail": "0 段被裁切"
+    },
+    {
+      "check": "旁白与镜头时间码对齐",
+      "pass": true,
+      "detail": "全部落位"
+    },
+    {
+      "check": "音轨中存在可闻语音",
+      "pass": true,
+      "detail": "段内最小 RMS 0.1633"
+    },
+    {
+      "check": "旁白与字幕无内容错配",
+      "pass": true,
+      "detail": "最低覆盖 0.29（maturity）/ 最少共享汉字 5"
+    },
+    {
+      "check": "韵律起伏与停顿达标",
+      "pass": true,
+      "detail": "F0σ=0.0637 时长CV=0.1715 停顿/段=2.25"
+    },
+    {
+      "check": "字幕条数一致",
+      "pass": true,
+      "detail": "12 vs 12"
+    },
+    {
+      "check": "字幕覆盖到末镜头",
+      "pass": true,
+      "detail": "末条 49.00s / 全片 49.02s"
+    },
+    {
+      "check": "画面确定性",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "check": "音频确定性",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "check": "布局自检通过",
+      "pass": true,
+      "detail": "布局自检通过：分镜、数据与字幕均无越界风险"
+    },
+    {
+      "check": "角色音色区分与引用有效",
+      "pass": true,
+      "detail": "未启用多说话人"
+    },
+    {
+      "check": "画幅安全区与字幕折行",
+      "pass": true,
+      "detail": "1280x720 reserve=0.095 超限=[] 偶数=True"
+    },
+    {
+      "check": "词级时间码与音频一致",
+      "pass": true,
+      "detail": "80 词 / 精确 12/12 段 / 单调 True / 覆盖 44.62s vs 44.62s / 最小RMS 0.1230 / ASS=True JSON=True"
+    },
+    {
+      "check": "可编辑工程导出完整",
+      "pass": true,
+      "detail": "12 镜头 / 1470 帧 / 19 文件 / "
+    },
+    {
+      "check": "成片可反推为可编辑需求",
+      "pass": true,
+      "detail": "12 镜头 / 1470 帧 / 字幕=True 旁白=True / brief 12 镜头"
+    },
+    {
+      "check": "版本对比与设计令牌",
+      "pass": true,
+      "detail": "自比=IDENTICAL / 改一处=93.0% 缓存命中 / 音频=False 字幕=True / 主题对比度=OK"
+    },
+    {
+      "check": "无渲染告警",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

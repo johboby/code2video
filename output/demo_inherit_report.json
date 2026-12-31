@@ -1,0 +1,533 @@
+{
+  "output": "/data/workspace/code2video/output/demo_inherit.mp4",
+  "size_bytes": 1087584,
+  "resolution": "768x432",
+  "fps": 30,
+  "total_frames": 764,
+  "duration_sec": 25.47,
+  "theme": "midnight",
+  "scenes": [
+    {
+      "id": "s00",
+      "type": "title",
+      "start_frame": 0,
+      "end_frame": 96,
+      "start_sec": 0.0,
+      "end_sec": 3.2,
+      "transition_in": "none",
+      "transition_frames": 0,
+      "caption": "工程周报：渲染吞吐"
+    },
+    {
+      "id": "s01",
+      "type": "chart",
+      "start_frame": 96,
+      "end_frame": 221,
+      "start_sec": 3.2,
+      "end_sec": 7.37,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "数据对比"
+    },
+    {
+      "id": "s02",
+      "type": "metric",
+      "start_frame": 221,
+      "end_frame": 326,
+      "start_sec": 7.37,
+      "end_sec": 10.87,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "关键指标"
+    },
+    {
+      "id": "s03",
+      "type": "text",
+      "start_frame": 326,
+      "end_frame": 456,
+      "start_sec": 10.87,
+      "end_sec": 15.2,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "并行渲染把吞吐推到元宝实验室新高"
+    },
+    {
+      "id": "s04",
+      "type": "text",
+      "start_frame": 456,
+      "end_frame": 557,
+      "start_sec": 15.2,
+      "end_sec": 18.57,
+      "transition_in": "zoom",
+      "transition_frames": 13,
+      "caption": "改一个分镜只重渲一个镜头"
+    },
+    {
+      "id": "s05",
+      "type": "text",
+      "start_frame": 557,
+      "end_frame": 654,
+      "start_sec": 18.57,
+      "end_sec": 21.8,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "下一阶段接入词级字幕对齐"
+    },
+    {
+      "id": "s06",
+      "type": "recap",
+      "start_frame": 654,
+      "end_frame": 764,
+      "start_sec": 21.8,
+      "end_sec": 25.47,
+      "transition_in": "slide_left",
+      "transition_frames": 13,
+      "caption": "要点回顾"
+    }
+  ],
+  "scene_type_count": {
+    "chart": 1,
+    "metric": 1,
+    "recap": 1,
+    "text": 3,
+    "title": 1
+  },
+  "transitions_used": [
+    "dissolve",
+    "fade",
+    "slide_left",
+    "zoom"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/demo_inherit.wav",
+    "duration_sec": 25.82,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.8,
+    "md5_pcm16": "6ccac71a10d3373e1a7d36572568e991",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 132.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "s00",
+        "text": "工程周报：渲染吞吐。",
+        "start_sec": 0.14,
+        "end_sec": 2.753,
+        "duration": 2.613,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s01",
+        "text": "数据对比。",
+        "start_sec": 3.34,
+        "end_sec": 4.7,
+        "duration": 1.36,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s02",
+        "text": "关键指标。",
+        "start_sec": 7.507,
+        "end_sec": 8.988,
+        "duration": 1.482,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s03",
+        "text": "并行渲染把吞吐推到元宝实验室新高。",
+        "start_sec": 11.007,
+        "end_sec": 15.015,
+        "duration": 4.008,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s04",
+        "text": "改一个分镜只重渲一个镜头。",
+        "start_sec": 15.34,
+        "end_sec": 18.378,
+        "duration": 3.038,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s05",
+        "text": "下一阶段接入词级字幕对齐。",
+        "start_sec": 18.707,
+        "end_sec": 21.626,
+        "duration": 2.92,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s06",
+        "text": "要点回顾。",
+        "start_sec": 21.94,
+        "end_sec": 23.394,
+        "duration": 1.454,
+        "rate_used": 1.0,
+        "truncated": false
+      }
+    ],
+    "speech_sec": 16.88,
+    "speech_coverage_pct": 66.3,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.8,
+    "music_lufs_before_duck": -19.08,
+    "voice_lufs": -14.17,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -5.61,
+    "prosody": {
+      "syllables": 60,
+      "segments": 7,
+      "f0_scale_std": 0.0752,
+      "f0_scale_range": 0.2906,
+      "duration_cv": 0.1269,
+      "pause_count": 8,
+      "pauses_per_segment": 1.14
+    },
+    "sample_rate": 44100,
+    "duration_sec": 25.82,
+    "warning": [],
+    "word_timings": [
+      {
+        "scene_id": "s00",
+        "speaker": "",
+        "text": "工程周报：渲染吞吐。",
+        "spoken_text": "工程周报：渲染吞吐。",
+        "start_sec": 0.14,
+        "end_sec": 2.753,
+        "syllables": 8,
+        "planned_samples": 115244,
+        "actual_samples": 115244,
+        "words": [
+          {
+            "text": "工程",
+            "start_sec": 0.14,
+            "end_sec": 0.702,
+            "syl_count": 2
+          },
+          {
+            "text": "周报",
+            "start_sec": 0.702,
+            "end_sec": 1.335,
+            "syl_count": 2
+          },
+          {
+            "text": "渲染",
+            "start_sec": 1.335,
+            "end_sec": 1.76,
+            "syl_count": 2
+          },
+          {
+            "text": "吞吐",
+            "start_sec": 1.76,
+            "end_sec": 2.753,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s01",
+        "speaker": "",
+        "text": "数据对比。",
+        "spoken_text": "数据对比。",
+        "start_sec": 3.34,
+        "end_sec": 4.7,
+        "syllables": 4,
+        "planned_samples": 59988,
+        "actual_samples": 59988,
+        "words": [
+          {
+            "text": "数据",
+            "start_sec": 3.34,
+            "end_sec": 3.748,
+            "syl_count": 2
+          },
+          {
+            "text": "对比",
+            "start_sec": 3.748,
+            "end_sec": 4.7,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s02",
+        "speaker": "",
+        "text": "关键指标。",
+        "spoken_text": "关键指标。",
+        "start_sec": 7.507,
+        "end_sec": 8.988,
+        "syllables": 4,
+        "planned_samples": 65347,
+        "actual_samples": 65347,
+        "words": [
+          {
+            "text": "关键",
+            "start_sec": 7.507,
+            "end_sec": 7.998,
+            "syl_count": 2
+          },
+          {
+            "text": "指标",
+            "start_sec": 7.998,
+            "end_sec": 8.988,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s03",
+        "speaker": "",
+        "text": "并行渲染把吞吐推到元宝实验室新高。",
+        "spoken_text": "并行渲染把吞吐推到元宝实验室新高。",
+        "start_sec": 11.007,
+        "end_sec": 15.015,
+        "syllables": 16,
+        "planned_samples": 176768,
+        "actual_samples": 176768,
+        "words": [
+          {
+            "text": "并行",
+            "start_sec": 11.007,
+            "end_sec": 11.546,
+            "syl_count": 2
+          },
+          {
+            "text": "渲染",
+            "start_sec": 11.546,
+            "end_sec": 11.987,
+            "syl_count": 2
+          },
+          {
+            "text": "把吞",
+            "start_sec": 11.987,
+            "end_sec": 12.419,
+            "syl_count": 2
+          },
+          {
+            "text": "吐推",
+            "start_sec": 12.419,
+            "end_sec": 12.813,
+            "syl_count": 2
+          },
+          {
+            "text": "到元",
+            "start_sec": 12.813,
+            "end_sec": 13.199,
+            "syl_count": 2
+          },
+          {
+            "text": "宝实",
+            "start_sec": 13.199,
+            "end_sec": 13.618,
+            "syl_count": 2
+          },
+          {
+            "text": "验室",
+            "start_sec": 13.618,
+            "end_sec": 13.985,
+            "syl_count": 2
+          },
+          {
+            "text": "新高",
+            "start_sec": 13.985,
+            "end_sec": 15.015,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s04",
+        "speaker": "",
+        "text": "改一个分镜只重渲一个镜头。",
+        "spoken_text": "改一个分镜只重渲一个镜头。",
+        "start_sec": 15.34,
+        "end_sec": 18.378,
+        "syllables": 12,
+        "planned_samples": 133989,
+        "actual_samples": 133989,
+        "words": [
+          {
+            "text": "改一",
+            "start_sec": 15.34,
+            "end_sec": 15.821,
+            "syl_count": 2
+          },
+          {
+            "text": "个分",
+            "start_sec": 15.821,
+            "end_sec": 16.207,
+            "syl_count": 2
+          },
+          {
+            "text": "镜只",
+            "start_sec": 16.207,
+            "end_sec": 16.609,
+            "syl_count": 2
+          },
+          {
+            "text": "重渲",
+            "start_sec": 16.609,
+            "end_sec": 17.013,
+            "syl_count": 2
+          },
+          {
+            "text": "一个",
+            "start_sec": 17.013,
+            "end_sec": 17.355,
+            "syl_count": 2
+          },
+          {
+            "text": "镜头",
+            "start_sec": 17.355,
+            "end_sec": 18.378,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s05",
+        "speaker": "",
+        "text": "下一阶段接入词级字幕对齐。",
+        "spoken_text": "下一阶段接入词级字幕对齐。",
+        "start_sec": 18.707,
+        "end_sec": 21.626,
+        "syllables": 12,
+        "planned_samples": 128751,
+        "actual_samples": 128751,
+        "words": [
+          {
+            "text": "下一",
+            "start_sec": 18.707,
+            "end_sec": 19.166,
+            "syl_count": 2
+          },
+          {
+            "text": "阶段",
+            "start_sec": 19.166,
+            "end_sec": 19.573,
+            "syl_count": 2
+          },
+          {
+            "text": "接入",
+            "start_sec": 19.573,
+            "end_sec": 19.948,
+            "syl_count": 2
+          },
+          {
+            "text": "词级",
+            "start_sec": 19.948,
+            "end_sec": 20.325,
+            "syl_count": 2
+          },
+          {
+            "text": "字幕",
+            "start_sec": 20.325,
+            "end_sec": 20.658,
+            "syl_count": 2
+          },
+          {
+            "text": "对齐",
+            "start_sec": 20.658,
+            "end_sec": 21.626,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s06",
+        "speaker": "",
+        "text": "要点回顾。",
+        "spoken_text": "要点回顾。",
+        "start_sec": 21.94,
+        "end_sec": 23.394,
+        "syllables": 4,
+        "planned_samples": 64116,
+        "actual_samples": 64116,
+        "words": [
+          {
+            "text": "要点",
+            "start_sec": 21.94,
+            "end_sec": 22.436,
+            "syl_count": 2
+          },
+          {
+            "text": "回顾",
+            "start_sec": 22.436,
+            "end_sec": 23.394,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 7,
+      "syllables": 60,
+      "words": 30,
+      "exact_sample_match": 7,
+      "monotonic": true,
+      "word_sec": 16.87
+    }
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/demo_inherit.srt",
+    "cues": 7
+  },
+  "bpm": 100.0,
+  "render_sec": 231.38,
+  "render_fps": 3.3,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": null,
+  "cache_hits": 0,
+  "static_frame_reuse": 307,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "6ccac71a10d3373e1a7d36572568e991",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {},
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/demo_inherit_words.json",
+      "words": 30
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/demo_inherit.ass",
+      "cues": 7,
+      "words": 30,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 7,
+      "syllables": 60,
+      "words": 30,
+      "exact_sample_match": 7,
+      "monotonic": true,
+      "word_sec": 16.87
+    },
+    "karaoke_burned": false,
+    "rebuilt": true
+  }
+}

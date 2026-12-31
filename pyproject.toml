@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code2video"
+dynamic = ["version"]
+description = "本地、离线、确定性的 Video as Code 编排引擎"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "code2video"}]
+keywords = ["video", "ffmpeg", "deterministic", "code-as-video", "tts"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Video",
+  "Environment :: Console",
+]
+dependencies = [
+  "Pillow>=9.0",
+  "numpy>=1.23",
+  "matplotlib>=3.6",
+  "Pygments>=2.10",
+  "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+tts = ["edge-tts>=6.1", "pypinyin>=0.44"]
+yaml = ["PyYAML>=6.0"]
+full = ["edge-tts>=6.1", "pypinyin>=0.44", "PyYAML>=6.0"]
+
+[project.scripts]
+code2video = "code2video.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/"
+
+[tool.setuptools.dynamic]
+version = {attr = "code2video.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["code2video*"]
+exclude = ["output*", "examples*", "docs*", "product*", "tools*"]
+
+[tool.setuptools]
+include-package-data = false

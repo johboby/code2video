@@ -1,0 +1,226 @@
+{
+  "format": "code2video.word-timings/1",
+  "fps": 30,
+  "resolution": "768x432",
+  "source": "prosody-plan (deterministic, no ASR)",
+  "stats": {
+    "segments": 6,
+    "syllables": 45,
+    "words": 22,
+    "exact_sample_match": 6,
+    "monotonic": true,
+    "word_sec": 12.7
+  },
+  "segments": [
+    {
+      "scene_id": "s00",
+      "speaker": "",
+      "text": "第42周数据周报。",
+      "spoken_text": "第42周数据周报。",
+      "start_sec": 0.14,
+      "end_sec": 1.91,
+      "syllables": 6,
+      "planned_samples": 78047,
+      "actual_samples": 78047,
+      "words": [
+        {
+          "text": "第周",
+          "start_sec": 0.14,
+          "end_sec": 0.591,
+          "syl_count": 2
+        },
+        {
+          "text": "数据",
+          "start_sec": 0.591,
+          "end_sec": 0.923,
+          "syl_count": 2
+        },
+        {
+          "text": "周报",
+          "start_sec": 0.923,
+          "end_sec": 1.91,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s01",
+      "speaker": "",
+      "text": "数据对比。",
+      "spoken_text": "数据对比。",
+      "start_sec": 2.907,
+      "end_sec": 4.267,
+      "syllables": 4,
+      "planned_samples": 59988,
+      "actual_samples": 59988,
+      "words": [
+        {
+          "text": "数据",
+          "start_sec": 2.907,
+          "end_sec": 3.315,
+          "syl_count": 2
+        },
+        {
+          "text": "对比",
+          "start_sec": 3.315,
+          "end_sec": 4.267,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s02",
+      "speaker": "",
+      "text": "关键指标。",
+      "spoken_text": "关键指标。",
+      "start_sec": 6.507,
+      "end_sec": 7.988,
+      "syllables": 4,
+      "planned_samples": 65347,
+      "actual_samples": 65347,
+      "words": [
+        {
+          "text": "关键",
+          "start_sec": 6.507,
+          "end_sec": 6.998,
+          "syl_count": 2
+        },
+        {
+          "text": "指标",
+          "start_sec": 6.998,
+          "end_sec": 7.988,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s03",
+      "speaker": "",
+      "text": "画面缓存让二次出片快一个数量级。",
+      "spoken_text": "画面缓存让二次出片快一个数量级。",
+      "start_sec": 9.54,
+      "end_sec": 13.134,
+      "syllables": 15,
+      "planned_samples": 158494,
+      "actual_samples": 158494,
+      "words": [
+        {
+          "text": "画面",
+          "start_sec": 9.54,
+          "end_sec": 10.026,
+          "syl_count": 2
+        },
+        {
+          "text": "缓存",
+          "start_sec": 10.026,
+          "end_sec": 10.499,
+          "syl_count": 2
+        },
+        {
+          "text": "让二",
+          "start_sec": 10.499,
+          "end_sec": 10.889,
+          "syl_count": 2
+        },
+        {
+          "text": "次出",
+          "start_sec": 10.889,
+          "end_sec": 11.239,
+          "syl_count": 2
+        },
+        {
+          "text": "片快",
+          "start_sec": 11.239,
+          "end_sec": 11.626,
+          "syl_count": 2
+        },
+        {
+          "text": "一个",
+          "start_sec": 11.626,
+          "end_sec": 11.967,
+          "syl_count": 2
+        },
+        {
+          "text": "数量级",
+          "start_sec": 11.967,
+          "end_sec": 13.134,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s04",
+      "speaker": "",
+      "text": "改一个分镜只重渲一个镜头。",
+      "spoken_text": "改一个分镜只重渲一个镜头。",
+      "start_sec": 13.44,
+      "end_sec": 16.478,
+      "syllables": 12,
+      "planned_samples": 133989,
+      "actual_samples": 133989,
+      "words": [
+        {
+          "text": "改一",
+          "start_sec": 13.44,
+          "end_sec": 13.921,
+          "syl_count": 2
+        },
+        {
+          "text": "个分",
+          "start_sec": 13.921,
+          "end_sec": 14.307,
+          "syl_count": 2
+        },
+        {
+          "text": "镜只",
+          "start_sec": 14.307,
+          "end_sec": 14.709,
+          "syl_count": 2
+        },
+        {
+          "text": "重渲",
+          "start_sec": 14.709,
+          "end_sec": 15.113,
+          "syl_count": 2
+        },
+        {
+          "text": "一个",
+          "start_sec": 15.113,
+          "end_sec": 15.455,
+          "syl_count": 2
+        },
+        {
+          "text": "镜头",
+          "start_sec": 15.455,
+          "end_sec": 16.478,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s05",
+      "speaker": "",
+      "text": "要点回顾。",
+      "spoken_text": "要点回顾。",
+      "start_sec": 16.807,
+      "end_sec": 18.261,
+      "syllables": 4,
+      "planned_samples": 64116,
+      "actual_samples": 64116,
+      "words": [
+        {
+          "text": "要点",
+          "start_sec": 16.807,
+          "end_sec": 17.303,
+          "syl_count": 2
+        },
+        {
+          "text": "回顾",
+          "start_sec": 17.303,
+          "end_sec": 18.261,
+          "syl_count": 2
+        }
+      ]
+    }
+  ]
+}

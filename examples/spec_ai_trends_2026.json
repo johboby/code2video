@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "title": "人工智能技术趋势 2026",
+    "subtitle": "从模型竞赛到智能体规模化 · 基于公开权威资料",
+    "theme": "midnight",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "bpm": 104,
+    "audio": true,
+    "audio_style": "lofi",
+    "voice": true,
+    "voice_backend": "auto",
+    "voice_f0": 132.0,
+    "voice_rate": 1.0,
+    "voice_style": "narration",
+    "burn_captions": true,
+    "transition": "fade",
+    "transition_sec": 0.45,
+    "caption_reserve": 0.095,
+    "safe_margin": 0.075
+  },
+  "sources": {},
+  "scenes": [
+    {
+      "id": "cover",
+      "type": "title",
+      "duration": 3.0,
+      "transition_in": "none",
+      "caption": "人工智能技术趋势 2026：从模型竞赛到智能体规模化",
+      "narration": "人工智能趋势，重心变了。",
+      "props": {
+        "title": "人工智能技术趋势 2026",
+        "subtitle": "从模型竞赛到智能体规模化",
+        "kicker": "AI TRENDS 2026  /  资料截至 2026.12",
+        "badge": "STANFORD HAI · IDC · GARTNER · 新华社 · 人民网"
+      }
+    },
+    {
+      "id": "thesis",
+      "type": "text",
+      "duration": 3.4,
+      "transition_in": "zoom",
+      "caption": "重心从模型能力竞赛，转向智能体规模化与 ROI 兑现",
+      "narration": "模型竞赛过去了，重心是能把活干完。",
+      "props": {
+        "headline": "从「模型能力竞赛」到「智能体规模化」",
+        "sub": "智能体规模化  ·  数据与治理底座  ·  ROI 兑现",
+        "typing": true
+      }
+    },
+    {
+      "id": "cost",
+      "type": "metric",
+      "duration": 4.2,
+      "transition_in": "dissolve",
+      "caption": "趋势一：能力跃迁与成本坍塌，同等能力调用成本 18 个月降 280 倍",
+      "narration": "看成本。十八个月，降了二百八十倍。",
+      "props": {
+        "heading": "趋势一 · 能力跃迁与成本坍塌",
+        "note": "Stanford HAI AI Index 2025 / 2026 AI Index",
+        "metrics": [
+          {
+            "label": "同等能力推理成本降幅",
+            "value": 280,
+            "suffix": " 倍"
+          },
+          {
+            "label": "MMLU 60% 门槛模型缩小",
+            "value": 142,
+            "suffix": " 倍"
+          },
+          {
+            "label": "中美顶尖模型差距",
+            "value": 2.7,
+            "suffix": " %",
+            "format": "{:.1f}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "agent_adoption",
+      "type": "chart",
+      "duration": 4.6,
+      "transition_in": "fade",
+      "caption": "趋势二：中国企业智能体采纳率从 17.3% 升至 40.3%",
+      "narration": "智能体快速铺开，采纳率两年翻了一倍多。",
+      "props": {
+        "heading": "趋势二 · 智能体采纳率",
+        "note": "新华社：我国企业智能体采纳率（2024 年底 → 2026 上半年）",
+        "kind": "bar",
+        "labels": [
+          "2024 年底",
+          "2026 上半年"
+        ],
+        "values": [
+          17.3,
+          40.3
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "agent_scale",
+      "type": "metric",
+      "duration": 4.2,
+      "transition_in": "slide_left",
+      "caption": "IDC：企业活跃智能体从近 200 万增至约 500 万",
+      "narration": "IDC 预计，活跃智能体从两百万到五百万。",
+      "props": {
+        "heading": "趋势二 · 从单点工具到组织级系统",
+        "note": "IDC / 麦肯锡 2026：大型企业规模化部署比例 27% → 40%",
+        "metrics": [
+          {
+            "label": "2025 活跃智能体",
+            "value": 200,
+            "suffix": " 万"
+          },
+          {
+            "label": "2026 预计",
+            "value": 500,
+            "suffix": " 万"
+          },
+          {
+            "label": "规模化部署比例",
+            "value": 40,
+            "suffix": " %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "agent_image",
+      "type": "image",
+      "duration": 3.6,
+      "transition_in": "dissolve",
+      "caption": "从「会聊天」到「能干事」：智能体进入真实工作流",
+      "narration": "从会聊天到能干事，这是最实质的变化。",
+      "props": {
+        "path": "assets/ai_trends/ai_agent.png",
+        "label": "AI Agent · 从辅助者到执行者",
+        "kenburns": true
+      }
+    },
+    {
+      "id": "protocols",
+      "type": "flow",
+      "duration": 4.4,
+      "transition_in": "fade",
+      "caption": "趋势三：MCP + A2A 双层标准，上下文工程与轨迹级监控",
+      "narration": "协议定型：MCP 管工具，上下文工程成了标准。",
+      "props": {
+        "heading": "趋势三 · 协议与工程化",
+        "note": "MCP / A2A 归 Linux 基金会 AAIF 治理；13 个受测模型 11 个在 32k 上下文性能减半",
+        "cols": 3,
+        "nodes": [
+          {
+            "label": "MCP 工具集成"
+          },
+          {
+            "label": "A2A 智能体协作"
+          },
+          {
+            "label": "上下文工程"
+          },
+          {
+            "label": "轨迹级监控"
+          },
+          {
+            "label": "任务级成本"
+          },
+          {
+            "label": "评估范式换血"
+          }
+        ],
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compute_image",
+      "type": "image",
+      "duration": 3.8,
+      "transition_in": "zoom",
+      "caption": "趋势四：物理 AI 与算力底座，竞争从堆卡转向系统效率",
+      "narration": "竞争焦点，从堆卡转向系统效率。",
+      "props": {
+        "path": "assets/ai_trends/ai_compute.png",
+        "label": "物理 AI · 芯片与数据中心",
+        "kenburns": true
+      }
+    },
+    {
+      "id": "industry",
+      "type": "metric",
+      "duration": 4.2,
+      "transition_in": "dissolve",
+      "caption": "趋势五：中国 AI 核心产业规模超 1.2 万亿元，2026 增速 30%+",
+      "narration": "产业侧，核心规模超过一点二万亿元。",
+      "props": {
+        "heading": "趋势五 · 产业与政策",
+        "note": "人民网 / 国务院发展研究中心 / 中新经纬；2025 年 8 月「人工智能+」行动意见",
+        "metrics": [
+          {
+            "label": "核心产业规模",
+            "value": 1.2,
+            "suffix": " 万亿元",
+            "format": "{:.1f}"
+          },
+          {
+            "label": "2026 预计增速",
+            "value": 30,
+            "suffix": " % 以上"
+          },
+          {
+            "label": "AI 企业数量",
+            "value": 6600,
+            "suffix": " 家"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paradigm",
+      "type": "compare",
+      "duration": 4.4,
+      "transition_in": "wipe",
+      "caption": "从 Demo 到生产：部署率上升，但交付深度没跟上",
+      "narration": "但部署率上去了，交付深度还没跟上。",
+      "props": {
+        "heading": "范式对照 · 从 Demo 到生产",
+        "note": "Gartner 2026 供应链趋势三大主题：自主与能动性 / 专业化智能 / 信任与治理",
+        "left": {
+          "title": "2024 · 参数竞赛",
+          "lines": [
+            "- 比参数规模",
+            "- 比单点榜单",
+            "- 聊天与内容生成",
+            "- Demo 驱动"
+          ],
+          "badge": "模型能力竞赛"
+        },
+        "right": {
+          "title": "2026 · 任务兑现",
+          "lines": [
+            "+ 智能体进工作流",
+            "+ 任务完成率与轨迹",
+            "+ 治理与权限边界",
+            "+ ROI 与成果计费"
+          ],
+          "badge": "规模化与兑现"
+        }
+      }
+    },
+    {
+      "id": "maturity",
+      "type": "chart",
+      "duration": 4.4,
+      "transition_in": "fade",
+      "caption": "现实校验：仅 3.1% 组织达到优化阶段，61.3% 仍在早期",
+      "narration": "只有百分之三点一，到了优化阶段。",
+      "props": {
+        "heading": "现实校验 · 成熟度分化",
+        "note": "IDC MaturityScape 2026：1900 家组织 / 20 个市场；Gartner 预测 2027 年底 40% 智能体项目被取消",
+        "kind": "bar",
+        "labels": [
+          "优化阶段",
+          "最先进两级",
+          "最不成熟两级"
+        ],
+        "values": [
+          3.1,
+          12.8,
+          61.3
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "duration": 4.8,
+      "transition_in": "fade",
+      "caption": "五条趋势，一个关键词：兑现",
+      "narration": "五条趋势，一个关键词，就是兑现。",
+      "props": {
+        "heading": "要点回顾",
+        "title": "2026 AI 技术趋势",
+        "points": [
+          "成本坍塌：同等能力十八个月降 280 倍",
+          "智能体规模化：采纳率 17.3% → 40.3%",
+          "协议与工程化：MCP + A2A、上下文与轨迹监控",
+          "物理 AI：从感知走向执行，算力转向系统效率",
+          "兑现为王：仅 3.1% 达优化阶段，40% 项目或取消"
+        ]
+      }
+    }
+  ]
+}

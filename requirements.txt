@@ -1,0 +1,13 @@
+# code2video 运行必需依赖（Python >= 3.10）
+# 外部命令：ffmpeg / ffprobe（需含 libx264、aac 编码器）
+# 中文字体：WenQuanYi Micro Hei 或等价 CJK 字体
+Pillow>=9.0
+numpy>=1.23
+matplotlib>=3.6
+Pygments>=2.10
+scipy>=1.10
+
+# 可选（缺失时自动降级，不影响确定性成片）
+# pypinyin>=0.44      # 中文拼音/多音字；缺失时走内置离线字典
+# PyYAML>=6.0         # YAML 需求简写
+# edge-tts>=6.1       # 神经 TTS 音色；服务不可达时严格模式直接拒绝出片

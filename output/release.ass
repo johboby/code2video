@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,WenQuanYi Micro Hei,32,&H00FFFFFF,&H0000A0FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,68,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:02.67,Default,,0,0,0,,{\k72}代码{\k43}也能{\k40}拍出{\k98}视频
+Dialogue: 0,0:00:02.77,0:00:05.06,Default,,0,0,0,,{\k94}每一帧{\k37}都是{\k98}函数
+Dialogue: 0,0:00:05.16,0:00:10.56,Default,,0,0,0,,{\k52}先看{\k36}这段{\k88}实现{\k44}逐行{\k61}聚焦{\k44}重点{\k26}的地{\k45}方会{\k43}高亮{\k101}出来
+Dialogue: 0,0:00:12.81,0:00:15.72,Default,,0,0,0,,{\k45}代码{\k30}真的{\k58}跑过{\k35}输出{\k36}就在{\k88}这里
+Dialogue: 0,0:00:15.82,0:00:18.84,Default,,0,0,0,,{\k52}重构{\k68}前后{\k39}变化{\k40}一眼{\k103}看清
+Dialogue: 0,0:00:19.21,0:00:22.48,Default,,0,0,0,,{\k53}并行{\k61}更快{\k35}四进{\k44}程约{\k38}六十{\k96}四帧
+Dialogue: 0,0:00:22.61,0:00:25.88,Default,,0,0,0,,{\k54}从分{\k39}镜到{\k66}成片{\k36}一共{\k34}六个{\k97}阶段
+Dialogue: 0,0:00:26.01,0:00:28.83,Default,,0,0,0,,{\k53}十种{\k75}场景{\k44}七种{\k110}转场
+Dialogue: 0,0:00:29.01,0:00:31.12,Default,,0,0,0,,{\k48}素材{\k42}也能{\k121}动起来
+Dialogue: 0,0:00:31.61,0:00:34.52,Default,,0,0,0,,{\k44}可版{\k72}本控制{\k71}可批量{\k105}可复现

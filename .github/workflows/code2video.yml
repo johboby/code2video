@@ -1,0 +1,52 @@
+name: code2video
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: code2video-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: System ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-wqy-microhei
+      - name: Install
+        run: pip install -e ".[yaml]"
+      - name: Version
+        run: code2video --version
+      - name: Technical audit
+        run: code2video --tech-audit
+      - name: Self test
+        run: code2video --selftest
+      - name: Command contracts
+        run: code2video --contracts
+      - name: Baseline
+        run: code2video --baseline-check
+      - name: API contract
+        run: code2video --api-check
+      - name: Landing sync
+        run: code2video --landing-check
+      - name: MVP selftest
+        run: code2video --mvp-selftest
+      - name: Health
+        run: code2video --health-fresh
+      - name: Build site
+        run: code2video --site-out site
+      - name: Check site
+        run: code2video --site-check site
+      - name: Package site
+        run: code2video --site-zip site.zip --site-out site

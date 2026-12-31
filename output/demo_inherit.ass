@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 768
+PlayResY: 432
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,WenQuanYi Micro Hei,19,&H00FFFFFF,&H0000A0FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,41,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:02.75,Default,,0,0,0,,{\k56}工程{\k63}周报{\k43}渲染{\k99}吞吐
+Dialogue: 0,0:00:03.34,0:00:04.70,Default,,0,0,0,,{\k41}数据{\k95}对比
+Dialogue: 0,0:00:07.51,0:00:08.99,Default,,0,0,0,,{\k49}关键{\k99}指标
+Dialogue: 0,0:00:11.01,0:00:15.02,Default,,0,0,0,,{\k54}并行{\k44}渲染{\k43}把吞{\k39}吐推{\k39}到元{\k42}宝实{\k37}验室{\k103}新高
+Dialogue: 0,0:00:15.34,0:00:18.38,Default,,0,0,0,,{\k48}改一{\k39}个分{\k40}镜只{\k40}重渲{\k34}一个{\k102}镜头
+Dialogue: 0,0:00:18.71,0:00:21.63,Default,,0,0,0,,{\k46}下一{\k41}阶段{\k38}接入{\k38}词级{\k33}字幕{\k97}对齐
+Dialogue: 0,0:00:21.94,0:00:23.39,Default,,0,0,0,,{\k50}要点{\k96}回顾

@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 768
+PlayResY: 432
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,WenQuanYi Micro Hei,19,&H00FFFFFF,&H0000A0FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,41,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:02.56,Default,,0,0,0,,{\k51}用三{\k36}句话{\k49}讲清{\k106}缓存
+Dialogue: 0,0:00:03.34,0:00:06.24,Default,,0,0,0,,{\k54}缓存{\k45}命中{\k31}的帧{\k36}不用{\k123}重新画
+Dialogue: 0,0:00:06.57,0:00:09.61,Default,,0,0,0,,{\k48}改一{\k39}个分{\k40}镜只{\k40}重渲{\k34}一个{\k102}镜头
+Dialogue: 0,0:00:09.94,0:00:12.76,Default,,0,0,0,,{\k55}整条{\k32}片子{\k38}由一{\k38}份配{\k119}置决定
+Dialogue: 0,0:00:13.14,0:00:14.62,Default,,0,0,0,,{\k49}关键{\k99}指标
+Dialogue: 0,0:00:16.81,0:00:18.26,Default,,0,0,0,,{\k50}要点{\k96}回顾

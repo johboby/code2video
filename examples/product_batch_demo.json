@@ -1,0 +1,16 @@
+{
+  "defaults": {
+    "standard": "streaming",
+    "workers": 4
+  },
+  "jobs": [
+    {
+      "id": "code_tour",
+      "spec": "spec.json"
+    },
+    {
+      "id": "composition",
+      "spec": "composition_spec.json"
+    }
+  ]
+}

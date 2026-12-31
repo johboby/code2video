@@ -1,0 +1,90 @@
+{
+  "format": "code2video.engine-health/1",
+  "verdict": "PASS",
+  "mode": "quick",
+  "version": "1.9.8",
+  "gates": 7,
+  "passed": 7,
+  "failing": [],
+  "first_failure": null,
+  "advisories": [
+    "tech_audit 耗时 68.62s 超预算 60.0s（环境 CPU 配额波动，不阻断）",
+    "selftest 耗时 224.09s 超预算 120.0s（环境 CPU 配额波动，不阻断）",
+    "总耗时 301.14s 超预算 300.0s（不阻断）"
+  ],
+  "summary": {
+    "tech_audit": {
+      "verdict": "PASS",
+      "passed": 19,
+      "total": 19,
+      "sha": "69f835dd75fa",
+      "failing": []
+    },
+    "selftest": {
+      "verdict": "PASS",
+      "passed": 58,
+      "total": 58,
+      "failing": []
+    },
+    "architecture": {
+      "verdict": "PASS",
+      "modules": 63,
+      "static_cycles": 0,
+      "merged_cycles": 80,
+      "sha": "a155fbdd1872"
+    },
+    "contracts": {
+      "verdict": "PASS",
+      "passed": 3,
+      "cases": 3,
+      "sha": "802ceabcf8f1",
+      "findings": []
+    },
+    "baseline": {
+      "verdict": "PASS",
+      "cases": 3,
+      "drift": [],
+      "mode": "subset"
+    },
+    "api_contract": {
+      "verdict": "PASS",
+      "names": 102,
+      "breaking": 0
+    },
+    "impact": {
+      "verdict": "PASS",
+      "changed": [
+        "metadata"
+      ],
+      "affected": 11,
+      "commands": 29,
+      "sha": "62a3962b0296"
+    }
+  },
+  "elapsed": {
+    "tech_audit": 68.62,
+    "selftest": 224.09,
+    "architecture": 4.15,
+    "contracts": 0.89,
+    "baseline": 0.86,
+    "api_contract": 0.01,
+    "impact": 2.51
+  },
+  "total_elapsed_sec": 301.14,
+  "budget": {
+    "selftest": 120.0,
+    "tech_audit": 60.0,
+    "architecture": 20.0,
+    "contracts": 60.0,
+    "baseline": 90.0,
+    "api_contract": 15.0,
+    "impact": 20.0,
+    "total": 300.0
+  },
+  "cache": {
+    "hit": false,
+    "fp": "",
+    "reason": "本次真实执行 7 套门禁"
+  },
+  "health_sha256": "a00def6335185ac5d52ee3e51cf2dcdeee46799eb5b17ada19d3a492298e5a9d"
+}

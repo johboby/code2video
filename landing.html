@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video as Code · code2video v1.9.8</title>
+<style>
+:root{--ink:#16181d;--mut:#6b7280;--line:#dcdfe3;--acc:#1f4e79;--bg:#fff;--soft:#f7f8f9}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 Georgia,"Songti SC","Noto Serif CJK SC","Source Han Serif SC",serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 32px 96px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+header{border-bottom:1px solid var(--ink);padding:26px 0 18px;display:flex;
+ justify-content:space-between;align-items:baseline;gap:16px}
+.brand{font:600 14px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ letter-spacing:.14em}
+.meta{font:11px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ color:var(--mut);letter-spacing:.08em;text-align:right}
+.hero{padding:76px 0 56px;border-bottom:1px solid var(--line)}
+.kicker{font:11px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ letter-spacing:.18em;color:var(--acc);margin:0 0 26px}
+h1{font:400 clamp(38px,6.2vw,64px)/1.12 Georgia,"Songti SC",serif;
+ margin:0 0 18px;letter-spacing:-.015em}
+.sub{font:15px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ color:var(--mut);letter-spacing:.04em;margin:0 0 34px}
+.abstract{max-width:720px;font-size:17px;line-height:1.95;margin:0}
+.abstract em{font-style:normal;border-bottom:1px solid var(--line)}
+section{padding:60px 0 8px;scroll-margin-top:24px}
+h2{font:400 13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ letter-spacing:.16em;color:var(--acc);border-top:1px solid var(--line);
+ padding-top:16px;margin:0 0 30px;display:flex;gap:18px}
+h2 .n{color:var(--ink)}
+h3{font:600 15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ margin:34px 0 8px;letter-spacing:.02em}
+p{margin:0 0 16px;max-width:760px}
+.lead{font-size:17px;line-height:1.9}
+table{width:100%;border-collapse:collapse;margin:8px 0 28px;
+ font:12.5px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+caption{caption-side:top;text-align:left;color:var(--mut);font-size:11px;
+ letter-spacing:.1em;padding-bottom:10px}
+th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);
+ vertical-align:top}
+th{font-weight:600;color:var(--mut);letter-spacing:.06em;border-bottom:1px solid var(--ink)}
+td.num{text-align:right;padding-right:18px;white-space:nowrap}
+tbody tr:hover{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:0;border-top:1px solid var(--line);margin:0 0 32px}
+.cell{padding:22px 20px 22px 0;border-bottom:1px solid var(--line)}
+.cell .v{font:400 28px/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ letter-spacing:-.02em}
+.cell .k{font:11px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ color:var(--mut);letter-spacing:.08em;margin-top:8px}
+.pillar{border-top:1px solid var(--line);padding:20px 0 22px;display:grid;
+ grid-template-columns:64px 1fr;gap:12px}
+.pillar .id{font:12px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--acc)}
+.pillar .t{font:600 15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:0 0 6px}
+.pillar p{margin:0;font-size:15px;line-height:1.85;color:#33383f}
+pre{background:var(--soft);border:1px solid var(--line);padding:18px 20px;
+ overflow-x:auto;font:12.5px/1.85 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ margin:0 0 24px;color:#242830}
+pre .c{color:var(--mut)}
+.tag{display:inline-block;border:1px solid var(--line);padding:1px 7px;
+ font:10.5px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ color:var(--mut);letter-spacing:.06em}
+.ok{color:var(--acc)}
+.lim{border-top:1px solid var(--line);padding:16px 0;display:grid;
+ grid-template-columns:132px 1fr;gap:16px;font-size:15px;line-height:1.85}
+.lim .k{font:12px/1.8 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--mut)}
+ol.refs{list-style:none;padding:0;margin:0;font:12.5px/1.9 ui-monospace,
+ SFMono-Regular,Menlo,Consolas,monospace;color:#33383f}
+ol.refs li{padding:5px 0;border-bottom:1px solid var(--line)}
+ol.refs .r{display:inline-block;width:44px;color:var(--acc)}
+footer{border-top:1px solid var(--ink);margin-top:72px;padding-top:18px;
+ font:11px/1.8 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ color:var(--mut);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:680px){.wrap{padding:0 20px 64px}.hero{padding:52px 0 40px}
+ .pillar,.lim{grid-template-columns:1fr;gap:4px}.meta{font-size:10px}}
+</style></head><body><div class='wrap'>
+<header><div class="brand">CODE2VIDEO</div>
+<div class="meta">v1.9.8<br>code2video.landing/1</div></header>
+<div class="hero"><p class="kicker">00 — ABSTRACT</p>
+<h1>Video as Code</h1>
+<p class="sub">spec → IR → frames → mp4</p>
+<p class="abstract">视频是时间的确定性函数。同一输入，两次出片哈希一致。</p>
+</div>
+<section id="s1"><h2><span class="n">01</span> SYSTEM AT A GLANCE</h2>
+<div class="grid">
+<div class="cell"><div class="v">1.9.8</div><div class="k">VERSION / 单一真源</div></div>
+<div class="cell"><div class="v">150</div><div class="k">真实 CLI 命令</div></div>
+<div class="cell"><div class="v">42</div><div class="k">成片验收检查</div></div>
+<div class="cell"><div class="v">58</div><div class="k">离线自检</div></div>
+<div class="cell"><div class="v">10</div><div class="k">场景类型</div></div>
+<div class="cell"><div class="v">8</div><div class="k">编排配方</div></div>
+<div class="cell"><div class="v">5</div><div class="k">画幅</div></div>
+<div class="cell"><div class="v">12/16</div><div class="k">范式完整落地</div></div>
+<div class="cell"><div class="v">63</div><div class="k">工程模块</div></div>
+<div class="cell"><div class="v">0</div><div class="k">模块级静态环</div></div>
+<div class="cell"><div class="v">80</div><div class="k">可解释延迟环</div></div>
+<div class="cell"><div class="v">19</div><div class="k">概念能力标记</div></div>
+</div>
+<table><caption>表 1 · 依赖图与门禁结构（实时推导）</caption><thead><tr><th>量</th><th class="num">值</th><th>口径</th></tr></thead><tbody>
+<tr><td>模块级静态边</td><td class="num">112</td><td>import 期成环即崩，必须为 0 环</td></tr>
+<tr><td>函数内延迟边</td><td class="num">237</td><td>历史解耦设计，运行时可达</td></tr>
+<tr><td>合并图环</td><td class="num">80</td><td>每环均指出至少一条延迟边</td></tr>
+<tr><td>最长路径分层</td><td class="num">8</td><td>自动推导，不手写层级常量</td></tr>
+<tr><td>技术体检维度</td><td class="num">16</td><td>逐维异常隔离，报告可复算</td></tr>
+<tr><td>命令契约</td><td class="num">12</td><td>正向 0 / 负向 2 / 无裸异常栈</td></tr>
+<tr><td>黄金基线命令</td><td class="num">8</td><td>输出内容哈希，跨环境可复算</td></tr>
+<tr><td>公开 API 名字</td><td class="num">102</td><td>四类破坏性签名变更必拦</td></tr>
+</tbody></table></section>
+<section id="s2"><h2><span class="n">02</span> METHOD</h2>
+<table><caption>表 2 · 方法</caption><thead><tr><th>ID</th><th>方法</th><th>实现</th></tr></thead><tbody>
+<tr><td class="mono">M1</td><td>规范化 IR 与时间线代数</td><td>seq / par / delay / trim / overlay / repeat</td></tr>
+<tr><td class="mono">M2</td><td>内容寻址构建与增量</td><td>源码指纹 + spec 快照 + argv；meta.provenance</td></tr>
+<tr><td class="mono">M3</td><td>标准化门禁与分层验收</td><td>L0 阻断 / L1 重排 / L2 不阻断</td></tr>
+<tr><td class="mono">M4</td><td>来源谱系与可编辑出口</td><td>词级时间码反推；Remotion 导出；spec 反推；混剪</td></tr>
+</tbody></table></section>
+<section id="s3"><h2><span class="n">03</span> PARADIGM MAP · 16 范式</h2>
+<p class="lead">12 完整 / 4 子集 / 0 未落地</p>
+<table><caption>表 3 · 学术范式 → 工程映射 → 落地状态</caption><thead><tr><th>ID</th><th>范式</th><th>代表工作</th><th class="num">年</th><th>状态</th></tr></thead><tbody>
+<tr><td class="mono">P1</td><td>行为/事件式反应式动画语义</td><td>Elliott &amp; Hudak, Functional Reactive Animation (ICFP)</td><td class="num">1997</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P2</td><td>时间线组合代数</td><td>Bert et al., TAO: Temporal Algebraic Operators (MTAP)</td><td class="num">2002</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P3</td><td>文法化程序化生成</td><td>Grammar-based procedural animations (C&amp;G)</td><td class="num">2019</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P4</td><td>声明式图形语法与设计知识形式化</td><td>Vega-Lite (TVCG&#x27;17) / Draco (TVCG&#x27;18)</td><td class="num">2018</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P5</td><td>两阶段规划—合成 + 可编辑 IR</td><td>Code2Video (arXiv:2510.01174) / TheoremExplainAgent (ACL&#x27;25)</td><td class="num">2025</td><td><span class="tag">子集</span></td></tr>
+<tr><td class="mono">P6</td><td>设计知识即约束（布局求解）</td><td>Draco / Graph4GUI (CHI&#x27;24) / iPoster (CHI&#x27;26)</td><td class="num">2024</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P7</td><td>视觉叙事与信息设计的规范来源</td><td>FCC §79.1 / Ofcom / CTA-608 / EBU-TT-D / WebVTT</td><td class="num">2015</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P8</td><td>可复现构建 + 内容寻址 + 增量渲染</td><td>Reproducible Builds / Bazel 工件化构建</td><td class="num">2017</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P9</td><td>规范化 IR 作为能力交汇点</td><td>LVD 布局 DSL / A-VI Composition Tree / Vega-Lite JSON</td><td class="num">2024</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P10</td><td>SSML/prosody 显式标注 + 强制对齐回读</td><td>W3C SSML 1.1 / Montreal Forced Aligner / 词边界误差研究</td><td class="num">2017</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P11</td><td>语音质量的客观多维指标</td><td>TTS 评测研究 / 韵律解耦控制 / 可解释韵律评测</td><td class="num">2026</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P12</td><td>编辑历史为主体的版本化模型</td><td>Zodiac ( edit history abstraction ) / VEIL (SRI)</td><td class="num">2000</td><td><span class="tag">子集</span></td></tr>
+<tr><td class="mono">P13</td><td>标准化内容凭证</td><td>C2PA Technical Specification 2.2</td><td class="num">2025</td><td><span class="tag">子集</span></td></tr>
+<tr><td class="mono">P14</td><td>标准化客观门禁 + 视觉自省循环</td><td>EBU R128/R128s1 / 字幕校验阈值 / Code2Video Critic</td><td class="num">2025</td><td><span class="tag">完整</span></td></tr>
+<tr><td class="mono">P15</td><td>可编辑 IR + 提案式编辑</td><td>A-VI Composition Tree / Remotion Studio</td><td class="num">2024</td><td><span class="tag">子集</span></td></tr>
+<tr><td class="mono">P16</td><td>产品形态：模板化批量 + 提案式创作</td><td>timeslice grammar / Draco / Remotion 批量渲染</td><td class="num">2019</td><td><span class="tag">完整</span></td></tr>
+</tbody></table></section>
+<section id="s4"><h2><span class="n">04</span> VERIFICATION · 聚合门禁</h2>
+<p class="mono" style="font-size:12.5px;color:var(--mut)">PASS · 7/7 · sha=a00def633518 · 301.14 s</p>
+<table><caption>表 4 · 七套门禁</caption><thead><tr><th>门禁</th><th>结论</th><th>摘要</th><th class="num">耗时</th></tr></thead><tbody>
+<tr><td class="mono">tech_audit</td><td class="ok">PASS</td><td>passed=19, total=19, sha=69f835dd75fa</td><td class="num">68.62 s</td></tr>
+<tr><td class="mono">selftest</td><td class="ok">PASS</td><td>passed=58, total=58</td><td class="num">224.09 s</td></tr>
+<tr><td class="mono">architecture</td><td class="ok">PASS</td><td>modules=63, static_cycles=0, merged_cycles=80, sha=a155fbdd1872</td><td class="num">4.15 s</td></tr>
+<tr><td class="mono">contracts</td><td class="ok">PASS</td><td>passed=3, cases=3, sha=802ceabcf8f1</td><td class="num">0.89 s</td></tr>
+<tr><td class="mono">baseline</td><td class="ok">PASS</td><td>cases=3, mode=subset</td><td class="num">0.86 s</td></tr>
+<tr><td class="mono">api_contract</td><td class="ok">PASS</td><td>names=102, breaking=0</td><td class="num">0.01 s</td></tr>
+<tr><td class="mono">impact</td><td class="ok">PASS</td><td>affected=11, commands=29, sha=62a3962b0296</td><td class="num">2.51 s</td></tr>
+</tbody></table>
+<table><thead><tr><th>层</th><th>判据</th><th>策略</th></tr></thead><tbody><tr><td class="mono">L0</td><td>LUFS / dBTP / CPS / 越界 / 重叠 / 对比度 / 词时间码单调 / 帧哈希</td><td>阻断发布</td></tr><tr><td class="mono">L1</td><td>布局平衡 / 留白 / 动效节奏</td><td>候选重排</td></tr><tr><td class="mono">L2</td><td>事实 / 叙事</td><td>不判定</td></tr></tbody></table>
+</section>
+<section id="s5"><h2><span class="n">05</span> REPRODUCTION</h2>
+<pre><span class="c"># 安装：console script，任意 cwd 可用</span>
+pip install -e .
+code2video --version
+
+<span class="c"># 工程健康：聚合 7 套门禁，二次命中整体结论缓存</span>
+code2video --health
+code2video --health-fresh --health-out health.json --health-report HEALTH.md
+
+<span class="c"># 改代码之前：反向闭包 → 受影响命令 → 建议复跑清单</span>
+code2video --impact voice,renderer
+
+<span class="c"># 有意变更后：核对漂移、API 破坏、显式刷新基线</span>
+code2video --baseline-check
+code2video --api-check
+code2video --baseline-update --baseline-force
+
+<span class="c"># 出片与交付（需 ffmpeg；本页不触发渲染）</span>
+code2video --spec spec.json --product-build ./delivery --standard streaming
+code2video --landing-out landing.html</pre>
+<table><caption>表 6 · 历史实测</caption><thead><tr><th>场景</th><th class="num">前</th><th class="num">后</th><th>出处</th></tr></thead><tbody>
+<tr><td>总览 v1.6 → v1.7（fresh）</td><td class="num">142.48 s</td><td class="num">89.24 s</td><td class="mono">v1.6 / v1.7</td></tr>
+<tr><td>--contracts 二次</td><td class="num">32.32 s</td><td class="num">2.78 s</td><td class="mono">v1.7</td></tr>
+<tr><td>--health 二次</td><td class="num">101.4 s</td><td class="num">0.8 s</td><td class="mono">v1.7</td></tr>
+<tr><td>首次全量 → 改一处字幕增量</td><td class="num">288.43 s</td><td class="num">45.99 s</td><td class="mono">v0.6</td></tr>
+<tr><td>改封面时长致镜头平移</td><td class="num">—</td><td class="num">89.6 % 命中</td><td class="mono">v0.6</td></tr>
+</tbody></table>
+</section>
+<section id="s6"><h2><span class="n">06</span> REFERENCES</h2>
+<ol class="refs">
+<li><span class="r">[1]</span>Elliott &amp; Hudak, Functional Reactive Animation, ICFP 1997</li>
+<li><span class="r">[2]</span>Bert et al., TAO: Temporal Algebraic Operators, MTAP 2002</li>
+<li><span class="r">[3]</span>Satyanarayan et al., Vega-Lite, IEEE TVCG 2017；Moritz et al., Draco, 2018</li>
+<li><span class="r">[4]</span>Chen, Lin, Shou, Code2Video, arXiv:2510.01174, 2025</li>
+<li><span class="r">[5]</span>EBU R128 响度与真峰值；Ofcom / W3C 字幕可读性口径</li>
+<li><span class="r">[A]</span>工程内 docs/研究_代码生成视频范式.md（16 范式卡 / 25 条引用）</li>
+<li><span class="r">[B]</span>工程内 docs/范式落地对照.md、PRODUCT.md、README.md</li>
+<li><span class="r">[C]</span>工程内 health.json / HEALTH.md（v1.7 全绿总览实测）</li>
+</ol></section>
+<footer>
+<span>CODE2VIDEO / v1.9.8 · code2video.landing/1</span>
+<span>PAGE SHA256 21c17c6c97013f6a</span>
+</footer></div></body></html>

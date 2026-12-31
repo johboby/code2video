@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,WenQuanYi Micro Hei,32,&H00FFFFFF,&H0000A0FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,68,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:02.99,Default,,0,0,0,,{\k53}人工{\k41}智能{\k59}趋势{\k44}重心{\k88}变了
+Dialogue: 0,0:00:03.14,0:00:06.44,Default,,0,0,0,,{\k45}模型{\k35}竞赛{\k57}过去了{\k35}重心{\k34}是能{\k38}把活{\k85}干完
+Dialogue: 0,0:00:06.54,0:00:10.57,Default,,0,0,0,,{\k118}看成本{\k40}十八{\k56}个月{\k31}降了{\k40}二百{\k117}八十倍
+Dialogue: 0,0:00:10.74,0:00:14.96,Default,,0,0,0,,{\k49}智能{\k39}体快{\k78}速铺开{\k41}采纳{\k40}率两{\k47}年翻{\k30}了一{\k99}倍多
+Dialogue: 0,0:00:15.34,0:00:19.25,Default,,0,0,0,,{\k63}预计{\k42}活跃{\k40}智能{\k43}体从{\k46}两百{\k37}万到{\k119}五百万
+Dialogue: 0,0:00:19.54,0:00:23.02,Default,,0,0,0,,{\k47}从会{\k40}聊天{\k37}到能{\k50}干事{\k29}这是{\k34}最实{\k24}质的{\k88}变化
+Dialogue: 0,0:00:23.14,0:00:27.38,Default,,0,0,0,,{\k42}协议{\k90}定型{\k73}管工具{\k35}上下{\k38}文工{\k44}程成{\k102}了标准
+Dialogue: 0,0:00:27.54,0:00:31.19,Default,,0,0,0,,{\k53}竞争{\k69}焦点{\k44}从堆{\k43}卡转{\k38}向系{\k118}统效率
+Dialogue: 0,0:00:31.34,0:00:35.19,Default,,0,0,0,,{\k89}产业侧{\k42}核心{\k39}规模{\k40}超过{\k42}一点{\k38}二万{\k96}亿元
+Dialogue: 0,0:00:35.54,0:00:39.30,Default,,0,0,0,,{\k42}但部{\k38}署率{\k72}上去了{\k37}交付{\k38}深度{\k45}还没{\k103}跟上
+Dialogue: 0,0:00:39.94,0:00:43.64,Default,,0,0,0,,{\k50}只有{\k64}百分之{\k86}三点一{\k29}到了{\k41}优化{\k99}阶段
+Dialogue: 0,0:00:44.34,0:00:47.97,Default,,0,0,0,,{\k49}五条{\k61}趋势{\k33}一个{\k84}关键词{\k37}就是{\k100}兑现

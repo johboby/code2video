@@ -1,0 +1,1053 @@
+{
+  "output": "/data/workspace/code2video/output/ai_trends_2026.mp4",
+  "size_bytes": 3177639,
+  "resolution": "1280x720",
+  "aspect_label": "",
+  "caption_reserve": 0.095,
+  "typo_unit": 720,
+  "fps": 30,
+  "total_frames": 1470,
+  "duration_sec": 49.0,
+  "theme": "ocean",
+  "theme_tokens": {
+    "format": "code2video.theme-tokens/1",
+    "name": "ocean",
+    "base": "midnight",
+    "colors": {
+      "bg": "#0b1f2a",
+      "panel": "#122b38",
+      "panel2": "#1a3a49",
+      "fg": "#e8f4f8",
+      "dim": "#8fa9b8",
+      "accent": "#4fd1c5",
+      "accent2": "#f6ad55",
+      "keyword": "#b39ddb",
+      "string": "#9ae6b4",
+      "number": "#f6ad55",
+      "comment": "#5f7c8b",
+      "func": "#63b3ed",
+      "builtin": "#f687b3",
+      "operator": "#cbd5e0",
+      "border": "#294c5c",
+      "good": "#68d391"
+    }
+  },
+  "scenes": [
+    {
+      "id": "cover",
+      "type": "title",
+      "start_frame": 0,
+      "end_frame": 90,
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "transition_in": "none",
+      "transition_frames": 0,
+      "caption": "人工智能技术趋势 2026：从模型竞赛到智能体规模化",
+      "speaker": ""
+    },
+    {
+      "id": "thesis",
+      "type": "text",
+      "start_frame": 90,
+      "end_frame": 192,
+      "start_sec": 3.0,
+      "end_sec": 6.4,
+      "transition_in": "zoom",
+      "transition_frames": 13,
+      "caption": "重心从模型能力竞赛，转向智能体规模化与 ROI 兑现",
+      "speaker": ""
+    },
+    {
+      "id": "cost",
+      "type": "metric",
+      "start_frame": 192,
+      "end_frame": 318,
+      "start_sec": 6.4,
+      "end_sec": 10.6,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "趋势一：能力跃迁与成本坍塌，同等能力调用成本 18 个月降 280 倍",
+      "speaker": ""
+    },
+    {
+      "id": "agent_adoption",
+      "type": "chart",
+      "start_frame": 318,
+      "end_frame": 456,
+      "start_sec": 10.6,
+      "end_sec": 15.2,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "趋势二：中国企业智能体采纳率从 17.3% 升至 40.3%",
+      "speaker": ""
+    },
+    {
+      "id": "agent_scale",
+      "type": "metric",
+      "start_frame": 456,
+      "end_frame": 582,
+      "start_sec": 15.2,
+      "end_sec": 19.4,
+      "transition_in": "slide_left",
+      "transition_frames": 13,
+      "caption": "IDC：企业活跃智能体从近 200 万增至约 500 万",
+      "speaker": ""
+    },
+    {
+      "id": "agent_image",
+      "type": "image",
+      "start_frame": 582,
+      "end_frame": 690,
+      "start_sec": 19.4,
+      "end_sec": 23.0,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "从「会聊天」到「能干事」：智能体进入真实工作流",
+      "speaker": ""
+    },
+    {
+      "id": "protocols",
+      "type": "flow",
+      "start_frame": 690,
+      "end_frame": 822,
+      "start_sec": 23.0,
+      "end_sec": 27.4,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "趋势三：MCP + A2A 双层标准，上下文工程与轨迹级监控",
+      "speaker": ""
+    },
+    {
+      "id": "compute_image",
+      "type": "image",
+      "start_frame": 822,
+      "end_frame": 936,
+      "start_sec": 27.4,
+      "end_sec": 31.2,
+      "transition_in": "zoom",
+      "transition_frames": 13,
+      "caption": "趋势四：物理 AI 与算力底座，竞争从堆卡转向系统效率",
+      "speaker": ""
+    },
+    {
+      "id": "industry",
+      "type": "metric",
+      "start_frame": 936,
+      "end_frame": 1062,
+      "start_sec": 31.2,
+      "end_sec": 35.4,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "趋势五：中国 AI 核心产业规模超 1.2 万亿元，2026 增速 30%+",
+      "speaker": ""
+    },
+    {
+      "id": "paradigm",
+      "type": "compare",
+      "start_frame": 1062,
+      "end_frame": 1194,
+      "start_sec": 35.4,
+      "end_sec": 39.8,
+      "transition_in": "wipe",
+      "transition_frames": 13,
+      "caption": "从 Demo 到生产：部署率上升，但交付深度没跟上",
+      "speaker": ""
+    },
+    {
+      "id": "maturity",
+      "type": "chart",
+      "start_frame": 1194,
+      "end_frame": 1326,
+      "start_sec": 39.8,
+      "end_sec": 44.2,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "现实校验：仅 3.1% 组织达到优化阶段，61.3% 仍在早期",
+      "speaker": ""
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "start_frame": 1326,
+      "end_frame": 1470,
+      "start_sec": 44.2,
+      "end_sec": 49.0,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "五条趋势，一个关键词：兑现",
+      "speaker": ""
+    }
+  ],
+  "scene_type_count": {
+    "chart": 2,
+    "compare": 1,
+    "flow": 1,
+    "image": 2,
+    "metric": 3,
+    "recap": 1,
+    "text": 1,
+    "title": 1
+  },
+  "transitions_used": [
+    "dissolve",
+    "fade",
+    "slide_left",
+    "wipe",
+    "zoom"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/ai_trends_2026.wav",
+    "duration_sec": 49.35,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.82,
+    "md5_pcm16": "3d55e8a2266f4f81de714752cf5378c2",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 132.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "cover",
+        "text": "人工智能趋势，重心变了。",
+        "start_sec": 0.14,
+        "end_sec": 2.991,
+        "duration": 2.851,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "thesis",
+        "text": "模型竞赛过去了，重心是能把活干完。",
+        "start_sec": 3.14,
+        "end_sec": 6.441,
+        "duration": 3.301,
+        "rate_used": 1.198,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "cost",
+        "text": "看成本。十八个月，降了二百八十倍。",
+        "start_sec": 6.541,
+        "end_sec": 10.566,
+        "duration": 4.025,
+        "rate_used": 1.014,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "agent_adoption",
+        "text": "智能体快速铺开，采纳率两年翻了一倍多。",
+        "start_sec": 10.74,
+        "end_sec": 14.96,
+        "duration": 4.22,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "agent_scale",
+        "text": "IDC 预计，活跃智能体从两百万到五百万。",
+        "start_sec": 15.34,
+        "end_sec": 19.251,
+        "duration": 3.911,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "agent_image",
+        "text": "从会聊天到能干事，这是最实质的变化。",
+        "start_sec": 19.54,
+        "end_sec": 23.023,
+        "duration": 3.483,
+        "rate_used": 1.154,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "protocols",
+        "text": "协议定型：MCP 管工具，上下文工程成了标准。",
+        "start_sec": 23.14,
+        "end_sec": 27.375,
+        "duration": 4.235,
+        "rate_used": 1.153,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "compute_image",
+        "text": "竞争焦点，从堆卡转向系统效率。",
+        "start_sec": 27.54,
+        "end_sec": 31.191,
+        "duration": 3.651,
+        "rate_used": 1.022,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "industry",
+        "text": "产业侧，核心规模超过一点二万亿元。",
+        "start_sec": 31.34,
+        "end_sec": 35.192,
+        "duration": 3.852,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "paradigm",
+        "text": "但部署率上去了，交付深度还没跟上。",
+        "start_sec": 35.54,
+        "end_sec": 39.302,
+        "duration": 3.762,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "maturity",
+        "text": "只有百分之三点一，到了优化阶段。",
+        "start_sec": 39.94,
+        "end_sec": 43.641,
+        "duration": 3.701,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "recap",
+        "text": "五条趋势，一个关键词，就是兑现。",
+        "start_sec": 44.34,
+        "end_sec": 47.971,
+        "duration": 3.631,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      }
+    ],
+    "voice_roles": {},
+    "speakers_used": [],
+    "speech_sec": 44.62,
+    "speech_coverage_pct": 91.1,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.82,
+    "music_lufs_before_duck": -18.78,
+    "voice_lufs": -14.48,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -5.06,
+    "prosody": {
+      "syllables": 173,
+      "segments": 12,
+      "f0_scale_std": 0.0637,
+      "f0_scale_range": 0.2859,
+      "duration_cv": 0.1715,
+      "pause_count": 27,
+      "pauses_per_segment": 2.25
+    },
+    "word_timings": [
+      {
+        "scene_id": "cover",
+        "speaker": "",
+        "text": "人工智能趋势，重心变了。",
+        "spoken_text": "人工智能趋势，重心变了。",
+        "start_sec": 0.14,
+        "end_sec": 2.991,
+        "syllables": 10,
+        "planned_samples": 125744,
+        "actual_samples": 125744,
+        "words": [
+          {
+            "text": "人工",
+            "start_sec": 0.14,
+            "end_sec": 0.673,
+            "syl_count": 2
+          },
+          {
+            "text": "智能",
+            "start_sec": 0.673,
+            "end_sec": 1.08,
+            "syl_count": 2
+          },
+          {
+            "text": "趋势",
+            "start_sec": 1.08,
+            "end_sec": 1.667,
+            "syl_count": 2
+          },
+          {
+            "text": "重心",
+            "start_sec": 1.667,
+            "end_sec": 2.109,
+            "syl_count": 2
+          },
+          {
+            "text": "变了",
+            "start_sec": 2.109,
+            "end_sec": 2.991,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "thesis",
+        "speaker": "",
+        "text": "模型竞赛过去了，重心是能把活干完。",
+        "spoken_text": "模型竞赛过去了，重心是能把活干完。",
+        "start_sec": 3.14,
+        "end_sec": 6.441,
+        "syllables": 15,
+        "planned_samples": 145569,
+        "actual_samples": 145569,
+        "words": [
+          {
+            "text": "模型",
+            "start_sec": 3.14,
+            "end_sec": 3.586,
+            "syl_count": 2
+          },
+          {
+            "text": "竞赛",
+            "start_sec": 3.586,
+            "end_sec": 3.939,
+            "syl_count": 2
+          },
+          {
+            "text": "过去了",
+            "start_sec": 3.939,
+            "end_sec": 4.513,
+            "syl_count": 3
+          },
+          {
+            "text": "重心",
+            "start_sec": 4.513,
+            "end_sec": 4.867,
+            "syl_count": 2
+          },
+          {
+            "text": "是能",
+            "start_sec": 4.867,
+            "end_sec": 5.211,
+            "syl_count": 2
+          },
+          {
+            "text": "把活",
+            "start_sec": 5.211,
+            "end_sec": 5.593,
+            "syl_count": 2
+          },
+          {
+            "text": "干完",
+            "start_sec": 5.593,
+            "end_sec": 6.441,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "cost",
+        "speaker": "",
+        "text": "看成本。十八个月，降了二百八十倍。",
+        "spoken_text": "看成本。十八个月，降了二百八十倍。",
+        "start_sec": 6.541,
+        "end_sec": 10.566,
+        "syllables": 14,
+        "planned_samples": 177494,
+        "actual_samples": 177494,
+        "words": [
+          {
+            "text": "看成本",
+            "start_sec": 6.541,
+            "end_sec": 7.726,
+            "syl_count": 3
+          },
+          {
+            "text": "十八",
+            "start_sec": 7.726,
+            "end_sec": 8.13,
+            "syl_count": 2
+          },
+          {
+            "text": "个月",
+            "start_sec": 8.13,
+            "end_sec": 8.69,
+            "syl_count": 2
+          },
+          {
+            "text": "降了",
+            "start_sec": 8.69,
+            "end_sec": 8.998,
+            "syl_count": 2
+          },
+          {
+            "text": "二百",
+            "start_sec": 8.998,
+            "end_sec": 9.395,
+            "syl_count": 2
+          },
+          {
+            "text": "八十倍",
+            "start_sec": 9.395,
+            "end_sec": 10.566,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "agent_adoption",
+        "speaker": "",
+        "text": "智能体快速铺开，采纳率两年翻了一倍多。",
+        "spoken_text": "智能体快速铺开，采纳率两年翻了一倍多。",
+        "start_sec": 10.74,
+        "end_sec": 14.96,
+        "syllables": 17,
+        "planned_samples": 186110,
+        "actual_samples": 186110,
+        "words": [
+          {
+            "text": "智能",
+            "start_sec": 10.74,
+            "end_sec": 11.228,
+            "syl_count": 2
+          },
+          {
+            "text": "体快",
+            "start_sec": 11.228,
+            "end_sec": 11.62,
+            "syl_count": 2
+          },
+          {
+            "text": "速铺开",
+            "start_sec": 11.62,
+            "end_sec": 12.4,
+            "syl_count": 3
+          },
+          {
+            "text": "采纳",
+            "start_sec": 12.4,
+            "end_sec": 12.811,
+            "syl_count": 2
+          },
+          {
+            "text": "率两",
+            "start_sec": 12.811,
+            "end_sec": 13.213,
+            "syl_count": 2
+          },
+          {
+            "text": "年翻",
+            "start_sec": 13.213,
+            "end_sec": 13.678,
+            "syl_count": 2
+          },
+          {
+            "text": "了一",
+            "start_sec": 13.678,
+            "end_sec": 13.975,
+            "syl_count": 2
+          },
+          {
+            "text": "倍多",
+            "start_sec": 13.975,
+            "end_sec": 14.96,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "agent_scale",
+        "speaker": "",
+        "text": "IDC 预计，活跃智能体从两百万到五百万。",
+        "spoken_text": "IDC预计，活跃智能体从两百万到五百万。",
+        "start_sec": 15.34,
+        "end_sec": 19.251,
+        "syllables": 15,
+        "planned_samples": 172456,
+        "actual_samples": 172456,
+        "words": [
+          {
+            "text": "预计",
+            "start_sec": 15.34,
+            "end_sec": 15.974,
+            "syl_count": 2
+          },
+          {
+            "text": "活跃",
+            "start_sec": 15.974,
+            "end_sec": 16.396,
+            "syl_count": 2
+          },
+          {
+            "text": "智能",
+            "start_sec": 16.396,
+            "end_sec": 16.8,
+            "syl_count": 2
+          },
+          {
+            "text": "体从",
+            "start_sec": 16.8,
+            "end_sec": 17.228,
+            "syl_count": 2
+          },
+          {
+            "text": "两百",
+            "start_sec": 17.228,
+            "end_sec": 17.687,
+            "syl_count": 2
+          },
+          {
+            "text": "万到",
+            "start_sec": 17.687,
+            "end_sec": 18.059,
+            "syl_count": 2
+          },
+          {
+            "text": "五百万",
+            "start_sec": 18.059,
+            "end_sec": 19.251,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "agent_image",
+        "speaker": "",
+        "text": "从会聊天到能干事，这是最实质的变化。",
+        "spoken_text": "从会聊天到能干事，这是最实质的变化。",
+        "start_sec": 19.54,
+        "end_sec": 23.023,
+        "syllables": 16,
+        "planned_samples": 153610,
+        "actual_samples": 153610,
+        "words": [
+          {
+            "text": "从会",
+            "start_sec": 19.54,
+            "end_sec": 20.008,
+            "syl_count": 2
+          },
+          {
+            "text": "聊天",
+            "start_sec": 20.008,
+            "end_sec": 20.408,
+            "syl_count": 2
+          },
+          {
+            "text": "到能",
+            "start_sec": 20.408,
+            "end_sec": 20.775,
+            "syl_count": 2
+          },
+          {
+            "text": "干事",
+            "start_sec": 20.775,
+            "end_sec": 21.279,
+            "syl_count": 2
+          },
+          {
+            "text": "这是",
+            "start_sec": 21.279,
+            "end_sec": 21.566,
+            "syl_count": 2
+          },
+          {
+            "text": "最实",
+            "start_sec": 21.566,
+            "end_sec": 21.906,
+            "syl_count": 2
+          },
+          {
+            "text": "质的",
+            "start_sec": 21.906,
+            "end_sec": 22.148,
+            "syl_count": 2
+          },
+          {
+            "text": "变化",
+            "start_sec": 22.148,
+            "end_sec": 23.023,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "protocols",
+        "speaker": "",
+        "text": "协议定型：MCP 管工具，上下文工程成了标准。",
+        "spoken_text": "协议定型：MCP管工具，上下文工程成了标准。",
+        "start_sec": 23.14,
+        "end_sec": 27.375,
+        "syllables": 16,
+        "planned_samples": 186763,
+        "actual_samples": 186763,
+        "words": [
+          {
+            "text": "协议",
+            "start_sec": 23.14,
+            "end_sec": 23.556,
+            "syl_count": 2
+          },
+          {
+            "text": "定型",
+            "start_sec": 23.556,
+            "end_sec": 24.453,
+            "syl_count": 2
+          },
+          {
+            "text": "管工具",
+            "start_sec": 24.453,
+            "end_sec": 25.185,
+            "syl_count": 3
+          },
+          {
+            "text": "上下",
+            "start_sec": 25.185,
+            "end_sec": 25.539,
+            "syl_count": 2
+          },
+          {
+            "text": "文工",
+            "start_sec": 25.539,
+            "end_sec": 25.918,
+            "syl_count": 2
+          },
+          {
+            "text": "程成",
+            "start_sec": 25.918,
+            "end_sec": 26.36,
+            "syl_count": 2
+          },
+          {
+            "text": "了标准",
+            "start_sec": 26.36,
+            "end_sec": 27.375,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "compute_image",
+        "speaker": "",
+        "text": "竞争焦点，从堆卡转向系统效率。",
+        "spoken_text": "竞争焦点，从堆卡转向系统效率。",
+        "start_sec": 27.54,
+        "end_sec": 31.191,
+        "syllables": 13,
+        "planned_samples": 161007,
+        "actual_samples": 161007,
+        "words": [
+          {
+            "text": "竞争",
+            "start_sec": 27.54,
+            "end_sec": 28.066,
+            "syl_count": 2
+          },
+          {
+            "text": "焦点",
+            "start_sec": 28.066,
+            "end_sec": 28.757,
+            "syl_count": 2
+          },
+          {
+            "text": "从堆",
+            "start_sec": 28.757,
+            "end_sec": 29.198,
+            "syl_count": 2
+          },
+          {
+            "text": "卡转",
+            "start_sec": 29.198,
+            "end_sec": 29.631,
+            "syl_count": 2
+          },
+          {
+            "text": "向系",
+            "start_sec": 29.631,
+            "end_sec": 30.015,
+            "syl_count": 2
+          },
+          {
+            "text": "统效率",
+            "start_sec": 30.015,
+            "end_sec": 31.191,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "industry",
+        "speaker": "",
+        "text": "产业侧，核心规模超过一点二万亿元。",
+        "spoken_text": "产业侧，核心规模超过一点二万亿元。",
+        "start_sec": 31.34,
+        "end_sec": 35.192,
+        "syllables": 15,
+        "planned_samples": 169863,
+        "actual_samples": 169863,
+        "words": [
+          {
+            "text": "产业侧",
+            "start_sec": 31.34,
+            "end_sec": 32.225,
+            "syl_count": 3
+          },
+          {
+            "text": "核心",
+            "start_sec": 32.225,
+            "end_sec": 32.65,
+            "syl_count": 2
+          },
+          {
+            "text": "规模",
+            "start_sec": 32.65,
+            "end_sec": 33.038,
+            "syl_count": 2
+          },
+          {
+            "text": "超过",
+            "start_sec": 33.038,
+            "end_sec": 33.433,
+            "syl_count": 2
+          },
+          {
+            "text": "一点",
+            "start_sec": 33.433,
+            "end_sec": 33.853,
+            "syl_count": 2
+          },
+          {
+            "text": "二万",
+            "start_sec": 33.853,
+            "end_sec": 34.228,
+            "syl_count": 2
+          },
+          {
+            "text": "亿元",
+            "start_sec": 34.228,
+            "end_sec": 35.192,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "paradigm",
+        "speaker": "",
+        "text": "但部署率上去了，交付深度还没跟上。",
+        "spoken_text": "但部署率上去了，交付深度还没跟上。",
+        "start_sec": 35.54,
+        "end_sec": 39.302,
+        "syllables": 15,
+        "planned_samples": 165915,
+        "actual_samples": 165915,
+        "words": [
+          {
+            "text": "但部",
+            "start_sec": 35.54,
+            "end_sec": 35.96,
+            "syl_count": 2
+          },
+          {
+            "text": "署率",
+            "start_sec": 35.96,
+            "end_sec": 36.339,
+            "syl_count": 2
+          },
+          {
+            "text": "上去了",
+            "start_sec": 36.339,
+            "end_sec": 37.063,
+            "syl_count": 3
+          },
+          {
+            "text": "交付",
+            "start_sec": 37.063,
+            "end_sec": 37.437,
+            "syl_count": 2
+          },
+          {
+            "text": "深度",
+            "start_sec": 37.437,
+            "end_sec": 37.82,
+            "syl_count": 2
+          },
+          {
+            "text": "还没",
+            "start_sec": 37.82,
+            "end_sec": 38.275,
+            "syl_count": 2
+          },
+          {
+            "text": "跟上",
+            "start_sec": 38.275,
+            "end_sec": 39.302,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "maturity",
+        "speaker": "",
+        "text": "只有百分之三点一，到了优化阶段。",
+        "spoken_text": "只有百分之三点一，到了优化阶段。",
+        "start_sec": 39.94,
+        "end_sec": 43.641,
+        "syllables": 14,
+        "planned_samples": 163205,
+        "actual_samples": 163205,
+        "words": [
+          {
+            "text": "只有",
+            "start_sec": 39.94,
+            "end_sec": 40.442,
+            "syl_count": 2
+          },
+          {
+            "text": "百分之",
+            "start_sec": 40.442,
+            "end_sec": 41.081,
+            "syl_count": 3
+          },
+          {
+            "text": "三点一",
+            "start_sec": 41.081,
+            "end_sec": 41.946,
+            "syl_count": 3
+          },
+          {
+            "text": "到了",
+            "start_sec": 41.946,
+            "end_sec": 42.236,
+            "syl_count": 2
+          },
+          {
+            "text": "优化",
+            "start_sec": 42.236,
+            "end_sec": 42.65,
+            "syl_count": 2
+          },
+          {
+            "text": "阶段",
+            "start_sec": 42.65,
+            "end_sec": 43.641,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "recap",
+        "speaker": "",
+        "text": "五条趋势，一个关键词，就是兑现。",
+        "spoken_text": "五条趋势，一个关键词，就是兑现。",
+        "start_sec": 44.34,
+        "end_sec": 47.971,
+        "syllables": 13,
+        "planned_samples": 160143,
+        "actual_samples": 160143,
+        "words": [
+          {
+            "text": "五条",
+            "start_sec": 44.34,
+            "end_sec": 44.827,
+            "syl_count": 2
+          },
+          {
+            "text": "趋势",
+            "start_sec": 44.827,
+            "end_sec": 45.432,
+            "syl_count": 2
+          },
+          {
+            "text": "一个",
+            "start_sec": 45.432,
+            "end_sec": 45.765,
+            "syl_count": 2
+          },
+          {
+            "text": "关键词",
+            "start_sec": 45.765,
+            "end_sec": 46.6,
+            "syl_count": 3
+          },
+          {
+            "text": "就是",
+            "start_sec": 46.6,
+            "end_sec": 46.972,
+            "syl_count": 2
+          },
+          {
+            "text": "兑现",
+            "start_sec": 46.972,
+            "end_sec": 47.971,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 12,
+      "syllables": 173,
+      "words": 80,
+      "exact_sample_match": 12,
+      "monotonic": true,
+      "word_sec": 44.62
+    },
+    "sample_rate": 44100,
+    "duration_sec": 49.35,
+    "warning": []
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/ai_trends_2026.srt",
+    "cues": 12
+  },
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/ai_trends_2026_words.json",
+      "words": 80
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/ai_trends_2026.ass",
+      "cues": 12,
+      "words": 80,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 12,
+      "syllables": 173,
+      "words": 80,
+      "exact_sample_match": 12,
+      "monotonic": true,
+      "word_sec": 44.62
+    },
+    "karaoke_burned": false
+  },
+  "bpm": 104.0,
+  "render_sec": 16.57,
+  "render_fps": 88.7,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": "/tmp/c2v_ai_cache",
+  "cache_hits": 1470,
+  "static_frame_reuse": 727,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "3d55e8a2266f4f81de714752cf5378c2",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {}
+}

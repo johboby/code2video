@@ -1,0 +1,272 @@
+{
+  "file": "/data/workspace/成品_代码讲解视频/video.mp4",
+  "verdict": "PASS",
+  "passed": 42,
+  "total": 42,
+  "duration_sec": 34.48,
+  "checks": [
+    {
+      "check": "视频编码 H.264",
+      "pass": true,
+      "detail": "h264"
+    },
+    {
+      "check": "分辨率一致",
+      "pass": true,
+      "detail": "1280x720 vs 1280x720"
+    },
+    {
+      "check": "帧数一致",
+      "pass": true,
+      "detail": "1034 vs 1034"
+    },
+    {
+      "check": "帧率一致",
+      "pass": true,
+      "detail": "30/1 vs 30/1"
+    },
+    {
+      "check": "时长一致",
+      "pass": true,
+      "detail": "34.482s vs 34.47s"
+    },
+    {
+      "check": "音轨存在",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "check": "音频编码 AAC",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "check": "采样率 44100",
+      "pass": true,
+      "detail": "44100"
+    },
+    {
+      "check": "整合响度达标",
+      "pass": true,
+      "detail": "-16.00 LUFS (目标 -16.0)"
+    },
+    {
+      "check": "真峰值不削波",
+      "pass": true,
+      "detail": "-1.81 dBTP"
+    },
+    {
+      "check": "旁白段数覆盖全片",
+      "pass": true,
+      "detail": "10 段 / 10 镜头"
+    },
+    {
+      "check": "语音覆盖率 >= 60%",
+      "pass": true,
+      "detail": "88.6%"
+    },
+    {
+      "check": "无旁白裁切",
+      "pass": true,
+      "detail": "0 段被裁切"
+    },
+    {
+      "check": "旁白与镜头时间码对齐",
+      "pass": true,
+      "detail": "全部落位"
+    },
+    {
+      "check": "音轨中存在可闻语音",
+      "pass": true,
+      "detail": "段内最小 RMS 0.1625"
+    },
+    {
+      "check": "旁白与字幕无内容错配",
+      "pass": true,
+      "detail": "最低覆盖 0.20（cover）/ 最少共享汉字 2"
+    },
+    {
+      "check": "韵律起伏与停顿达标",
+      "pass": true,
+      "detail": "F0σ=0.0705 时长CV=0.1629 停顿/段=2.1"
+    },
+    {
+      "check": "字幕条数一致",
+      "pass": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "字幕覆盖到末镜头",
+      "pass": true,
+      "detail": "末条 34.47s / 全片 34.48s"
+    },
+    {
+      "check": "画面确定性",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "check": "音频确定性",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "check": "布局自检通过",
+      "pass": true,
+      "detail": "布局自检通过：分镜、数据与字幕均无越界风险"
+    },
+    {
+      "check": "角色音色区分与引用有效",
+      "pass": true,
+      "detail": "未启用多说话人"
+    },
+    {
+      "check": "画幅安全区与字幕折行",
+      "pass": true,
+      "detail": "1280x720 reserve=0.095 超限=[] 偶数=True"
+    },
+    {
+      "check": "词级时间码与音频一致",
+      "pass": true,
+      "detail": "51 词 / 逐样本精确 10/10 段 / 单调 True / 覆盖 30.55s vs 30.55s / 最小RMS 0.1436 / ASS=True JSON=True"
+    },
+    {
+      "check": "可编辑工程导出完整",
+      "pass": true,
+      "detail": "10 镜头 / 1034 帧 / 21 文件 / "
+    },
+    {
+      "check": "成片可反推为可编辑需求",
+      "pass": true,
+      "detail": "10 镜头 / 1034 帧 / 字幕=True 旁白=True / brief 10 镜头"
+    },
+    {
+      "check": "版本对比与设计令牌",
+      "pass": true,
+      "detail": "自比=IDENTICAL / 改一处=91.2% 缓存命中 / 音频=False 字幕=True / 主题对比度=OK"
+    },
+    {
+      "check": "语音来源与时间码口径一致",
+      "pass": true,
+      "detail": "后端=local-prosody / 真人级=False / 声明要求=False / 词级口径=None"
+    },
+    {
+      "check": "Edge 神经音色声明有效",
+      "pass": true,
+      "detail": "引擎=formant / 音色=prosody-synth / 风格=默认 / 合法音色名=False"
+    },
+    {
+      "check": "Edge 词边界文本与朗读一致",
+      "pass": true,
+      "detail": "0/0 段有边界文本 / 最低覆盖 1.00（-） / 未启用词边界"
+    },
+    {
+      "check": "神经后端多说话人音色区分",
+      "pass": true,
+      "detail": "不适用（非 Edge 神经音色或未启用多说话人）"
+    },
+    {
+      "check": "音源声学特征与声明一致",
+      "pass": true,
+      "detail": "声明真人级=False / 声学判定=formant-like / 内容特定增益 0.192（阈值 0.09） / 抽查 5 段（未声明，仅记录）"
+    },
+    {
+      "check": "多角色声学音色确有区分",
+      "pass": true,
+      "detail": "未启用多说话人"
+    },
+    {
+      "check": "反推画面数据无损",
+      "pass": true,
+      "detail": "快照 10 镜头 / 还原 10 / 不一致 [] / lossless=True / sha=697b1f756a96"
+    },
+    {
+      "check": "剪辑来源可追溯",
+      "pass": true,
+      "detail": "非剪辑成片，不适用"
+    },
+    {
+      "check": "来源谱系完整",
+      "pass": true,
+      "detail": "非剪辑成片或历史片，不适用"
+    },
+    {
+      "check": "产品交付契约自洽",
+      "pass": true,
+      "detail": "IR 10 元素 / 1034 帧 / 往返 OK / 约束 PASS / 范式 16/16 / sha=7a8440058026"
+    },
+    {
+      "check": "标准门禁口径可判定",
+      "pass": true,
+      "detail": "streaming / L0 PASS 12/12 / L1 74.3 / L2 不自动判定 / 字幕口径 cjk"
+    },
+    {
+      "check": "交付媒体与成品包齐全",
+      "pass": true,
+      "detail": "contact.png、audio.png / 包 成品_代码讲解视频.zip / 13 文件 / 成片=True 预览=True"
+    },
+    {
+      "check": "审片台离线自洽",
+      "pass": true,
+      "detail": "自包含 / 62 个跳转点 / 10 条字幕 / 19699 字节"
+    },
+    {
+      "check": "无渲染告警",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "audio_forensics": {
+    "method": "content-specific-log-band-envelope-gain-vs-local-formant-resynthesis",
+    "gain_threshold": 0.09,
+    "match_min": 0.64,
+    "segments_checked": 5,
+    "mean_gain": 0.1923,
+    "best_own_match": 0.7323,
+    "verdict": "formant-like",
+    "scores": [
+      {
+        "scene_id": "cover",
+        "text": "代码，也能拍出视频。",
+        "own_match": 0.6493,
+        "cross_match": 0.5026,
+        "gain": 0.1467
+      },
+      {
+        "scene_id": "walk",
+        "text": "先看这段实现。逐行聚焦，重点的地方会高亮出来。",
+        "own_match": 0.7323,
+        "cross_match": 0.4905,
+        "gain": 0.2417
+      },
+      {
+        "scene_id": "diff",
+        "text": "重构前后，变化一眼看清。",
+        "own_match": 0.7029,
+        "cross_match": 0.5156,
+        "gain": 0.1874
+      },
+      {
+        "scene_id": "flow",
+        "text": "从分镜到成片，一共六个阶段。",
+        "own_match": 0.7287,
+        "cross_match": 0.5158,
+        "gain": 0.2129
+      },
+      {
+        "scene_id": "poster",
+        "text": "素材也能动起来。",
+        "own_match": 0.691,
+        "cross_match": 0.5181,
+        "gain": 0.1729
+      }
+    ],
+    "note": "verdict=non-formant 表示未检出本地共振峰合成痕迹，不等同于确认真人录音"
+  },
+  "speaker_timbre": {
+    "speakers": {},
+    "max_gap_hz": 0.0,
+    "distinct": false,
+    "gap_threshold_hz": 60.0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "v0.5 编排引擎",
+  "subtitle": "从一支片子到一套可复用程序",
+  "recipe": "changelog",
+  "duration": 28,
+  "tone": "轻快",
+  "compare": {
+    "left": {"title": "以前", "lines": ["写死的分镜", "一处改动全片重渲", "只能做一种视频"]},
+    "right": {"title": "现在", "lines": ["需求驱动编排", "片段级缓存复用", "八类配方 + 自定义插件"]}
+  },
+  "metrics": [
+    {"label": "场景配方", "value": 8, "suffix": " 类"},
+    {"label": "验收项", "value": 21, "suffix": " 项"}
+  ],
+  "points": ["用户可以自定义需求", "片段能复用进任意视频", "整条链路仍然确定性可复现"]
+}

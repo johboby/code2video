@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>审片台 · 视频交付</title>
+<style>
+:root{--bg:#0b1018;--panel:#131b28;--line:#26344c;--fg:#e7eefb;--mut:#8ea0bf;
+--ok:#38d39f;--bad:#ff6b7a;--warn:#ffc857;--acc:#63a8ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--acc)}.wrap{max-width:1240px;margin:auto;padding:28px 22px 60px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding-bottom:18px}
+h1{font-size:21px;margin:0;letter-spacing:.3px}h2{font-size:16px;margin:0 0 12px}
+.badge{padding:5px 13px;border-radius:20px;font-weight:700;font-size:12px}
+.badge.ok{background:rgba(56,211,159,.14);color:var(--ok);border:1px solid rgba(56,211,159,.4)}
+.badge.bad{background:rgba(255,107,122,.14);color:var(--bad);border:1px solid rgba(255,107,122,.4)}
+.sub{color:var(--mut);font-size:12px;margin-left:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px}
+.card .k{color:var(--mut);font-size:11px;letter-spacing:.5px}.card .v{font-size:19px;font-weight:700;margin-top:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:18px}
+video{width:100%;border-radius:8px;background:#000;display:block}
+img{width:100%;border-radius:8px;display:block;margin-bottom:14px;border:1px solid var(--line)}
+.cap{color:var(--mut);font-size:11px;margin:6px 0 14px}
+.tl{display:flex;gap:4px;height:34px;margin:12px 0 8px}
+.seg{border-radius:5px;background:#22314c;border:1px solid var(--line);cursor:pointer;
+min-width:6px;position:relative;transition:background .15s}
+.seg:hover,.seg.on{background:var(--acc)}
+.seg:hover:after{content:attr(data-tip);position:absolute;bottom:40px;left:0;background:#0b1018;
+border:1px solid var(--line);padding:6px 9px;border-radius:6px;white-space:nowrap;z-index:5;font-size:11px}
+.words{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;max-height:150px;overflow:auto}
+.w{padding:3px 8px;border-radius:6px;background:#1b2740;border:1px solid transparent;
+cursor:pointer;font-size:12px}.w:hover{border-color:var(--acc)}
+.w.on{background:var(--acc);color:#06101f;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid rgba(38,52,76,.6);vertical-align:top}
+th{color:var(--mut);font-weight:600}.p{color:var(--ok)}.f{color:var(--bad);font-weight:700}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}
+.mut{color:var(--mut)}.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px}
+.pill{display:inline-block;padding:2px 8px;border-radius:10px;background:#1b2740;font-size:11px;margin:2px}
+footer{color:var(--mut);font-size:11px;border-top:1px solid var(--line);padding-top:16px;margin-top:10px}
+</style></head><body><div class="wrap">
+<header><h1>审片台 · 确定性视频交付</h1><span class='badge ok'>✅ 可发布</span>
+<span class="sub">code2video 1.2.0 · 口径 streaming · 离线自包含</span></header>
+<div class="cards"><div class="card"><div class="k">时长</div><div class="v">0.00s</div></div><div class="card"><div class="k">帧数</div><div class="v">—</div></div><div class="card"><div class="k">画幅</div><div class="v">—</div></div><div class="card"><div class="k">成片验收</div><div class="v">42/42</div></div><div class="card"><div class="k">L0 门禁</div><div class="v">12/12</div></div><div class="card"><div class="k">构建键</div><div class="v">2904bdf91dfc104d</div></div></div>
+<div class="grid"><div>
+ <div class="panel"><h2>成片</h2>
+  <video controls preload="metadata" poster="contact.png">
+   <source src="video.mp4" type="video/mp4">
+   <track kind="captions" src="video.vtt" srclang="zh" label="中文字幕" default>
+  </video>
+  <div class="cap">点击镜头条或下方任一词，可跳转到对应时间点；播放时词级高亮自动推进（0 词 / 10 条字幕）。</div>
+  <div class="tl"></div>
+  <div class="words"></div>
+ </div>
+ <div class="panel"><h2>逐镜头画面墙</h2><img src="contact.png" alt="镜头墙">
+  <div class="cap">每个镜头中点抽帧，带镜头标注。</div></div>
+</div><div>
+ <div class="panel"><h2>音频分析</h2><img src="audio.png" alt="音频分析">
+  <div class="cap">波形、镜头边界、响度与语音覆盖；人声出现时配乐自动让位。</div></div>
+ <div class="panel"><h2>镜头清单</h2><table>
+  <tr><th>镜头</th><th>类型</th><th>时间</th><th>字幕</th></tr>
+  
+ </table></div>
+</div></div>
+<div class="panel">
+ <details open><summary>L0 标准化门禁（12 项，失败即阻断发布）</summary>
+  <table><tr><th>检查</th><th>结论</th><th>明细</th><th>依据</th></tr><tr><td>节目响度</td><td class="p">PASS</td><td class="mut">-16.0 LUFS / 目标 -16.0 ±1.0 LU</td><td class="mut">引擎 target_lufs / 现有成片口径</td></tr><tr><td>最大真峰值</td><td class="p">PASS</td><td class="mut">-1.81 dBTP / 上限 -1.0 dBTP</td><td class="mut">EBU R128 [25]</td></tr><tr><td>字幕阅读速度 CPS</td><td class="p">PASS</td><td class="mut">10 条 / 上限 18.0 CPS（中文按全角折算）</td><td class="mut">Ofcom / FCC §79.1 [11]</td></tr><tr><td>字幕行宽与行数</td><td class="p">PASS</td><td class="mut">上限 36 宽 × 2 行</td><td class="mut">CTA-608 / EBU-TT-D [11]</td></tr><tr><td>相邻字幕重叠</td><td class="p">PASS</td><td class="mut">上限 50 ms</td><td class="mut">解码器冲刷窗口 [11]</td></tr><tr><td>异常静默</td><td class="p">PASS</td><td class="mut">上限 2000 ms</td><td class="mut">本报告建议</td></tr><tr><td>词时间码单调</td><td class="p">PASS</td><td class="mut">monotonic=True</td><td class="mut">MFA / 对齐研究 [17][18]</td></tr><tr><td>词级对齐逐样本精确</td><td class="p">PASS</td><td class="mut">10/10 段</td><td class="mut">对齐回读契约</td></tr><tr><td>画面确定性</td><td class="p">PASS</td><td class="mut">deterministic=True</td><td class="mut">Reproducible Builds [12]</td></tr><tr><td>音频确定性</td><td class="p">PASS</td><td class="mut">audio_deterministic=True</td><td class="mut">Reproducible Builds [12]</td></tr><tr><td>无旁白裁切/渲染告警</td><td class="p">PASS</td><td class="mut">零告警</td><td class="mut">L0 硬门禁</td></tr><tr><td>布局硬约束（越界/重叠/数据）</td><td class="p">PASS</td><td class="mut">布局自检通过：分镜、数据与字幕均无越界风险</td><td class="mut">Draco 硬约束 [8]</td></tr></table>
+  <p class="mut">L1 启发式评分 74.3；L2 语义评审需人工抽检，不自动判定。</p></details>
+ <details><summary>成片验收（42 项）</summary>
+  <table><tr><th>检查</th><th>结论</th><th>明细</th></tr><tr><td>视频编码 H.264</td><td class="p">PASS</td><td class="mut">h264</td></tr><tr><td>分辨率一致</td><td class="p">PASS</td><td class="mut">1280x720 vs 1280x720</td></tr><tr><td>帧数一致</td><td class="p">PASS</td><td class="mut">1034 vs 1034</td></tr><tr><td>帧率一致</td><td class="p">PASS</td><td class="mut">30/1 vs 30/1</td></tr><tr><td>时长一致</td><td class="p">PASS</td><td class="mut">34.482s vs 34.47s</td></tr><tr><td>音轨存在</td><td class="p">PASS</td><td class="mut">aac</td></tr><tr><td>音频编码 AAC</td><td class="p">PASS</td><td class="mut">aac</td></tr><tr><td>采样率 44100</td><td class="p">PASS</td><td class="mut">44100</td></tr><tr><td>整合响度达标</td><td class="p">PASS</td><td class="mut">-16.00 LUFS (目标 -16.0)</td></tr><tr><td>真峰值不削波</td><td class="p">PASS</td><td class="mut">-1.81 dBTP</td></tr><tr><td>旁白段数覆盖全片</td><td class="p">PASS</td><td class="mut">10 段 / 10 镜头</td></tr><tr><td>语音覆盖率 &gt;= 60%</td><td class="p">PASS</td><td class="mut">88.6%</td></tr><tr><td>无旁白裁切</td><td class="p">PASS</td><td class="mut">0 段被裁切</td></tr><tr><td>旁白与镜头时间码对齐</td><td class="p">PASS</td><td class="mut">全部落位</td></tr><tr><td>音轨中存在可闻语音</td><td class="p">PASS</td><td class="mut">段内最小 RMS 0.1625</td></tr><tr><td>旁白与字幕无内容错配</td><td class="p">PASS</td><td class="mut">最低覆盖 0.20（cover）/ 最少共享汉字 2</td></tr><tr><td>韵律起伏与停顿达标</td><td class="p">PASS</td><td class="mut">F0σ=0.0705 时长CV=0.1629 停顿/段=2.1</td></tr><tr><td>字幕条数一致</td><td class="p">PASS</td><td class="mut">10 vs 10</td></tr><tr><td>字幕覆盖到末镜头</td><td class="p">PASS</td><td class="mut">末条 34.47s / 全片 34.48s</td></tr><tr><td>画面确定性</td><td class="p">PASS</td><td class="mut">True</td></tr><tr><td>音频确定性</td><td class="p">PASS</td><td class="mut">True</td></tr><tr><td>布局自检通过</td><td class="p">PASS</td><td class="mut">布局自检通过：分镜、数据与字幕均无越界风险</td></tr><tr><td>角色音色区分与引用有效</td><td class="p">PASS</td><td class="mut">未启用多说话人</td></tr><tr><td>画幅安全区与字幕折行</td><td class="p">PASS</td><td class="mut">1280x720 reserve=0.095 超限=[] 偶数=True</td></tr><tr><td>词级时间码与音频一致</td><td class="p">PASS</td><td class="mut">51 词 / 逐样本精确 10/10 段 / 单调 True / 覆盖 30.55s vs 30.55s / 最小RMS 0.1436 / ASS=True JSON=True</td></tr><tr><td>可编辑工程导出完整</td><td class="p">PASS</td><td class="mut">10 镜头 / 1034 帧 / 21 文件 / </td></tr><tr><td>成片可反推为可编辑需求</td><td class="p">PASS</td><td class="mut">10 镜头 / 1034 帧 / 字幕=True 旁白=True / brief 10 镜头</td></tr><tr><td>版本对比与设计令牌</td><td class="p">PASS</td><td class="mut">自比=IDENTICAL / 改一处=91.2% 缓存命中 / 音频=False 字幕=True / 主题对比度=OK</td></tr><tr><td>语音来源与时间码口径一致</td><td class="p">PASS</td><td class="mut">后端=local-prosody / 真人级=False / 声明要求=False / 词级口径=None</td></tr><tr><td>Edge 神经音色声明有效</td><td class="p">PASS</td><td class="mut">引擎=formant / 音色=prosody-synth / 风格=默认 / 合法音色名=False</td></tr><tr><td>Edge 词边界文本与朗读一致</td><td class="p">PASS</td><td class="mut">0/0 段有边界文本 / 最低覆盖 1.00（-） / 未启用词边界</td></tr><tr><td>神经后端多说话人音色区分</td><td class="p">PASS</td><td class="mut">不适用（非 Edge 神经音色或未启用多说话人）</td></tr><tr><td>音源声学特征与声明一致</td><td class="p">PASS</td><td class="mut">声明真人级=False / 声学判定=formant-like / 内容特定增益 0.192（阈值 0.09） / 抽查 5 段（未声明，仅记录）</td></tr><tr><td>多角色声学音色确有区分</td><td class="p">PASS</td><td class="mut">未启用多说话人</td></tr><tr><td>反推画面数据无损</td><td class="p">PASS</td><td class="mut">快照 10 镜头 / 还原 10 / 不一致 [] / lossless=True / sha=697b1f756a96</td></tr><tr><td>剪辑来源可追溯</td><td class="p">PASS</td><td class="mut">非剪辑成片，不适用</td></tr><tr><td>来源谱系完整</td><td class="p">PASS</td><td class="mut">非剪辑成片或历史片，不适用</td></tr><tr><td>产品交付契约自洽</td><td class="p">PASS</td><td class="mut">IR 10 元素 / 1034 帧 / 往返 OK / 约束 PASS / 范式 16/16 / sha=7a8440058026</td></tr><tr><td>标准门禁口径可判定</td><td class="p">PASS</td><td class="mut">streaming / L0 PASS 12/12 / L1 74.3 / L2 不自动判定 / 字幕口径 cjk</td></tr><tr><td>交付媒体与成品包齐全</td><td class="p">PASS</td><td class="mut">contact.png、audio.png / 包 成品_代码讲解视频.zip / 13 文件 / 成片=True 预览=True</td></tr><tr><td>审片台离线自洽</td><td class="p">PASS</td><td class="mut">自包含 / 62 个跳转点 / 10 条字幕 / 19699 字节</td></tr><tr><td>无渲染告警</td><td class="p">PASS</td><td class="mut"></td></tr></table></details>
+ <details><summary>内容寻址构建清单</summary>
+  <p class="mono">键 2904bdf91dfc104d83379471edf52f97… · 工具 ffmpeg=ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers, code2video=1.2.0, python=3.12.12</p>
+  <table><tr><th>产物</th><th>文件</th><th>SHA256</th><th>大小</th></tr><tr><td>mp4</td><td class="mut">video.mp4</td><td class="mono">af23ddf518e8b6ff4fa107da…</td><td class="mut">1912051 B</td></tr><tr><td>srt</td><td class="mut">video.srt</td><td class="mono">cff1cb7bdb43eeedef455d7d…</td><td class="mut">807 B</td></tr><tr><td>wav</td><td class="mut">video.wav</td><td class="mono">7a2ab05d88d513f53c353a16…</td><td class="mut">3070876 B</td></tr></table>
+  <p class="mut">可复现：同引擎版本 + 同平台；只承诺帧哈希一致，不承诺 MP4 逐位一致 [14]</p></details>
+ <details><summary>学术范式落地对照（16 卡）</summary>
+  <table><tr><th>ID</th><th>范式</th><th>代表工作</th><th>优先级</th><th>状态</th></tr><tr><td>P1</td><td>行为/事件式反应式动画语义</td><td class="mut">Elliott &amp; Hudak, Functional Reactive Animation (ICFP)</td><td>P1</td><td class="p">完整</td></tr><tr><td>P2</td><td>时间线组合代数</td><td class="mut">Bert et al., TAO: Temporal Algebraic Operators (MTAP)</td><td>P1</td><td class="p">完整</td></tr><tr><td>P3</td><td>文法化程序化生成</td><td class="mut">Grammar-based procedural animations (C&amp;G)</td><td>P1</td><td class="p">完整</td></tr><tr><td>P4</td><td>声明式图形语法与设计知识形式化</td><td class="mut">Vega-Lite (TVCG&#x27;17) / Draco (TVCG&#x27;18)</td><td>P1</td><td class="p">完整</td></tr><tr><td>P5</td><td>两阶段规划—合成 + 可编辑 IR</td><td class="mut">Code2Video (arXiv:2510.01174) / TheoremExplainAgent (ACL&#x27;25)</td><td>P2</td><td class="mut">子集</td></tr><tr><td>P6</td><td>设计知识即约束（布局求解）</td><td class="mut">Draco / Graph4GUI (CHI&#x27;24) / iPoster (CHI&#x27;26)</td><td>P1</td><td class="p">完整</td></tr><tr><td>P7</td><td>视觉叙事与信息设计的规范来源</td><td class="mut">FCC §79.1 / Ofcom / CTA-608 / EBU-TT-D / WebVTT</td><td>P0</td><td class="p">完整</td></tr><tr><td>P8</td><td>可复现构建 + 内容寻址 + 增量渲染</td><td class="mut">Reproducible Builds / Bazel 工件化构建</td><td>P0</td><td class="p">完整</td></tr><tr><td>P9</td><td>规范化 IR 作为能力交汇点</td><td class="mut">LVD 布局 DSL / A-VI Composition Tree / Vega-Lite JSON</td><td>P1</td><td class="p">完整</td></tr><tr><td>P10</td><td>SSML/prosody 显式标注 + 强制对齐回读</td><td class="mut">W3C SSML 1.1 / Montreal Forced Aligner / 词边界误差研究</td><td>P0</td><td class="p">完整</td></tr><tr><td>P11</td><td>语音质量的客观多维指标</td><td class="mut">TTS 评测研究 / 韵律解耦控制 / 可解释韵律评测</td><td>P0</td><td class="p">完整</td></tr><tr><td>P12</td><td>编辑历史为主体的版本化模型</td><td class="mut">Zodiac ( edit history abstraction ) / VEIL (SRI)</td><td>P3</td><td class="mut">子集</td></tr><tr><td>P13</td><td>标准化内容凭证</td><td class="mut">C2PA Technical Specification 2.2</td><td>P3</td><td class="mut">子集</td></tr><tr><td>P14</td><td>标准化客观门禁 + 视觉自省循环</td><td class="mut">EBU R128/R128s1 / 字幕校验阈值 / Code2Video Critic</td><td>P0</td><td class="p">完整</td></tr><tr><td>P15</td><td>可编辑 IR + 提案式编辑</td><td class="mut">A-VI Composition Tree / Remotion Studio</td><td>P2</td><td class="mut">子集</td></tr><tr><td>P16</td><td>产品形态：模板化批量 + 提案式创作</td><td class="mut">timeslice grammar / Draco / Remotion 批量渲染</td><td>P0</td><td class="p">完整</td></tr></table></details>
+ <details><summary>来源谱系</summary><p class='mut'>非剪辑成片，无来源谱系。</p></details>
+ <details><summary>承诺与边界</summary><ul class="mut">
+  <li>语音：未接入神经 TTS 服务时音轨为本地韵律合成，不等于真人录音；已留 Edge 类音色与词边界时间码接口。</li>
+  <li>中文 CPS/行宽与 L1 软评分为自建校准/启发式；对外只承诺 L0 量化结果。</li>
+  <li>IR 与 Remotion 导出为可编辑子集，不是渲染器的逐帧复刻。</li>
+  <li>同版本同平台逐位一致；跨版本只承诺帧哈希一致。</li>
+ </ul></details>
+</div>
+<p>成品包：<code>../成品_代码讲解视频.zip</code>（解包即得到同一份交付物）</p>
+<footer>规范化 IR 7a8440058026ba00 · code2video.review-deck/1 · 本页 CSS/JS 全内联，无网络请求，可离线打开。</footer>
+</div><script>const DATA={"scenes":[],"words":[]};
+const V=document.querySelector('video');
+document.addEventListener('click',e=>{const t=e.target.closest('[data-seek]');
+ if(!t||!V)return;V.currentTime=parseFloat(t.dataset.seek);V.play().catch(()=>{});});
+const W=DATA.words||[],SEG=DATA.scenes||[];
+function hi(t){document.querySelectorAll('.w').forEach((n,i)=>{
+ n.classList.toggle('on',W[i]&&t>=W[i].s&&t<W[i].e);});
+ document.querySelectorAll('.seg').forEach((n,i)=>{
+ n.classList.toggle('on',SEG[i]&&t>=SEG[i].s&&t<SEG[i].e);});
+ const on=document.querySelector('.w.on');
+ if(on&&on.offsetParent){} }
+if(V)V.addEventListener('timeupdate',()=>hi(V.currentTime));
+hi(0);
+</script></body></html>

@@ -1,0 +1,23 @@
+{
+  "format": "code2video.theme-tokens/1",
+  "name": "ocean",
+  "base": "midnight",
+  "colors": {
+    "bg": "#0b1f2a",
+    "panel": "#122b38",
+    "panel2": "#1a3a49",
+    "fg": "#e8f4f8",
+    "dim": "#8fa9b8",
+    "accent": "#4fd1c5",
+    "accent2": "#f6ad55",
+    "keyword": "#b39ddb",
+    "string": "#9ae6b4",
+    "number": "#f6ad55",
+    "comment": "#5f7c8b",
+    "func": "#63b3ed",
+    "builtin": "#f687b3",
+    "operator": "#cbd5e0",
+    "border": "#294c5c",
+    "good": "#68d391"
+  }
+}

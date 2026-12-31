@@ -1,0 +1,72 @@
+{
+  "format": "code2video.build-manifest/1",
+  "build_key": "2904bdf91dfc104d83379471edf52f9736509cd3acdba271d3931eaaba7de157",
+  "build_key_short": "2904bdf91dfc104d",
+  "spec_sha256": "697b1f756a9651fda375b4c0b34436a3ffa716aa6fbf97f4561b93854e77343d",
+  "inputs": {
+    "spec": "{\"meta\":{\"audio\":true,\"audio_style\":\"lofi\",\"auto_voice_roles\":true,\"bpm\":104,\"burn_captions\":true,\"caption_reserve\":0.095,\"duck_db\":-9.0,\"fps\":30,\"height\":720,\"karaoke\":false,\"require_neural\":false,\"safe_margin\":0.075,\"subtitle\":\"声明式分镜 · 程序化配乐 · 确定性渲染\",\"target_lufs\":-16.0,\"theme\":\"midnight\",\"title\":\"Video as Code 引擎升级\",\"transition\":\"fade\",\"transition_sec\":0.45,\"voice\":true,\"voice_backend\":\"auto\",\"voice_f0\":132.0,\"voice_id\":\"zh-CN-YunxiNeural\",\"voice_rate\":1.0,\"voice_role\":\"\",\"voice_roles\":{},\"voice_style\":\"narration\",\"voice_volume\":1.0,\"width\":1280},\"scenes\":[{\"caption\":\"Video as Code：把视频写成可执行程序\",\"duration\":2.6,\"id\":\"cover\",\"narration\":\"代码，也能拍出视频。\",\"props\":{\"badge\":\"10 SCENES  ·  7 TRANSITIONS  ·  BPM-SYNCED AUDIO\",\"kicker\":\"ENGINE v0.3  /  CODE -> MP4\",\"subtitle\":\"声明式分镜 · 程序化配乐 · 确定性渲染\",\"title\":\"Video as Code\"},\"speaker\":\"\",\"transition_in\":\"none\",\"type\":\"title\"},{\"caption\":\"画面是时间的确定性函数，而不是录屏\",\"duration\":2.4,\"id\":\"thesis\",\"narration\":\"每一帧，都是函数。\",\"props\":{\"headline\":\"每一帧都是纯函数的输出\",\"sub\":\"frame = f(index, storyboard)\",\"typing\":true},\"speaker\":\"\",\"transition_in\":\"zoom\",\"type\":\"text\"},{\"caption\":\"逐行聚焦、语法高亮与行级标注\",\"duration\":3.0,\"id\":\"walk\",\"narration\":\"先看这段实现。逐行聚焦，重点的地方会高亮出来。\",\"props\":{\"auto_frames\":true,\"callouts\":[{\"line\":3,\"text\":\"循环生成下一项\"},{\"line\":10,\"text\":\"把结果打印到终端\"}],\"frames_per_line\":10,\"highlight_lines\":[3,4],\"mode\":\"typing\",\"source\":\"main\"},\"speaker\":\"\",\"transition_in\":\"dissolve\",\"type\":\"code\"},{\"caption\":\"代码被真实执行，输出逐行打字机呈现\",\"duration\":3.0,\"id\":\"run\",\"narration\":\"代码真的跑过，输出就在这里。\",\"props\":{\"heading\":\"运行结果 · subprocess 捕获\",\"source\":\"main\"},\"speaker\":\"\",\"transition_in\":\"wipe\",\"type\":\"terminal\"},{\"caption\":\"前后对比镜头：把变更一眼讲清楚\",\"duration\":3.4,\"id\":\"diff\",\"narration\":\"重构前后，变化一眼看清。\",\"props\":{\"heading\":\"重构前后对比\",\"left\":{\"badge\":\"手写循环\",\"lines\":[\"result = []\",\"a, b = 0, 1\",\"for i in range(n):\",\"    result.append(a)\",\"    a, b = b, a+b\",\"-return result\"],\"title\":\"BEFORE\"},\"note\":\"红=移除  绿=新增\",\"right\":{\"badge\":\"声明式生成\",\"lines\":[\"+def fib(n):\",\"+    seq = [0, 1]\",\"+    while len(seq) < n:\",\"+        seq.append(sum(seq[-2:]))\",\"+    return seq[:n]\",\"+print(fib(10))\"],\"title\":\"AFTER\"}},\"speaker\":\"\",\"transition_in\":\"slide_left\",\"type\":\"compare\"},{\"caption\":\"并行更快：四进程约六十四帧每秒\",\"duration\":3.4,\"id\":\"chart\",\"narration\":\"并行更快，四进程约六十四帧。\",\"props\":{\"heading\":\"渲染吞吐对比\",\"kind\":\"bar\",\"labels\":[\"串行\",\"2进程\",\"4进程\",\"6进程\"],\"note\":\"多进程并行渲染 + 有序重排 + 静态帧复用\",\"unit\":\"frames / second\",\"values\":[50.5,58.0,63.6,67.2]},\"speaker\":\"\",\"transition_in\":\"fade\",\"type\":\"chart\"},{\"caption\":\"流水线：从源码到 MP4 的六个阶段\",\"duration\":3.4,\"id\":\"flow\",\"narration\":\"从分镜到成片，一共六个阶段。\",\"props\":{\"cols\":3,\"edges\":[[0,1],[1,2],[2,3],[3,4],[4,5]],\"heading\":\"渲染流水线\",\"nodes\":[{\"label\":\"Spec\",\"tag\":\"DSL\"},{\"label\":\"Planner\",\"tag\":\"分镜\"},{\"label\":\"Highlight\",\"tag\":\"Pygments\"},{\"label\":\"Renderer\",\"tag\":\"Pillow\"},{\"label\":\"Encoder\",\"tag\":\"FFmpeg\"},{\"label\":\"MP4 + SRT\",\"tag\":\"交付\"}],\"note\":\"节点按节拍依次入场\"},\"speaker\":\"\",\"transition_in\":\"slide_up\",\"type\":\"flow\"},{\"caption\":\"十种场景、七种转场，全部来自本地实测\",\"duration\":3.0,\"id\":\"metrics\",\"narration\":\"十种场景，七种转场。\",\"props\":{\"heading\":\"本地实测\",\"metrics\":[{\"label\":\"场景类型\",\"suffix\":\" 种\",\"value\":10},{\"label\":\"转场\",\"suffix\":\" 种\",\"value\":7},{\"label\":\"确定性\",\"suffix\":\" %\",\"value\":100}],\"note\":\"同一输入，逐像素一致\"},\"speaker\":\"\",\"transition_in\":\"dissolve\",\"type\":\"metric\"},{\"caption\":\"本地素材也能做 Ken Burns 镜头运动\",\"duration\":2.6,\"id\":\"poster\",\"narration\":\"素材也能动起来。\",\"props\":{\"kenburns\":true,\"label\":\"本地图片 · 缩放平移 · 无需浏览器\",\"path\":\"assets/cover.png\"},\"speaker\":\"\",\"transition_in\":\"zoom\",\"type\":\"image\"},{\"caption\":\"工程可版本控制、可批量、可复现\",\"duration\":3.0,\"id\":\"outro\",\"narration\":\"可版本控制，可批量，可复现。\",\"props\":{\"heading\":\"本次升级\",\"points\":[\"声明式分镜 DSL，10 种场景自由编排\",\"7 种确定性转场，含溶解与缩放\",\"BPM 对齐的程序化配乐与节拍动画\",\"SRT 字幕、场景级缓存与可审计报告\"],\"title\":\"Video as Code v0.3\"},\"speaker\":\"\",\"transition_in\":\"fade\",\"type\":\"recap\"}],\"sources\":{\"main\":{\"execute\":true,\"filename\":\"demo.py\",\"inline_output\":[\"fib(10) = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]\",\"sum     = 88\",\"  f(00) =   0\",\"  f(01) =   1\",\"  f(02) =   1\",\"  f(03) =   2\",\"  f(04) =   3\",\"  f(05) =   5\",\"  f(06) =   8\",\"  f(07) =  13\",\"  f(08) =  21\",\"  f(09) =  34\"],\"inline_raw\":[\"\\\"\\\"\\\"示例：一段用于生成讲解视频的小代码（会被真实执行并展示输出）。\\\"\\\"\\\"\",\"\",\"def fib(n: int) -> list[int]:\",\"    seq = [0, 1]\",\"    while len(seq) < n:\",\"        seq.append(seq[-1] + seq[-2])\",\"    return seq[:n]\",\"\",\"\",\"def main():\",\"    values = fib(10)\",\"    total = sum(values)\",\"    print(\\\"fib(10) =\\\", values)\",\"    print(\\\"sum     =\\\", total)\",\"    for i, v in enumerate(values):\",\"        print(f\\\"  f({i:02d}) = {v:3d}\\\")\",\"\",\"\",\"if __name__ == \\\"__main__\\\":\",\"    main()\"],\"language\":\"python\",\"path\":\"demo.py\",\"snapshot_basename\":\"demo.py\",\"snapshot_inlined\":true,\"snapshot_relative\":true}}}",
+    "engine_version": "1.2.0",
+    "fonts": {
+      "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc": "3cffb10242b4b7e6edd439ebf3bd7e392345525e093ea08149e0a0158a1b5151",
+      "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb",
+      "/usr/share/fonts/opentype/noto/NotoSansCJK-DemiLight.ttc": "73c01c7f28072016d44ca57893a7c3b2c4ca31d9662032c5b315164625f0dfe4",
+      "/usr/share/fonts/opentype/noto/NotoSansCJK-Light.ttc": "872def437cf8b9c41bf1736da891e34a8c25b764c0c4a51418d3745570660f42",
+      "/usr/share/fonts/opentype/noto/NotoSansCJK-Medium.ttc": "197d5e1e019faca33a4d55931c7d68b8056f3b97cb862049f5cb8de9efdfb8ce",
+      "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+      "/usr/share/fonts/opentype/noto/NotoSansCJK-Thin.ttc": "6efb3dfee32c261d6be3c2b1f89928afc1d18328499cddda4b1833338e7054b7",
+      "/usr/share/fonts/opentype/noto/NotoSerifCJK-Black.ttc": "7d38a254818bec880251400165923b5afdee2ae9a58c8276e912f26df2badecb"
+    },
+    "assets": {
+      "source:main:inline": "aaadf5f13be109a69ec2b6dbcea2f0ea40892506199daa0a4f6956cec93aeb4f",
+      "scene:poster:path": "83c8c1d7204ad3a468085a45d80af693d8dd41ccf1ad832f1ef66d7ac6fc4fae"
+    },
+    "encode_params": {
+      "fps": 30,
+      "crf": 20,
+      "preset": "veryfast"
+    },
+    "rng_seed": 0
+  },
+  "tools": {
+    "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+    "code2video": "1.2.0",
+    "python": "3.12.12"
+  },
+  "artifacts": {
+    "mp4": {
+      "path": "video.mp4",
+      "sha256": "af23ddf518e8b6ff4fa107daf89b6d3ab1f1cfec5b7f27fb8f7a88376fa91429",
+      "size_bytes": 1912051
+    },
+    "srt": {
+      "path": "video.srt",
+      "sha256": "cff1cb7bdb43eeedef455d7dc085c7fa43d2c567a0879229c3904ec13d63cec3",
+      "size_bytes": 807
+    },
+    "wav": {
+      "path": "video.wav",
+      "sha256": "7a2ab05d88d513f53c353a16a1dfe9d6d165fe426642d06ab93bd572ada2ee9f",
+      "size_bytes": 3070876
+    }
+  },
+  "determinism": {
+    "same_build": true,
+    "audio_determinism": true,
+    "frame_hashes_regression": "同版本同输入逐帧一致（渲染器 deterministic 检查）",
+    "cross_version": "只承诺帧哈希一致，不承诺 MP4 逐位一致 [14]",
+    "scope": "同引擎版本 + 同平台"
+  },
+  "cache_policy": {
+    "frame": "内容寻址 PNG：hash(frame_index, 规范化 spec, 主题令牌, 字体)",
+    "video": "hash(帧序列哈希, 编码参数)",
+    "invalidates": [
+      "spec",
+      "素材",
+      "字体",
+      "引擎版本",
+      "编码参数",
+      "rng_seed"
+    ]
+  },
+  "note": "禁止时间戳/系统随机/字典序不确定进入产物；跨版本差异以帧哈希回归为准"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "数字也能念得自然",
+  "subtitle": "文本正规化演示",
+  "recipe": "custom",
+  "duration": 16,
+  "tone": "轻快",
+  "cover": false,
+  "recap": false,
+  "scenes": [
+    {"type": "text", "weight": 1.0,
+     "caption": "命中率 90%，加速 23 倍",
+     "narration": "命中率 90%，加速 23 倍。",
+     "props": {"headline": "命中率 90%", "typing": true}},
+    {"type": "text", "weight": 1.0,
+     "caption": "v0.5 支持 8 类配方",
+     "narration": "版本 v0.5，一共支持 8 类配方。",
+     "props": {"headline": "8 类配方", "typing": true}}
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "output": "/data/workspace/code2video/output/demo_dialogue.mp4",
+  "size_bytes": 1011917,
+  "resolution": "768x432",
+  "fps": 30,
+  "total_frames": 798,
+  "duration_sec": 26.6,
+  "theme": "paper",
+  "scenes": [
+    {
+      "id": "s00",
+      "type": "title",
+      "start_frame": 0,
+      "end_frame": 123,
+      "start_sec": 0.0,
+      "end_sec": 4.1,
+      "transition_in": "none",
+      "transition_frames": 0,
+      "caption": "双人对话演示",
+      "speaker": ""
+    },
+    {
+      "id": "s01",
+      "type": "text",
+      "start_frame": 123,
+      "end_frame": 246,
+      "start_sec": 4.1,
+      "end_sec": 8.2,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "今天我们聊聊缓存命中",
+      "speaker": "主持"
+    },
+    {
+      "id": "s02",
+      "type": "text",
+      "start_frame": 246,
+      "end_frame": 369,
+      "start_sec": 8.2,
+      "end_sec": 12.3,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "命中的帧根本不用重新画",
+      "speaker": "嘉宾"
+    },
+    {
+      "id": "s03",
+      "type": "metric",
+      "start_frame": 369,
+      "end_frame": 522,
+      "start_sec": 12.3,
+      "end_sec": 17.4,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "命中率 90%，加速 23 倍",
+      "speaker": "主持"
+    },
+    {
+      "id": "s04",
+      "type": "chart",
+      "start_frame": 522,
+      "end_frame": 657,
+      "start_sec": 17.4,
+      "end_sec": 21.9,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "出片时间从 135 秒降到 6 秒",
+      "speaker": "嘉宾"
+    },
+    {
+      "id": "s05",
+      "type": "recap",
+      "start_frame": 657,
+      "end_frame": 798,
+      "start_sec": 21.9,
+      "end_sec": 26.6,
+      "transition_in": "slide_left",
+      "transition_frames": 13,
+      "caption": "要点回顾",
+      "speaker": ""
+    }
+  ],
+  "scene_type_count": {
+    "chart": 1,
+    "metric": 1,
+    "recap": 1,
+    "text": 2,
+    "title": 1
+  },
+  "transitions_used": [
+    "fade",
+    "slide_left"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/demo_dialogue.wav",
+    "duration_sec": 26.95,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.81,
+    "md5_pcm16": "d2871a05b2f9fffcd3477d2112443d74",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 190.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "s00",
+        "text": "双人对话演示。",
+        "start_sec": 0.14,
+        "end_sec": 2.04,
+        "duration": 1.9,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      },
+      {
+        "scene_id": "s01",
+        "text": "今天我们聊聊，缓存命中。",
+        "start_sec": 4.24,
+        "end_sec": 7.657,
+        "duration": 3.417,
+        "rate_used": 1.0,
+        "speaker": "主持",
+        "truncated": false
+      },
+      {
+        "scene_id": "s02",
+        "text": "没错，命中的帧根本不用重新画。",
+        "start_sec": 8.34,
+        "end_sec": 11.54,
+        "duration": 3.2,
+        "rate_used": 1.0,
+        "speaker": "嘉宾",
+        "truncated": false
+      },
+      {
+        "scene_id": "s03",
+        "text": "实测下来，命中率 90%，加速 23 倍。",
+        "start_sec": 12.44,
+        "end_sec": 17.327,
+        "duration": 4.887,
+        "rate_used": 1.107,
+        "speaker": "主持",
+        "truncated": false
+      },
+      {
+        "scene_id": "s04",
+        "text": "出片时间，从 135 秒降到 6 秒。",
+        "start_sec": 17.54,
+        "end_sec": 21.23,
+        "duration": 3.69,
+        "rate_used": 1.0,
+        "speaker": "嘉宾",
+        "truncated": false
+      },
+      {
+        "scene_id": "s05",
+        "text": "要点回顾。",
+        "start_sec": 22.04,
+        "end_sec": 23.494,
+        "duration": 1.454,
+        "rate_used": 1.0,
+        "speaker": "",
+        "truncated": false
+      }
+    ],
+    "voice_roles": {
+      "主持": {
+        "f0": 128.0,
+        "style": "calm",
+        "label": "沉稳男声"
+      },
+      "嘉宾": {
+        "f0": 208.0,
+        "style": "bright",
+        "label": "明快女声"
+      }
+    },
+    "speakers_used": [
+      "主持",
+      "嘉宾"
+    ],
+    "speech_sec": 18.55,
+    "speech_coverage_pct": 69.7,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.81,
+    "music_lufs_before_duck": -19.71,
+    "voice_lufs": -13.91,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -5.24,
+    "prosody": {
+      "syllables": 66,
+      "segments": 6,
+      "f0_scale_std": 0.0674,
+      "f0_scale_range": 0.2753,
+      "duration_cv": 0.1424,
+      "pause_count": 11,
+      "pauses_per_segment": 1.83
+    },
+    "sample_rate": 44100,
+    "duration_sec": 26.95,
+    "warning": [],
+    "word_timings": [
+      {
+        "scene_id": "s00",
+        "speaker": "",
+        "text": "双人对话演示。",
+        "spoken_text": "双人对话演示。",
+        "start_sec": 0.14,
+        "end_sec": 2.04,
+        "syllables": 6,
+        "planned_samples": 83783,
+        "actual_samples": 83783,
+        "words": [
+          {
+            "text": "双人",
+            "start_sec": 0.14,
+            "end_sec": 0.691,
+            "syl_count": 2
+          },
+          {
+            "text": "对话",
+            "start_sec": 0.691,
+            "end_sec": 1.064,
+            "syl_count": 2
+          },
+          {
+            "text": "演示",
+            "start_sec": 1.064,
+            "end_sec": 2.04,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s01",
+        "speaker": "主持",
+        "text": "今天我们聊聊，缓存命中。",
+        "spoken_text": "今天我们聊聊，缓存命中。",
+        "start_sec": 4.24,
+        "end_sec": 7.657,
+        "syllables": 10,
+        "planned_samples": 150683,
+        "actual_samples": 150683,
+        "words": [
+          {
+            "text": "今天",
+            "start_sec": 4.24,
+            "end_sec": 4.82,
+            "syl_count": 2
+          },
+          {
+            "text": "我们",
+            "start_sec": 4.82,
+            "end_sec": 5.171,
+            "syl_count": 2
+          },
+          {
+            "text": "聊聊",
+            "start_sec": 5.171,
+            "end_sec": 5.933,
+            "syl_count": 2
+          },
+          {
+            "text": "缓存",
+            "start_sec": 5.933,
+            "end_sec": 6.443,
+            "syl_count": 2
+          },
+          {
+            "text": "命中",
+            "start_sec": 6.443,
+            "end_sec": 7.657,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s02",
+        "speaker": "嘉宾",
+        "text": "没错，命中的帧根本不用重新画。",
+        "spoken_text": "没错，命中的帧根本不用重新画。",
+        "start_sec": 8.34,
+        "end_sec": 11.54,
+        "syllables": 13,
+        "planned_samples": 141134,
+        "actual_samples": 141134,
+        "words": [
+          {
+            "text": "没错",
+            "start_sec": 8.34,
+            "end_sec": 9.0,
+            "syl_count": 2
+          },
+          {
+            "text": "命中",
+            "start_sec": 9.0,
+            "end_sec": 9.42,
+            "syl_count": 2
+          },
+          {
+            "text": "的帧",
+            "start_sec": 9.42,
+            "end_sec": 9.714,
+            "syl_count": 2
+          },
+          {
+            "text": "根本",
+            "start_sec": 9.714,
+            "end_sec": 10.096,
+            "syl_count": 2
+          },
+          {
+            "text": "不用",
+            "start_sec": 10.096,
+            "end_sec": 10.429,
+            "syl_count": 2
+          },
+          {
+            "text": "重新画",
+            "start_sec": 10.429,
+            "end_sec": 11.54,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s03",
+        "speaker": "主持",
+        "text": "实测下来，命中率 90%，加速 23 倍。",
+        "spoken_text": "实测下来，命中率百分之九十，加速二十三倍。",
+        "start_sec": 12.44,
+        "end_sec": 17.327,
+        "syllables": 18,
+        "planned_samples": 215497,
+        "actual_samples": 215497,
+        "words": [
+          {
+            "text": "实测",
+            "start_sec": 12.44,
+            "end_sec": 12.886,
+            "syl_count": 2
+          },
+          {
+            "text": "下来",
+            "start_sec": 12.886,
+            "end_sec": 13.583,
+            "syl_count": 2
+          },
+          {
+            "text": "命中率",
+            "start_sec": 13.583,
+            "end_sec": 14.192,
+            "syl_count": 3
+          },
+          {
+            "text": "百分之",
+            "start_sec": 14.192,
+            "end_sec": 14.8,
+            "syl_count": 3
+          },
+          {
+            "text": "九十",
+            "start_sec": 14.8,
+            "end_sec": 15.487,
+            "syl_count": 2
+          },
+          {
+            "text": "加速",
+            "start_sec": 15.487,
+            "end_sec": 15.878,
+            "syl_count": 2
+          },
+          {
+            "text": "二十",
+            "start_sec": 15.878,
+            "end_sec": 16.267,
+            "syl_count": 2
+          },
+          {
+            "text": "三倍",
+            "start_sec": 16.267,
+            "end_sec": 17.327,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s04",
+        "speaker": "嘉宾",
+        "text": "出片时间，从 135 秒降到 6 秒。",
+        "spoken_text": "出片时间，从一百三十五秒降到六秒。",
+        "start_sec": 17.54,
+        "end_sec": 21.23,
+        "syllables": 15,
+        "planned_samples": 162736,
+        "actual_samples": 162736,
+        "words": [
+          {
+            "text": "出片",
+            "start_sec": 17.54,
+            "end_sec": 17.986,
+            "syl_count": 2
+          },
+          {
+            "text": "时间",
+            "start_sec": 17.986,
+            "end_sec": 18.6,
+            "syl_count": 2
+          },
+          {
+            "text": "从一",
+            "start_sec": 18.6,
+            "end_sec": 18.994,
+            "syl_count": 2
+          },
+          {
+            "text": "百三",
+            "start_sec": 18.994,
+            "end_sec": 19.392,
+            "syl_count": 2
+          },
+          {
+            "text": "十五",
+            "start_sec": 19.392,
+            "end_sec": 19.744,
+            "syl_count": 2
+          },
+          {
+            "text": "秒降",
+            "start_sec": 19.744,
+            "end_sec": 20.15,
+            "syl_count": 2
+          },
+          {
+            "text": "到六秒",
+            "start_sec": 20.15,
+            "end_sec": 21.23,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s05",
+        "speaker": "",
+        "text": "要点回顾。",
+        "spoken_text": "要点回顾。",
+        "start_sec": 22.04,
+        "end_sec": 23.494,
+        "syllables": 4,
+        "planned_samples": 64116,
+        "actual_samples": 64116,
+        "words": [
+          {
+            "text": "要点",
+            "start_sec": 22.04,
+            "end_sec": 22.536,
+            "syl_count": 2
+          },
+          {
+            "text": "回顾",
+            "start_sec": 22.536,
+            "end_sec": 23.494,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 6,
+      "syllables": 66,
+      "words": 31,
+      "exact_sample_match": 6,
+      "monotonic": true,
+      "word_sec": 18.55
+    }
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/demo_dialogue.srt",
+    "cues": 6
+  },
+  "bpm": 112.0,
+  "render_sec": 134.12,
+  "render_fps": 6.0,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": null,
+  "cache_hits": 0,
+  "static_frame_reuse": 375,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "d2871a05b2f9fffcd3477d2112443d74",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {},
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/demo_dialogue_words.json",
+      "words": 31
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/demo_dialogue.ass",
+      "cues": 6,
+      "words": 31,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 6,
+      "syllables": 66,
+      "words": 31,
+      "exact_sample_match": 6,
+      "monotonic": true,
+      "word_sec": 18.55
+    },
+    "karaoke_burned": false,
+    "rebuilt": true
+  }
+}

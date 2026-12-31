@@ -1,0 +1,287 @@
+{
+  "format": "code2video.word-timings/1",
+  "fps": 30,
+  "resolution": "768x432",
+  "source": "prosody-plan (deterministic, no ASR)",
+  "stats": {
+    "segments": 7,
+    "syllables": 60,
+    "words": 30,
+    "exact_sample_match": 7,
+    "monotonic": true,
+    "word_sec": 16.87
+  },
+  "segments": [
+    {
+      "scene_id": "s00",
+      "speaker": "",
+      "text": "工程周报：渲染吞吐。",
+      "spoken_text": "工程周报：渲染吞吐。",
+      "start_sec": 0.14,
+      "end_sec": 2.753,
+      "syllables": 8,
+      "planned_samples": 115244,
+      "actual_samples": 115244,
+      "words": [
+        {
+          "text": "工程",
+          "start_sec": 0.14,
+          "end_sec": 0.702,
+          "syl_count": 2
+        },
+        {
+          "text": "周报",
+          "start_sec": 0.702,
+          "end_sec": 1.335,
+          "syl_count": 2
+        },
+        {
+          "text": "渲染",
+          "start_sec": 1.335,
+          "end_sec": 1.76,
+          "syl_count": 2
+        },
+        {
+          "text": "吞吐",
+          "start_sec": 1.76,
+          "end_sec": 2.753,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s01",
+      "speaker": "",
+      "text": "数据对比。",
+      "spoken_text": "数据对比。",
+      "start_sec": 3.34,
+      "end_sec": 4.7,
+      "syllables": 4,
+      "planned_samples": 59988,
+      "actual_samples": 59988,
+      "words": [
+        {
+          "text": "数据",
+          "start_sec": 3.34,
+          "end_sec": 3.748,
+          "syl_count": 2
+        },
+        {
+          "text": "对比",
+          "start_sec": 3.748,
+          "end_sec": 4.7,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s02",
+      "speaker": "",
+      "text": "关键指标。",
+      "spoken_text": "关键指标。",
+      "start_sec": 7.507,
+      "end_sec": 8.988,
+      "syllables": 4,
+      "planned_samples": 65347,
+      "actual_samples": 65347,
+      "words": [
+        {
+          "text": "关键",
+          "start_sec": 7.507,
+          "end_sec": 7.998,
+          "syl_count": 2
+        },
+        {
+          "text": "指标",
+          "start_sec": 7.998,
+          "end_sec": 8.988,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s03",
+      "speaker": "",
+      "text": "并行渲染把吞吐推到元宝实验室新高。",
+      "spoken_text": "并行渲染把吞吐推到元宝实验室新高。",
+      "start_sec": 11.007,
+      "end_sec": 15.015,
+      "syllables": 16,
+      "planned_samples": 176768,
+      "actual_samples": 176768,
+      "words": [
+        {
+          "text": "并行",
+          "start_sec": 11.007,
+          "end_sec": 11.546,
+          "syl_count": 2
+        },
+        {
+          "text": "渲染",
+          "start_sec": 11.546,
+          "end_sec": 11.987,
+          "syl_count": 2
+        },
+        {
+          "text": "把吞",
+          "start_sec": 11.987,
+          "end_sec": 12.419,
+          "syl_count": 2
+        },
+        {
+          "text": "吐推",
+          "start_sec": 12.419,
+          "end_sec": 12.813,
+          "syl_count": 2
+        },
+        {
+          "text": "到元",
+          "start_sec": 12.813,
+          "end_sec": 13.199,
+          "syl_count": 2
+        },
+        {
+          "text": "宝实",
+          "start_sec": 13.199,
+          "end_sec": 13.618,
+          "syl_count": 2
+        },
+        {
+          "text": "验室",
+          "start_sec": 13.618,
+          "end_sec": 13.985,
+          "syl_count": 2
+        },
+        {
+          "text": "新高",
+          "start_sec": 13.985,
+          "end_sec": 15.015,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s04",
+      "speaker": "",
+      "text": "改一个分镜只重渲一个镜头。",
+      "spoken_text": "改一个分镜只重渲一个镜头。",
+      "start_sec": 15.34,
+      "end_sec": 18.378,
+      "syllables": 12,
+      "planned_samples": 133989,
+      "actual_samples": 133989,
+      "words": [
+        {
+          "text": "改一",
+          "start_sec": 15.34,
+          "end_sec": 15.821,
+          "syl_count": 2
+        },
+        {
+          "text": "个分",
+          "start_sec": 15.821,
+          "end_sec": 16.207,
+          "syl_count": 2
+        },
+        {
+          "text": "镜只",
+          "start_sec": 16.207,
+          "end_sec": 16.609,
+          "syl_count": 2
+        },
+        {
+          "text": "重渲",
+          "start_sec": 16.609,
+          "end_sec": 17.013,
+          "syl_count": 2
+        },
+        {
+          "text": "一个",
+          "start_sec": 17.013,
+          "end_sec": 17.355,
+          "syl_count": 2
+        },
+        {
+          "text": "镜头",
+          "start_sec": 17.355,
+          "end_sec": 18.378,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s05",
+      "speaker": "",
+      "text": "下一阶段接入词级字幕对齐。",
+      "spoken_text": "下一阶段接入词级字幕对齐。",
+      "start_sec": 18.707,
+      "end_sec": 21.626,
+      "syllables": 12,
+      "planned_samples": 128751,
+      "actual_samples": 128751,
+      "words": [
+        {
+          "text": "下一",
+          "start_sec": 18.707,
+          "end_sec": 19.166,
+          "syl_count": 2
+        },
+        {
+          "text": "阶段",
+          "start_sec": 19.166,
+          "end_sec": 19.573,
+          "syl_count": 2
+        },
+        {
+          "text": "接入",
+          "start_sec": 19.573,
+          "end_sec": 19.948,
+          "syl_count": 2
+        },
+        {
+          "text": "词级",
+          "start_sec": 19.948,
+          "end_sec": 20.325,
+          "syl_count": 2
+        },
+        {
+          "text": "字幕",
+          "start_sec": 20.325,
+          "end_sec": 20.658,
+          "syl_count": 2
+        },
+        {
+          "text": "对齐",
+          "start_sec": 20.658,
+          "end_sec": 21.626,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s06",
+      "speaker": "",
+      "text": "要点回顾。",
+      "spoken_text": "要点回顾。",
+      "start_sec": 21.94,
+      "end_sec": 23.394,
+      "syllables": 4,
+      "planned_samples": 64116,
+      "actual_samples": 64116,
+      "words": [
+        {
+          "text": "要点",
+          "start_sec": 21.94,
+          "end_sec": 22.436,
+          "syl_count": 2
+        },
+        {
+          "text": "回顾",
+          "start_sec": 22.436,
+          "end_sec": 23.394,
+          "syl_count": 2
+        }
+      ]
+    }
+  ]
+}

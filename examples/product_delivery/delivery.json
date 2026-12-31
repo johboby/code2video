@@ -1,0 +1,87 @@
+{
+  "format": "code2video.product-delivery/1",
+  "ok": true,
+  "video": "/data/workspace/成品_代码讲解视频/video.mp4",
+  "delivery_dir": "/data/workspace/成品_代码讲解视频",
+  "engine_version": "1.2.0",
+  "standard": "streaming",
+  "ir": {
+    "ok": true,
+    "detail": "10 元素 / 1034 帧 / 往返 OK",
+    "sha256": "7a8440058026ba0009423cb3bb90f520a074693ba52fc9b982f5b0cf66afc58a"
+  },
+  "constraints": {
+    "verdict": "PASS",
+    "violations": 0,
+    "soft_score": 73.9,
+    "strategy": "greedy-columns"
+  },
+  "paradigms": {
+    "implemented": 16,
+    "cards": 16,
+    "p0": {
+      "total": 6,
+      "implemented": 6
+    }
+  },
+  "render": {
+    "frames": 1034,
+    "duration_sec": 34.47,
+    "deterministic": true,
+    "audio_deterministic": true
+  },
+  "verify": {
+    "verdict": "PASS",
+    "passed": 42,
+    "total": 42
+  },
+  "gate": {
+    "verdict": "PASS",
+    "L0": "12/12",
+    "failed": [],
+    "L1": 74.3,
+    "policy": "失败即阻断发布；可自动修复项交 autofix"
+  },
+  "build": {
+    "key": "2904bdf91dfc104d",
+    "ok": true,
+    "detail": "键 2904bdf91dfc104d / 3 产物 / 复算 OK",
+    "artifacts": 3,
+    "cross_version": "只承诺帧哈希一致，不承诺 MP4 逐位一致 [14]"
+  },
+  "media_previews": {
+    "contact": "contact.png",
+    "audio": "audio.png"
+  },
+  "review": {
+    "path": "/data/workspace/成品_代码讲解视频/index.html",
+    "scenes": 10,
+    "words": 51,
+    "vtt_cues": 10,
+    "self_contained": true,
+    "html_bytes": 27232
+  },
+  "files": [
+    "audio.png",
+    "build_manifest.json",
+    "constraints.json",
+    "contact.png",
+    "gate.json",
+    "index.html",
+    "ir.json",
+    "paradigms.json",
+    "report.json",
+    "verify.json",
+    "video.ass",
+    "video.mp4",
+    "video.srt",
+    "video.vtt",
+    "video.wav",
+    "video_words.json"
+  ],
+  "package": {
+    "path": "/data/workspace/成品_代码讲解视频.zip",
+    "name": "成品_代码讲解视频.zip",
+    "relative": "../成品_代码讲解视频.zip"
+  }
+}

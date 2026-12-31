@@ -1,0 +1,238 @@
+{
+  "format": "code2video.word-timings/1",
+  "fps": 30,
+  "resolution": "768x432",
+  "source": "prosody-plan (deterministic, no ASR)",
+  "stats": {
+    "segments": 6,
+    "syllables": 50,
+    "words": 24,
+    "exact_sample_match": 6,
+    "monotonic": true,
+    "word_sec": 14.12
+  },
+  "segments": [
+    {
+      "scene_id": "s00",
+      "speaker": "",
+      "text": "用三句话讲清缓存。",
+      "spoken_text": "用三句话讲清缓存。",
+      "start_sec": 0.14,
+      "end_sec": 2.558,
+      "syllables": 8,
+      "planned_samples": 106615,
+      "actual_samples": 106615,
+      "words": [
+        {
+          "text": "用三",
+          "start_sec": 0.14,
+          "end_sec": 0.65,
+          "syl_count": 2
+        },
+        {
+          "text": "句话",
+          "start_sec": 0.65,
+          "end_sec": 1.007,
+          "syl_count": 2
+        },
+        {
+          "text": "讲清",
+          "start_sec": 1.007,
+          "end_sec": 1.499,
+          "syl_count": 2
+        },
+        {
+          "text": "缓存",
+          "start_sec": 1.499,
+          "end_sec": 2.558,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s01",
+      "speaker": "",
+      "text": "缓存命中的帧不用重新画。",
+      "spoken_text": "缓存命中的帧不用重新画。",
+      "start_sec": 3.34,
+      "end_sec": 6.242,
+      "syllables": 11,
+      "planned_samples": 127984,
+      "actual_samples": 127984,
+      "words": [
+        {
+          "text": "缓存",
+          "start_sec": 3.34,
+          "end_sec": 3.885,
+          "syl_count": 2
+        },
+        {
+          "text": "命中",
+          "start_sec": 3.885,
+          "end_sec": 4.338,
+          "syl_count": 2
+        },
+        {
+          "text": "的帧",
+          "start_sec": 4.338,
+          "end_sec": 4.653,
+          "syl_count": 2
+        },
+        {
+          "text": "不用",
+          "start_sec": 4.653,
+          "end_sec": 5.011,
+          "syl_count": 2
+        },
+        {
+          "text": "重新画",
+          "start_sec": 5.011,
+          "end_sec": 6.242,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s02",
+      "speaker": "",
+      "text": "改一个分镜只重渲一个镜头。",
+      "spoken_text": "改一个分镜只重渲一个镜头。",
+      "start_sec": 6.573,
+      "end_sec": 9.612,
+      "syllables": 12,
+      "planned_samples": 133989,
+      "actual_samples": 133989,
+      "words": [
+        {
+          "text": "改一",
+          "start_sec": 6.573,
+          "end_sec": 7.054,
+          "syl_count": 2
+        },
+        {
+          "text": "个分",
+          "start_sec": 7.054,
+          "end_sec": 7.44,
+          "syl_count": 2
+        },
+        {
+          "text": "镜只",
+          "start_sec": 7.44,
+          "end_sec": 7.842,
+          "syl_count": 2
+        },
+        {
+          "text": "重渲",
+          "start_sec": 7.842,
+          "end_sec": 8.246,
+          "syl_count": 2
+        },
+        {
+          "text": "一个",
+          "start_sec": 8.246,
+          "end_sec": 8.588,
+          "syl_count": 2
+        },
+        {
+          "text": "镜头",
+          "start_sec": 8.588,
+          "end_sec": 9.611,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s03",
+      "speaker": "",
+      "text": "整条片子由一份配置决定。",
+      "spoken_text": "整条片子由一份配置决定。",
+      "start_sec": 9.94,
+      "end_sec": 12.763,
+      "syllables": 11,
+      "planned_samples": 124487,
+      "actual_samples": 124487,
+      "words": [
+        {
+          "text": "整条",
+          "start_sec": 9.94,
+          "end_sec": 10.495,
+          "syl_count": 2
+        },
+        {
+          "text": "片子",
+          "start_sec": 10.495,
+          "end_sec": 10.816,
+          "syl_count": 2
+        },
+        {
+          "text": "由一",
+          "start_sec": 10.816,
+          "end_sec": 11.197,
+          "syl_count": 2
+        },
+        {
+          "text": "份配",
+          "start_sec": 11.197,
+          "end_sec": 11.577,
+          "syl_count": 2
+        },
+        {
+          "text": "置决定",
+          "start_sec": 11.577,
+          "end_sec": 12.763,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s04",
+      "speaker": "",
+      "text": "关键指标。",
+      "spoken_text": "关键指标。",
+      "start_sec": 13.14,
+      "end_sec": 14.622,
+      "syllables": 4,
+      "planned_samples": 65347,
+      "actual_samples": 65347,
+      "words": [
+        {
+          "text": "关键",
+          "start_sec": 13.14,
+          "end_sec": 13.631,
+          "syl_count": 2
+        },
+        {
+          "text": "指标",
+          "start_sec": 13.631,
+          "end_sec": 14.622,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s05",
+      "speaker": "",
+      "text": "要点回顾。",
+      "spoken_text": "要点回顾。",
+      "start_sec": 16.807,
+      "end_sec": 18.261,
+      "syllables": 4,
+      "planned_samples": 64116,
+      "actual_samples": 64116,
+      "words": [
+        {
+          "text": "要点",
+          "start_sec": 16.807,
+          "end_sec": 17.303,
+          "syl_count": 2
+        },
+        {
+          "text": "回顾",
+          "start_sec": 17.303,
+          "end_sec": 18.261,
+          "syl_count": 2
+        }
+      ]
+    }
+  ]
+}

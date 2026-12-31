@@ -1,0 +1,124 @@
+{
+  "file": "/data/workspace/code2video/output/release.mp4",
+  "verdict": "PASS",
+  "passed": 23,
+  "total": 23,
+  "duration_sec": 34.48,
+  "checks": [
+    {
+      "check": "视频编码 H.264",
+      "pass": true,
+      "detail": "h264"
+    },
+    {
+      "check": "分辨率一致",
+      "pass": true,
+      "detail": "1280x720 vs 1280x720"
+    },
+    {
+      "check": "帧数一致",
+      "pass": true,
+      "detail": "1034 vs 1034"
+    },
+    {
+      "check": "帧率一致",
+      "pass": true,
+      "detail": "30/1 vs 30/1"
+    },
+    {
+      "check": "时长一致",
+      "pass": true,
+      "detail": "34.482s vs 34.47s"
+    },
+    {
+      "check": "音轨存在",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "check": "音频编码 AAC",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "check": "采样率 44100",
+      "pass": true,
+      "detail": "44100"
+    },
+    {
+      "check": "整合响度达标",
+      "pass": true,
+      "detail": "-16.00 LUFS (目标 -16.0)"
+    },
+    {
+      "check": "真峰值不削波",
+      "pass": true,
+      "detail": "-1.81 dBTP"
+    },
+    {
+      "check": "旁白段数覆盖全片",
+      "pass": true,
+      "detail": "10 段 / 10 镜头"
+    },
+    {
+      "check": "语音覆盖率 >= 60%",
+      "pass": true,
+      "detail": "88.6%"
+    },
+    {
+      "check": "无旁白裁切",
+      "pass": true,
+      "detail": "0 段被裁切"
+    },
+    {
+      "check": "旁白与镜头时间码对齐",
+      "pass": true,
+      "detail": "全部落位"
+    },
+    {
+      "check": "音轨中存在可闻语音",
+      "pass": true,
+      "detail": "段内最小 RMS 0.1625"
+    },
+    {
+      "check": "旁白与字幕无内容错配",
+      "pass": true,
+      "detail": "最低覆盖 0.20（cover）/ 最少共享汉字 2"
+    },
+    {
+      "check": "韵律起伏与停顿达标",
+      "pass": true,
+      "detail": "F0σ=0.0705 时长CV=0.1629 停顿/段=2.1"
+    },
+    {
+      "check": "字幕条数一致",
+      "pass": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "字幕覆盖到末镜头",
+      "pass": true,
+      "detail": "末条 34.47s / 全片 34.48s"
+    },
+    {
+      "check": "画面确定性",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "check": "音频确定性",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "check": "布局自检通过",
+      "pass": true,
+      "detail": "布局自检通过：分镜、数据与字幕均无越界风险"
+    },
+    {
+      "check": "无渲染告警",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "format": "code2video.word-timings/1",
+  "fps": 30,
+  "resolution": "1280x720",
+  "source": "prosody-plan (deterministic, no ASR)",
+  "stats": {
+    "segments": 7,
+    "syllables": 31,
+    "words": 14,
+    "exact_sample_match": 7,
+    "monotonic": true,
+    "word_sec": 10.64
+  },
+  "segments": [
+    {
+      "scene_id": "s01",
+      "speaker": "",
+      "text": "片段复用。",
+      "spoken_text": "片段复用。",
+      "start_sec": 0.14,
+      "end_sec": 1.555,
+      "syllables": 4,
+      "planned_samples": 62417,
+      "actual_samples": 62417,
+      "words": [
+        {
+          "text": "片段",
+          "start_sec": 0.14,
+          "end_sec": 0.601,
+          "syl_count": 2
+        },
+        {
+          "text": "复用",
+          "start_sec": 0.601,
+          "end_sec": 1.555,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s02",
+      "speaker": "",
+      "text": "画面是时间的函数。",
+      "spoken_text": "画面是时间的函数。",
+      "start_sec": 1.94,
+      "end_sec": 4.115,
+      "syllables": 8,
+      "planned_samples": 95910,
+      "actual_samples": 95910,
+      "words": [
+        {
+          "text": "画面",
+          "start_sec": 1.94,
+          "end_sec": 2.423,
+          "syl_count": 2
+        },
+        {
+          "text": "是时",
+          "start_sec": 2.423,
+          "end_sec": 2.791,
+          "syl_count": 2
+        },
+        {
+          "text": "间的",
+          "start_sec": 2.791,
+          "end_sec": 3.131,
+          "syl_count": 2
+        },
+        {
+          "text": "函数",
+          "start_sec": 3.131,
+          "end_sec": 4.115,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s03",
+      "speaker": "",
+      "text": "要点一。",
+      "spoken_text": "要点一。",
+      "start_sec": 4.507,
+      "end_sec": 5.752,
+      "syllables": 3,
+      "planned_samples": 54938,
+      "actual_samples": 54938,
+      "words": [
+        {
+          "text": "要点一",
+          "start_sec": 4.507,
+          "end_sec": 5.752,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s04",
+      "speaker": "",
+      "text": "要点二。",
+      "spoken_text": "要点二。",
+      "start_sec": 6.307,
+      "end_sec": 7.554,
+      "syllables": 3,
+      "planned_samples": 54988,
+      "actual_samples": 54988,
+      "words": [
+        {
+          "text": "要点二",
+          "start_sec": 6.307,
+          "end_sec": 7.554,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s05",
+      "speaker": "",
+      "text": "要点三。",
+      "spoken_text": "要点三。",
+      "start_sec": 8.107,
+      "end_sec": 9.411,
+      "syllables": 3,
+      "planned_samples": 57523,
+      "actual_samples": 57523,
+      "words": [
+        {
+          "text": "要点三",
+          "start_sec": 8.107,
+          "end_sec": 9.411,
+          "syl_count": 3
+        }
+      ]
+    },
+    {
+      "scene_id": "s06",
+      "speaker": "",
+      "text": "出片快了很多。",
+      "spoken_text": "出片快了很多。",
+      "start_sec": 9.907,
+      "end_sec": 11.705,
+      "syllables": 6,
+      "planned_samples": 79301,
+      "actual_samples": 79301,
+      "words": [
+        {
+          "text": "出片",
+          "start_sec": 9.907,
+          "end_sec": 10.381,
+          "syl_count": 2
+        },
+        {
+          "text": "快了",
+          "start_sec": 10.381,
+          "end_sec": 10.673,
+          "syl_count": 2
+        },
+        {
+          "text": "很多",
+          "start_sec": 10.673,
+          "end_sec": 11.705,
+          "syl_count": 2
+        }
+      ]
+    },
+    {
+      "scene_id": "s07",
+      "speaker": "",
+      "text": "要点回顾。",
+      "spoken_text": "要点回顾。",
+      "start_sec": 12.073,
+      "end_sec": 13.527,
+      "syllables": 4,
+      "planned_samples": 64116,
+      "actual_samples": 64116,
+      "words": [
+        {
+          "text": "要点",
+          "start_sec": 12.073,
+          "end_sec": 12.569,
+          "syl_count": 2
+        },
+        {
+          "text": "回顾",
+          "start_sec": 12.569,
+          "end_sec": 13.527,
+          "syl_count": 2
+        }
+      ]
+    }
+  ]
+}

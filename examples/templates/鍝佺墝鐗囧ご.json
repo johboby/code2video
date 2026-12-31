@@ -1,0 +1,12 @@
+{
+  "vars": {"brand": "元宝实验室", "series": "工程周报", "owner": "平台组"},
+  "kicker": "${brand}  /  ${series}",
+  "badge": "VIDEO AS CODE  ·  ${owner}",
+  "tone": "专业",
+  "audience": "研发团队",
+  "duration": 24,
+  "theme": "midnight",
+  "music": "lofi",
+  "subtitle": "${brand} · ${series}",
+  "caption": true
+}

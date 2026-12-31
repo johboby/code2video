@@ -1,0 +1,33 @@
+{
+  "format": "code2video.constraint-report/1",
+  "verdict": "PASS",
+  "hard": {
+    "rules": [
+      "no-overflow",
+      "no-overlap",
+      "min-font-size",
+      "contrast",
+      "caption-cps"
+    ],
+    "issues": [],
+    "violations": 0,
+    "policy": "L0 阻断（可交 autofix 重排/精简文案）"
+  },
+  "soft": {
+    "rules": [
+      "visual-balance",
+      "whitespace",
+      "tempo"
+    ],
+    "scores": {
+      "visual-balance": 49.6,
+      "whitespace": 72.0,
+      "tempo": 100
+    },
+    "total": 73.9,
+    "policy": "L1 启发式评分，仅作候选重排建议；元素 >12 时退化为贪心分栏"
+  },
+  "elements": 21,
+  "strategy": "greedy-columns",
+  "note": "约束层输出报告而非改写渲染器坐标，保证既有成片逐帧等价"
+}

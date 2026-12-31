@@ -1,0 +1,500 @@
+{
+  "output": "/data/workspace/code2video/output/demo_changelog.mp4",
+  "size_bytes": 908155,
+  "resolution": "768x432",
+  "fps": 30,
+  "total_frames": 679,
+  "duration_sec": 22.63,
+  "theme": "paper",
+  "scenes": [
+    {
+      "id": "s00",
+      "type": "title",
+      "start_frame": 0,
+      "end_frame": 86,
+      "start_sec": 0.0,
+      "end_sec": 2.87,
+      "transition_in": "none",
+      "transition_frames": 0,
+      "caption": "v0.5 编排引擎"
+    },
+    {
+      "id": "s01",
+      "type": "compare",
+      "start_frame": 86,
+      "end_frame": 206,
+      "start_sec": 2.87,
+      "end_sec": 6.87,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "重构前后对比"
+    },
+    {
+      "id": "s02",
+      "type": "metric",
+      "start_frame": 206,
+      "end_frame": 301,
+      "start_sec": 6.87,
+      "end_sec": 10.03,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "本次改进数据"
+    },
+    {
+      "id": "s03",
+      "type": "text",
+      "start_frame": 301,
+      "end_frame": 387,
+      "start_sec": 10.03,
+      "end_sec": 12.9,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "用户可以自定义需求"
+    },
+    {
+      "id": "s04",
+      "type": "text",
+      "start_frame": 387,
+      "end_frame": 475,
+      "start_sec": 12.9,
+      "end_sec": 15.83,
+      "transition_in": "zoom",
+      "transition_frames": 13,
+      "caption": "片段能复用进任意视频"
+    },
+    {
+      "id": "s05",
+      "type": "text",
+      "start_frame": 475,
+      "end_frame": 580,
+      "start_sec": 15.83,
+      "end_sec": 19.33,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "整条链路仍然确定性可复现"
+    },
+    {
+      "id": "s06",
+      "type": "recap",
+      "start_frame": 580,
+      "end_frame": 679,
+      "start_sec": 19.33,
+      "end_sec": 22.63,
+      "transition_in": "slide_left",
+      "transition_frames": 13,
+      "caption": "要点回顾"
+    }
+  ],
+  "scene_type_count": {
+    "compare": 1,
+    "metric": 1,
+    "recap": 1,
+    "text": 3,
+    "title": 1
+  },
+  "transitions_used": [
+    "dissolve",
+    "fade",
+    "slide_left",
+    "zoom"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/demo_changelog.wav",
+    "duration_sec": 22.98,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.83,
+    "md5_pcm16": "25bec30a85b0b61e0b2e2bdff9420f14",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 190.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "s00",
+        "text": "v0.5编排引擎。",
+        "start_sec": 0.14,
+        "end_sec": 2.188,
+        "duration": 2.048,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s01",
+        "text": "重构前后对比。",
+        "start_sec": 3.007,
+        "end_sec": 4.916,
+        "duration": 1.909,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s02",
+        "text": "本次改进数据。",
+        "start_sec": 7.007,
+        "end_sec": 8.795,
+        "duration": 1.788,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s03",
+        "text": "用户可以自定义需求。",
+        "start_sec": 10.173,
+        "end_sec": 12.541,
+        "duration": 2.368,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s04",
+        "text": "片段能复用进任意视频。",
+        "start_sec": 13.04,
+        "end_sec": 15.638,
+        "duration": 2.598,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s05",
+        "text": "整条链路仍然确定性可复现。",
+        "start_sec": 15.973,
+        "end_sec": 19.152,
+        "duration": 3.179,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s06",
+        "text": "要点回顾。",
+        "start_sec": 19.473,
+        "end_sec": 20.927,
+        "duration": 1.454,
+        "rate_used": 1.0,
+        "truncated": false
+      }
+    ],
+    "speech_sec": 15.34,
+    "speech_coverage_pct": 67.8,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.83,
+    "music_lufs_before_duck": -19.7,
+    "voice_lufs": -13.5,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -5.58,
+    "sample_rate": 44100,
+    "duration_sec": 22.98,
+    "warning": [],
+    "word_timings": [
+      {
+        "scene_id": "s00",
+        "speaker": "",
+        "text": "v0.5编排引擎。",
+        "spoken_text": "版本零.5编排引擎。",
+        "start_sec": 0.14,
+        "end_sec": 2.789,
+        "syllables": 7,
+        "planned_samples": 116835,
+        "actual_samples": 116835,
+        "words": [
+          {
+            "text": "版本",
+            "start_sec": 0.14,
+            "end_sec": 0.659,
+            "syl_count": 2
+          },
+          {
+            "text": "零编",
+            "start_sec": 0.659,
+            "end_sec": 1.506,
+            "syl_count": 2
+          },
+          {
+            "text": "排引擎",
+            "start_sec": 1.506,
+            "end_sec": 2.789,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s01",
+        "speaker": "",
+        "text": "重构前后对比。",
+        "spoken_text": "重构前后对比。",
+        "start_sec": 3.007,
+        "end_sec": 4.916,
+        "syllables": 6,
+        "planned_samples": 84199,
+        "actual_samples": 84199,
+        "words": [
+          {
+            "text": "重构",
+            "start_sec": 3.007,
+            "end_sec": 3.522,
+            "syl_count": 2
+          },
+          {
+            "text": "前后",
+            "start_sec": 3.522,
+            "end_sec": 3.959,
+            "syl_count": 2
+          },
+          {
+            "text": "对比",
+            "start_sec": 3.959,
+            "end_sec": 4.916,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s02",
+        "speaker": "",
+        "text": "本次改进数据。",
+        "spoken_text": "本次改进数据。",
+        "start_sec": 7.007,
+        "end_sec": 8.795,
+        "syllables": 6,
+        "planned_samples": 78846,
+        "actual_samples": 78846,
+        "words": [
+          {
+            "text": "本次",
+            "start_sec": 7.007,
+            "end_sec": 7.473,
+            "syl_count": 2
+          },
+          {
+            "text": "改进",
+            "start_sec": 7.473,
+            "end_sec": 7.877,
+            "syl_count": 2
+          },
+          {
+            "text": "数据",
+            "start_sec": 7.877,
+            "end_sec": 8.795,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s03",
+        "speaker": "",
+        "text": "用户可以自定义需求。",
+        "spoken_text": "用户可以自定义需求。",
+        "start_sec": 10.173,
+        "end_sec": 12.541,
+        "syllables": 9,
+        "planned_samples": 104422,
+        "actual_samples": 104422,
+        "words": [
+          {
+            "text": "用户",
+            "start_sec": 10.173,
+            "end_sec": 10.623,
+            "syl_count": 2
+          },
+          {
+            "text": "可以",
+            "start_sec": 10.623,
+            "end_sec": 11.005,
+            "syl_count": 2
+          },
+          {
+            "text": "自定",
+            "start_sec": 11.005,
+            "end_sec": 11.364,
+            "syl_count": 2
+          },
+          {
+            "text": "义需求",
+            "start_sec": 11.364,
+            "end_sec": 12.541,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s04",
+        "speaker": "",
+        "text": "片段能复用进任意视频。",
+        "spoken_text": "片段能复用进任意视频。",
+        "start_sec": 13.04,
+        "end_sec": 15.638,
+        "syllables": 10,
+        "planned_samples": 114565,
+        "actual_samples": 114565,
+        "words": [
+          {
+            "text": "片段",
+            "start_sec": 13.04,
+            "end_sec": 13.509,
+            "syl_count": 2
+          },
+          {
+            "text": "能复",
+            "start_sec": 13.509,
+            "end_sec": 13.92,
+            "syl_count": 2
+          },
+          {
+            "text": "用进",
+            "start_sec": 13.92,
+            "end_sec": 14.304,
+            "syl_count": 2
+          },
+          {
+            "text": "任意",
+            "start_sec": 14.304,
+            "end_sec": 14.656,
+            "syl_count": 2
+          },
+          {
+            "text": "视频",
+            "start_sec": 14.656,
+            "end_sec": 15.638,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s05",
+        "speaker": "",
+        "text": "整条链路仍然确定性可复现。",
+        "spoken_text": "整条链路仍然确定性可复现。",
+        "start_sec": 15.973,
+        "end_sec": 19.152,
+        "syllables": 12,
+        "planned_samples": 140195,
+        "actual_samples": 140195,
+        "words": [
+          {
+            "text": "整条",
+            "start_sec": 15.973,
+            "end_sec": 16.528,
+            "syl_count": 2
+          },
+          {
+            "text": "链路",
+            "start_sec": 16.528,
+            "end_sec": 16.904,
+            "syl_count": 2
+          },
+          {
+            "text": "仍然",
+            "start_sec": 16.904,
+            "end_sec": 17.359,
+            "syl_count": 2
+          },
+          {
+            "text": "确定",
+            "start_sec": 17.359,
+            "end_sec": 17.75,
+            "syl_count": 2
+          },
+          {
+            "text": "性可",
+            "start_sec": 17.75,
+            "end_sec": 18.169,
+            "syl_count": 2
+          },
+          {
+            "text": "复现",
+            "start_sec": 18.169,
+            "end_sec": 19.152,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s06",
+        "speaker": "",
+        "text": "要点回顾。",
+        "spoken_text": "要点回顾。",
+        "start_sec": 19.473,
+        "end_sec": 20.927,
+        "syllables": 4,
+        "planned_samples": 64116,
+        "actual_samples": 64116,
+        "words": [
+          {
+            "text": "要点",
+            "start_sec": 19.473,
+            "end_sec": 19.969,
+            "syl_count": 2
+          },
+          {
+            "text": "回顾",
+            "start_sec": 19.969,
+            "end_sec": 20.927,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 7,
+      "syllables": 54,
+      "words": 26,
+      "exact_sample_match": 7,
+      "monotonic": true,
+      "word_sec": 15.95
+    }
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/demo_changelog.srt",
+    "cues": 7
+  },
+  "bpm": 112.0,
+  "render_sec": 203.48,
+  "render_fps": 3.3,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": null,
+  "cache_hits": 0,
+  "static_frame_reuse": 315,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "25bec30a85b0b61e0b2e2bdff9420f14",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {},
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/demo_changelog_words.json",
+      "words": 26
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/demo_changelog.ass",
+      "cues": 7,
+      "words": 26,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 7,
+      "syllables": 54,
+      "words": 26,
+      "exact_sample_match": 7,
+      "monotonic": true,
+      "word_sec": 15.95
+    },
+    "karaoke_burned": false,
+    "rebuilt": true
+  }
+}

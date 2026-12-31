@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,WenQuanYi Micro Hei,32,&H00FFFFFF,&H0000A0FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,68,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:01.56,Default,,0,0,0,,{\k46}片段{\k95}复用
+Dialogue: 0,0:00:01.94,0:00:04.12,Default,,0,0,0,,{\k48}画面{\k37}是时{\k34}间的{\k98}函数
+Dialogue: 0,0:00:04.51,0:00:05.75,Default,,0,0,0,,{\k125}要点一
+Dialogue: 0,0:00:06.31,0:00:07.55,Default,,0,0,0,,{\k125}要点二
+Dialogue: 0,0:00:08.11,0:00:09.41,Default,,0,0,0,,{\k130}要点三
+Dialogue: 0,0:00:09.91,0:00:11.70,Default,,0,0,0,,{\k47}出片{\k29}快了{\k103}很多
+Dialogue: 0,0:00:12.07,0:00:13.53,Default,,0,0,0,,{\k50}要点{\k96}回顾

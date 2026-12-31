@@ -1,0 +1,63 @@
+{
+  "defaults": {
+    "draft": true,
+    "verify": true,
+    "workers": 4
+  },
+  "plugins": [
+    "plugins"
+  ],
+  "jobs": [
+    {
+      "name": "代码解读",
+      "brief": "briefs/代码解读.json",
+      "out": "../output/demo_code.mp4"
+    },
+    {
+      "name": "数据周报",
+      "brief": "briefs/数据周报.json",
+      "out": "../output/demo_report.mp4"
+    },
+    {
+      "name": "版本更新",
+      "brief": "briefs/版本更新.json",
+      "out": "../output/demo_changelog.mp4"
+    },
+    {
+      "name": "自定义画面",
+      "brief": "briefs/自定义画面.json",
+      "out": "../output/demo_plugin.mp4"
+    },
+    {
+      "name": "自然语言教程",
+      "brief": "briefs/自然语言_缓存教程.txt",
+      "out": "../output/demo_natural.mp4"
+    },
+    {
+      "name": "模板继承周报",
+      "brief": "briefs/周报_继承.json",
+      "out": "../output/demo_inherit.mp4"
+    },
+    {
+      "name": "数字朗读",
+      "brief": "briefs/数字朗读.json",
+      "out": "../output/demo_numbers.mp4"
+    },
+    {
+      "name": "双人对话",
+      "brief": "briefs/双人对话.json",
+      "out": "../output/demo_dialogue.mp4"
+    },
+    {
+      "name": "竖屏短视频",
+      "brief": "briefs/竖屏短视频.json",
+      "out": "../output/demo_vertical.mp4"
+    },
+    {
+      "name": "逐词高亮",
+      "brief": "briefs/数字朗读.json",
+      "out": "../output/demo_karaoke.mp4",
+      "karaoke": true
+    }
+  ]
+}

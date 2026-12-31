@@ -1,0 +1,14 @@
+{
+  "extends": "../templates/品牌片头.json",
+  "title": "${series}：渲染吞吐",
+  "recipe": "data_report",
+  "duration": 26,
+  "chart": {"kind": "bar", "labels": ["串行", "2进程", "4进程", "6进程"],
+            "values": [50.5, 58, 63.6, 67.2]},
+  "metrics": [
+    {"label": "峰值吞吐", "value": 67.2, "suffix": " 帧/秒"},
+    {"label": "验收通过", "value": 23, "suffix": " 项"}
+  ],
+  "points": ["并行渲染把吞吐推到${brand}新高", "改一个分镜只重渲一个镜头"],
+  "+points": ["下一阶段接入词级字幕对齐"]
+}

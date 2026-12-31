@@ -1,0 +1,454 @@
+{
+  "output": "/data/workspace/code2video/output/demo_natural.mp4",
+  "size_bytes": 884649,
+  "resolution": "768x432",
+  "fps": 30,
+  "total_frames": 610,
+  "duration_sec": 20.33,
+  "theme": "paper",
+  "scenes": [
+    {
+      "id": "s00",
+      "type": "title",
+      "start_frame": 0,
+      "end_frame": 96,
+      "start_sec": 0.0,
+      "end_sec": 3.2,
+      "transition_in": "none",
+      "transition_frames": 0,
+      "caption": "用三句话讲清缓存"
+    },
+    {
+      "id": "s01",
+      "type": "text",
+      "start_frame": 96,
+      "end_frame": 193,
+      "start_sec": 3.2,
+      "end_sec": 6.43,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "缓存命中的帧不用重新画"
+    },
+    {
+      "id": "s02",
+      "type": "text",
+      "start_frame": 193,
+      "end_frame": 294,
+      "start_sec": 6.43,
+      "end_sec": 9.8,
+      "transition_in": "zoom",
+      "transition_frames": 13,
+      "caption": "改一个分镜只重渲一个镜头"
+    },
+    {
+      "id": "s03",
+      "type": "text",
+      "start_frame": 294,
+      "end_frame": 390,
+      "start_sec": 9.8,
+      "end_sec": 13.0,
+      "transition_in": "fade",
+      "transition_frames": 13,
+      "caption": "整条片子由一份配置决定"
+    },
+    {
+      "id": "s04",
+      "type": "metric",
+      "start_frame": 390,
+      "end_frame": 500,
+      "start_sec": 13.0,
+      "end_sec": 16.67,
+      "transition_in": "dissolve",
+      "transition_frames": 13,
+      "caption": "关键指标"
+    },
+    {
+      "id": "s05",
+      "type": "recap",
+      "start_frame": 500,
+      "end_frame": 610,
+      "start_sec": 16.67,
+      "end_sec": 20.33,
+      "transition_in": "slide_left",
+      "transition_frames": 13,
+      "caption": "要点回顾"
+    }
+  ],
+  "scene_type_count": {
+    "metric": 1,
+    "recap": 1,
+    "text": 3,
+    "title": 1
+  },
+  "transitions_used": [
+    "dissolve",
+    "fade",
+    "slide_left",
+    "zoom"
+  ],
+  "audio": {
+    "path": "/data/workspace/code2video/output/demo_natural.wav",
+    "duration_sec": 20.68,
+    "sample_rate": 44100,
+    "lufs": -16.0,
+    "true_peak_db": -1.9,
+    "md5_pcm16": "6b6a96b52ca0dc2d7aed97a82b8af0ae",
+    "deterministic": true
+  },
+  "audio_master": {
+    "backend": "local-prosody",
+    "backend_note": "edge-tts 服务不可达（ModuleNotFoundError），已回退本地韵律合成",
+    "available_backends": {
+      "edge-tts": false,
+      "piper-onnx": false,
+      "external-track": false,
+      "local-prosody": true
+    },
+    "voice": "prosody-synth",
+    "f0_hz": 190.0,
+    "rate": 1.0,
+    "style": "narration",
+    "segments": [
+      {
+        "scene_id": "s00",
+        "text": "用三句话讲清缓存。",
+        "start_sec": 0.14,
+        "end_sec": 2.558,
+        "duration": 2.418,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s01",
+        "text": "缓存命中的帧不用重新画。",
+        "start_sec": 3.34,
+        "end_sec": 6.242,
+        "duration": 2.902,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s02",
+        "text": "改一个分镜只重渲一个镜头。",
+        "start_sec": 6.573,
+        "end_sec": 9.612,
+        "duration": 3.038,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s03",
+        "text": "整条片子由一份配置决定。",
+        "start_sec": 9.94,
+        "end_sec": 12.763,
+        "duration": 2.823,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s04",
+        "text": "关键指标。",
+        "start_sec": 13.14,
+        "end_sec": 14.622,
+        "duration": 1.482,
+        "rate_used": 1.0,
+        "truncated": false
+      },
+      {
+        "scene_id": "s05",
+        "text": "要点回顾。",
+        "start_sec": 16.807,
+        "end_sec": 18.261,
+        "duration": 1.454,
+        "rate_used": 1.0,
+        "truncated": false
+      }
+    ],
+    "speech_sec": 14.12,
+    "speech_coverage_pct": 69.4,
+    "integrated_lufs": -16.0,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.9,
+    "music_lufs_before_duck": -19.73,
+    "voice_lufs": -13.28,
+    "duck_depth_db": -9.0,
+    "measured_duck_db": -6.04,
+    "sample_rate": 44100,
+    "duration_sec": 20.68,
+    "warning": [],
+    "word_timings": [
+      {
+        "scene_id": "s00",
+        "speaker": "",
+        "text": "用三句话讲清缓存。",
+        "spoken_text": "用三句话讲清缓存。",
+        "start_sec": 0.14,
+        "end_sec": 2.558,
+        "syllables": 8,
+        "planned_samples": 106615,
+        "actual_samples": 106615,
+        "words": [
+          {
+            "text": "用三",
+            "start_sec": 0.14,
+            "end_sec": 0.65,
+            "syl_count": 2
+          },
+          {
+            "text": "句话",
+            "start_sec": 0.65,
+            "end_sec": 1.007,
+            "syl_count": 2
+          },
+          {
+            "text": "讲清",
+            "start_sec": 1.007,
+            "end_sec": 1.499,
+            "syl_count": 2
+          },
+          {
+            "text": "缓存",
+            "start_sec": 1.499,
+            "end_sec": 2.558,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s01",
+        "speaker": "",
+        "text": "缓存命中的帧不用重新画。",
+        "spoken_text": "缓存命中的帧不用重新画。",
+        "start_sec": 3.34,
+        "end_sec": 6.242,
+        "syllables": 11,
+        "planned_samples": 127984,
+        "actual_samples": 127984,
+        "words": [
+          {
+            "text": "缓存",
+            "start_sec": 3.34,
+            "end_sec": 3.885,
+            "syl_count": 2
+          },
+          {
+            "text": "命中",
+            "start_sec": 3.885,
+            "end_sec": 4.338,
+            "syl_count": 2
+          },
+          {
+            "text": "的帧",
+            "start_sec": 4.338,
+            "end_sec": 4.653,
+            "syl_count": 2
+          },
+          {
+            "text": "不用",
+            "start_sec": 4.653,
+            "end_sec": 5.011,
+            "syl_count": 2
+          },
+          {
+            "text": "重新画",
+            "start_sec": 5.011,
+            "end_sec": 6.242,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s02",
+        "speaker": "",
+        "text": "改一个分镜只重渲一个镜头。",
+        "spoken_text": "改一个分镜只重渲一个镜头。",
+        "start_sec": 6.573,
+        "end_sec": 9.612,
+        "syllables": 12,
+        "planned_samples": 133989,
+        "actual_samples": 133989,
+        "words": [
+          {
+            "text": "改一",
+            "start_sec": 6.573,
+            "end_sec": 7.054,
+            "syl_count": 2
+          },
+          {
+            "text": "个分",
+            "start_sec": 7.054,
+            "end_sec": 7.44,
+            "syl_count": 2
+          },
+          {
+            "text": "镜只",
+            "start_sec": 7.44,
+            "end_sec": 7.842,
+            "syl_count": 2
+          },
+          {
+            "text": "重渲",
+            "start_sec": 7.842,
+            "end_sec": 8.246,
+            "syl_count": 2
+          },
+          {
+            "text": "一个",
+            "start_sec": 8.246,
+            "end_sec": 8.588,
+            "syl_count": 2
+          },
+          {
+            "text": "镜头",
+            "start_sec": 8.588,
+            "end_sec": 9.611,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s03",
+        "speaker": "",
+        "text": "整条片子由一份配置决定。",
+        "spoken_text": "整条片子由一份配置决定。",
+        "start_sec": 9.94,
+        "end_sec": 12.763,
+        "syllables": 11,
+        "planned_samples": 124487,
+        "actual_samples": 124487,
+        "words": [
+          {
+            "text": "整条",
+            "start_sec": 9.94,
+            "end_sec": 10.495,
+            "syl_count": 2
+          },
+          {
+            "text": "片子",
+            "start_sec": 10.495,
+            "end_sec": 10.816,
+            "syl_count": 2
+          },
+          {
+            "text": "由一",
+            "start_sec": 10.816,
+            "end_sec": 11.197,
+            "syl_count": 2
+          },
+          {
+            "text": "份配",
+            "start_sec": 11.197,
+            "end_sec": 11.577,
+            "syl_count": 2
+          },
+          {
+            "text": "置决定",
+            "start_sec": 11.577,
+            "end_sec": 12.763,
+            "syl_count": 3
+          }
+        ]
+      },
+      {
+        "scene_id": "s04",
+        "speaker": "",
+        "text": "关键指标。",
+        "spoken_text": "关键指标。",
+        "start_sec": 13.14,
+        "end_sec": 14.622,
+        "syllables": 4,
+        "planned_samples": 65347,
+        "actual_samples": 65347,
+        "words": [
+          {
+            "text": "关键",
+            "start_sec": 13.14,
+            "end_sec": 13.631,
+            "syl_count": 2
+          },
+          {
+            "text": "指标",
+            "start_sec": 13.631,
+            "end_sec": 14.622,
+            "syl_count": 2
+          }
+        ]
+      },
+      {
+        "scene_id": "s05",
+        "speaker": "",
+        "text": "要点回顾。",
+        "spoken_text": "要点回顾。",
+        "start_sec": 16.807,
+        "end_sec": 18.261,
+        "syllables": 4,
+        "planned_samples": 64116,
+        "actual_samples": 64116,
+        "words": [
+          {
+            "text": "要点",
+            "start_sec": 16.807,
+            "end_sec": 17.303,
+            "syl_count": 2
+          },
+          {
+            "text": "回顾",
+            "start_sec": 17.303,
+            "end_sec": 18.261,
+            "syl_count": 2
+          }
+        ]
+      }
+    ],
+    "word_timing_stats": {
+      "segments": 6,
+      "syllables": 50,
+      "words": 24,
+      "exact_sample_match": 6,
+      "monotonic": true,
+      "word_sec": 14.12
+    }
+  },
+  "subtitles": {
+    "path": "/data/workspace/code2video/output/demo_natural.srt",
+    "cues": 6
+  },
+  "bpm": 112.0,
+  "render_sec": 184.88,
+  "render_fps": 3.3,
+  "workers": 4,
+  "pipeline": "two-phase (parallel frames -> ordered ffmpeg pipe)",
+  "cache_dir": null,
+  "cache_hits": 0,
+  "static_frame_reuse": 217,
+  "deterministic": true,
+  "deterministic_hash_samples": 17,
+  "audio_deterministic": true,
+  "audio_pcm16_md5": "6b6a96b52ca0dc2d7aed97a82b8af0ae",
+  "layout_check": [
+    "布局自检通过：分镜、数据与字幕均无越界风险"
+  ],
+  "exec_output_lines": {},
+  "word_timings": {
+    "json": {
+      "path": "/data/workspace/code2video/output/demo_natural_words.json",
+      "words": 24
+    },
+    "ass": {
+      "path": "/data/workspace/code2video/output/demo_natural.ass",
+      "cues": 6,
+      "words": 24,
+      "format": "ass-karaoke"
+    },
+    "stats": {
+      "segments": 6,
+      "syllables": 50,
+      "words": 24,
+      "exact_sample_match": 6,
+      "monotonic": true,
+      "word_sec": 14.12
+    },
+    "karaoke_burned": false,
+    "rebuilt": true
+  }
+}
