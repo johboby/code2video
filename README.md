@@ -3,6 +3,8 @@
 **在线阅读**：[GitHub](https://github.com/johboby/code2video) ｜ [Gitee](https://gitee.com/deepcy/code2video) ｜ [GitCode](https://gitcode.com/a313136031/code2video)
 **详细文档**：[docs/index.md](docs/index.md)
 
+![GitHub](https://img.shields.io/badge/GitHub-johboby-181717?logo=github) ![Gitee](https://img.shields.io/badge/Gitee-deepcy-C71D23?logo=gitee) ![GitCode](https://img.shields.io/badge/GitCode-a313136031-0096FF) ![License](https://img.shields.io/badge/License-MIT-green)
+
 
 写清楚**想要什么视频**，它替你安排镜头、旁白、字幕、配乐并出片。
 纯本地、纯离线、帧级确定性：不需要浏览器、不需要云 API、不需要大模型密钥。
